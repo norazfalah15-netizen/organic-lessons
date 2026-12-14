@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boiling Point &amp; Solubility</title>
+<meta name="claude:search" content="Summary of boiling point and solubility in water for carboxylic acids, alcohols, amines, aldehydes, ketones, ethers and alkanes, with the intermolecular force of each.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* IDEA a clean lab notebook. COLOUR white, ink, one blue. TYPE IBM Plex Sans Arabic. LAYOUT one column, big buttons. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--ink:light-dark(#1b1f24,#e8ebef);--mut:light-dark(#5b6470,#9aa3ad);--line:light-dark(#e6e9ed,#262b31);--ac:light-dark(#2b74c4,#5aa2ea);--card:light-dark(#f6f8fa,#181c21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:10px 0 22px;direction:ltr;text-align:right}
+h2{font-size:19px;margin:0 0 10px;direction:ltr;text-align:right;color:var(--ac)}
+p{margin:10px 0}b{font-weight:700}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ring" viewBox="0 0 40 44"><polygon points="20,3 36.5,12.5 36.5,31.5 20,41 3.5,31.5 3.5,12.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="22" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<main>
+<style>
+.btn{display:block;padding:22px 20px;margin:0 0 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;direction:ltr;text-align:right}
+.btn:hover,.btn:focus-visible{border-color:var(--ac);outline:none}
+.back{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:22px}
+</style>
+<style>
+.st{display:block;max-width:100%;height:auto;margin:0 auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.g>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-weight:600;font-size:15px}
+.g>div b{display:block;color:var(--ac);margin-top:6px}
+.fig{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+span[dir=ltr]{display:inline-block;white-space:nowrap}
+.tw{direction:ltr}
+.gk{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px 6px;text-align:left}
+.dn{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
+ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
+</style>
+<style>
+.tree{direction:ltr;margin:6px 0}
+.root{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px}
+.br{margin-left:4px;padding-top:12px;font-size:15px}
+.leaf{position:relative;padding:6px 0 12px 22px;border-left:2px solid var(--line)}
+.leaf:last-child{border-left-color:transparent;padding-bottom:0}
+.leaf::before{content:"";position:absolute;left:-2px;top:0;width:16px;height:26px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);border-bottom-left-radius:10px}
+.leaf .k{display:inline-block;padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
+.leaf .k{vertical-align:middle;line-height:1.25}.leaf .k small{display:block;font-size:12.5px;color:var(--ac)}
+.leaf .to{color:var(--mut)}.leaf .v{font-weight:700;color:var(--ac)}
+.leaf:has(.mol){padding-right:68px;min-height:74px}.leaf:has(.mol) .e{margin-right:-60px}.mol{position:absolute;right:-8px;top:4px;width:76px;height:auto}
+.cn{direction:ltr;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;row-gap:4px;font-weight:700;max-width:270px;margin:0 auto}
+.cn .c{position:relative;font-size:17px}.cn .c:not(.l)::after{content:"";position:absolute;left:calc(50% + 10px);right:calc(-50% + 10px);top:50%;border-top:2px solid var(--ink)}.cn .c.w::after{right:calc(-50% + 30px)}
+.cn .n{color:var(--ac);font-size:15px}.cn .gr{font-size:15px}.cn .gr small{display:block;font-size:11.5px;font-weight:600;color:var(--mut);line-height:1.3}
+.leaf .e{display:block;color:var(--mut);font-size:13.5px;margin-top:4px}
+</style>
+<style>
+.lgrp{direction:ltr;display:flex;align-items:center;gap:10px;margin:18px 0 4px;font-weight:700;font-size:16px}
+.lgrp:first-of-type{margin-top:4px}
+.lgrp i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff}
+.lnote{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+.lrow{direction:ltr;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:6px 0}
+.lrow b{font-size:15.5px}.lst{font-weight:600;font-size:17px;white-space:nowrap}
+.lup{direction:ltr;text-align:center;font-weight:700;color:var(--ac);margin:4px 0 12px}
+</style>
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 18px}
+.rx{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-weight:600;font-size:16px}
+.rx>span{white-space:nowrap}
+.rx svg{width:30px;height:33px;vertical-align:middle}
+.ar{display:inline-flex;flex-direction:column;align-items:center;font-size:12.5px;font-weight:600;color:var(--ac);line-height:1.3;padding:0 2px}
+.ar::after{content:"";display:block;width:100%;min-width:46px;height:9px;margin-top:2px;background:var(--ink);clip-path:polygon(0 3.7px,calc(100% - 8px) 3.7px,calc(100% - 8px) 0,100% 4.5px,calc(100% - 8px) 9px,calc(100% - 8px) 5.3px,0 5.3px)}
+.pr{color:var(--ac)}
+.no{color:var(--mut)}
+.tw{overflow-x:auto;margin:10px 0}
+table{direction:ltr;border-collapse:collapse;width:100%;font-size:14.5px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:700}
+.order{direction:ltr;text-align:center;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-size:15.5px}
+</style>
+<style>.rx.dr{flex-wrap:nowrap;justify-content:center;gap:6px;padding:12px 6px}.rx.dr .ar{font-size:12px}</style>
+<style>
+.g2{direction:ltr;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
+.g2>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-weight:600;font-size:15px}
+.g2>div b{display:block;color:var(--ac);margin-top:4px}
+.st text{unicode-bidi:isolate;direction:ltr}
+</style>
+<style>
+.rx svg.rg{width:62px;height:auto;vertical-align:middle;display:inline-block}
+.exl{direction:ltr}.exl .e{padding:9px 0;border-top:1px solid var(--line)}.exl .e:first-child{border-top:0}.exl .f{font-size:14.5px;color:var(--mut);overflow-wrap:anywhere}.exl .nm{font-weight:700;color:var(--ac);font-size:16px}.exl .rr svg{width:44px;height:auto}
+.tw.sm table{table-layout:fixed;font-size:12.5px}.tw.sm td,.tw.sm th{padding:6px;overflow-wrap:anywhere}
+.rr{display:inline-block;line-height:0}
+.rx small{display:block;font-size:11.5px;color:var(--ac);font-weight:600;margin-top:2px;text-align:center}
+.bp{direction:ltr;margin:6px 0 12px}
+.bp .r{display:grid;grid-template-columns:96px 1fr 48px;align-items:center;gap:8px;margin:8px 0}
+.bp .n{font-weight:700;font-size:14.5px;line-height:1.2}.bp .n small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+.bp .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bp .b i{display:block;height:100%;background:var(--ac);border-radius:6px}
+.bp .t{font-weight:700;font-size:14px;text-align:right}
+</style>
+<div class="view on" id="v-bpsol">
+<h1>Boiling Point &amp; Solubility</h1>
+<div class="card">
+<h2>Boiling point</h2>
+<div class="tw sm"><table>
+<tr><th>Compound</th><th>Between molecules</th></tr>
+<tr><td>Carboxylic acid</td><td>H-bond (dimer)</td></tr>
+<tr><td>Alcohol</td><td>H-bond</td></tr>
+<tr><td>Amine</td><td>H-bond (weaker)</td></tr>
+<tr><td>Aldehyde / Ketone</td><td>dipole–dipole</td></tr>
+<tr><td>Ether</td><td>dipole–dipole (weak)</td></tr>
+<tr><td>Alkane</td><td>London forces</td></tr>
+</table></div>
+<p>من الأعلى للأقل. الـ <span dir="ltr">H-bond</span> أقوى من الـ <span dir="ltr">dipole–dipole</span>، والـ <span dir="ltr">London</span> أضعفهم.</p>
+</div>
+<div class="card">
+<h2>Solubility</h2>
+<div class="tw sm"><table>
+<tr><th>Compound</th><th>With water</th></tr>
+<tr><td>Carboxylic acid</td><td>donor + acceptor</td></tr>
+<tr><td>Alcohol</td><td>donor + acceptor</td></tr>
+<tr><td>Amine</td><td>donor + acceptor</td></tr>
+<tr><td>Aldehyde / Ketone</td><td>acceptor only</td></tr>
+<tr><td>Ether</td><td>acceptor only</td></tr>
+<tr><td>Alkane</td><td>none</td></tr>
+</table></div>
+<p>كل ما زادت الكربونات قلّت الذوبانية (حوالي ٤ كربونات).</p>
+</div>
+</div>
+
+</main>
+</body>
+</html>

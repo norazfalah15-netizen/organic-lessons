@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aldehydes & Ketones</title>
+<meta name="claude:search" content="Study page for the organic chemistry lecture on aldehydes and ketones, with short cards, drawings and brief Arabic explanations.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* IDEA a clean lab notebook. COLOUR white, ink, one blue. TYPE IBM Plex Sans Arabic. LAYOUT one column, big buttons. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--ink:light-dark(#1b1f24,#e8ebef);--mut:light-dark(#5b6470,#9aa3ad);--line:light-dark(#e6e9ed,#262b31);--ac:light-dark(#2b74c4,#5aa2ea);--card:light-dark(#f6f8fa,#181c21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:10px 0 22px;direction:ltr;text-align:right}
+h2{font-size:19px;margin:0 0 10px;direction:ltr;text-align:right;color:var(--ac)}
+p{margin:10px 0}b{font-weight:700}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ring" viewBox="0 0 40 44"><polygon points="20,3 36.5,12.5 36.5,31.5 20,41 3.5,31.5 3.5,12.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="22" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<main>
+<style>
+.btn{display:block;padding:22px 20px;margin:0 0 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;direction:ltr;text-align:right}
+.btn:hover,.btn:focus-visible{border-color:var(--ac);outline:none}
+.back{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:22px}
+</style>
+<style>
+.st{display:block;max-width:100%;height:auto;margin:0 auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.g>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-weight:600;font-size:15px}
+.g>div b{display:block;color:var(--ac);margin-top:6px}
+.fig{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+span[dir=ltr]{display:inline-block;white-space:nowrap}
+.tw{direction:ltr}
+.gk{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px 6px;text-align:left}
+.dn{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
+ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
+</style>
+<style>
+.tree{direction:ltr;margin:6px 0}
+.root{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px}
+.br{margin-left:4px;padding-top:12px;font-size:15px}
+.leaf{position:relative;padding:6px 0 12px 22px;border-left:2px solid var(--line)}
+.leaf:last-child{border-left-color:transparent;padding-bottom:0}
+.leaf::before{content:"";position:absolute;left:-2px;top:0;width:16px;height:26px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);border-bottom-left-radius:10px}
+.leaf .k{display:inline-block;padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
+.leaf .k{vertical-align:middle;line-height:1.25}.leaf .k small{display:block;font-size:12.5px;color:var(--ac)}
+.leaf .to{color:var(--mut)}.leaf .v{font-weight:700;color:var(--ac)}
+.leaf:has(.mol){padding-right:68px;min-height:74px}.leaf:has(.mol) .e{margin-right:-60px}.mol{position:absolute;right:-8px;top:4px;width:76px;height:auto}
+.cn{direction:ltr;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;row-gap:4px;font-weight:700;max-width:270px;margin:0 auto}
+.cn .c{position:relative;font-size:17px}.cn .c:not(.l)::after{content:"";position:absolute;left:calc(50% + 10px);right:calc(-50% + 10px);top:50%;border-top:2px solid var(--ink)}.cn .c.w::after{right:calc(-50% + 30px)}
+.cn .n{color:var(--ac);font-size:15px}.cn .gr{font-size:15px}.cn .gr small{display:block;font-size:11.5px;font-weight:600;color:var(--mut);line-height:1.3}
+.leaf .e{display:block;color:var(--mut);font-size:13.5px;margin-top:4px}
+</style>
+<style>
+.lgrp{direction:ltr;display:flex;align-items:center;gap:10px;margin:18px 0 4px;font-weight:700;font-size:16px}
+.lgrp:first-of-type{margin-top:4px}
+.lgrp i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff}
+.lnote{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+.lrow{direction:ltr;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:6px 0}
+.lrow b{font-size:15.5px}.lst{font-weight:600;font-size:17px;white-space:nowrap}
+.lup{direction:ltr;text-align:center;font-weight:700;color:var(--ac);margin:4px 0 12px}
+</style>
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 18px}
+.rx{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-weight:600;font-size:16px}
+.rx>span{white-space:nowrap}
+.rx svg{width:30px;height:33px;vertical-align:middle}
+.ar{display:inline-flex;flex-direction:column;align-items:center;font-size:12.5px;font-weight:600;color:var(--ac);line-height:1.3;padding:0 2px}
+.ar::after{content:"";display:block;width:100%;min-width:46px;height:9px;margin-top:2px;background:var(--ink);clip-path:polygon(0 3.7px,calc(100% - 8px) 3.7px,calc(100% - 8px) 0,100% 4.5px,calc(100% - 8px) 9px,calc(100% - 8px) 5.3px,0 5.3px)}
+.pr{color:var(--ac)}
+.no{color:var(--mut)}
+.tw{overflow-x:auto;margin:10px 0}
+table{direction:ltr;border-collapse:collapse;width:100%;font-size:14.5px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:700}
+.order{direction:ltr;text-align:center;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-size:15.5px}
+</style>
+<style>.rx.dr{flex-wrap:nowrap;justify-content:center;gap:6px;padding:12px 6px}.rx.dr .ar{font-size:12px}</style>
+<style>
+.g2{direction:ltr;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
+.g2>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-weight:600;font-size:15px}
+.g2>div b{display:block;color:var(--ac);margin-top:4px}
+.st text{unicode-bidi:isolate;direction:ltr}
+</style>
+<style>
+.rx svg.rg{width:62px;height:auto;vertical-align:middle;display:inline-block}
+.exl{direction:ltr}.exl .e{padding:9px 0;border-top:1px solid var(--line)}.exl .e:first-child{border-top:0}.exl .f{font-size:14.5px;color:var(--mut);overflow-wrap:anywhere}.exl .nm{font-weight:700;color:var(--ac);font-size:16px}.exl .rr svg{width:44px;height:auto}
+.tw.sm table{table-layout:fixed;font-size:12.5px}.tw.sm td,.tw.sm th{padding:6px;overflow-wrap:anywhere}
+.rr{display:inline-block;line-height:0}
+.rx small{display:block;font-size:11.5px;color:var(--ac);font-weight:600;margin-top:2px;text-align:center}
+.bp{direction:ltr;margin:6px 0 12px}
+.bp .r{display:grid;grid-template-columns:96px 1fr 48px;align-items:center;gap:8px;margin:8px 0}
+.bp .n{font-weight:700;font-size:14.5px;line-height:1.2}.bp .n small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+.bp .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bp .b i{display:block;height:100%;background:var(--ac);border-radius:6px}
+.bp .t{font-weight:700;font-size:14px;text-align:right}
+</style>
+<div class="view on" id="v-home">
+<h1>Aldehydes &amp; Ketones</h1>
+<div class="card">
+<svg class="st" viewBox="0 0 300 150" width="320" role="img" aria-label="carbonyl attacked by nucleophile">
+<g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"><line x1="196" y1="34" x2="196" y2="62"/><line x1="204" y1="34" x2="204" y2="62"/><line x1="168" y1="112" x2="193" y2="92"/><line x1="232" y1="112" x2="207" y2="92"/></g>
+<path d="M92 96 C 118 60, 150 62, 186 78" stroke="var(--ac)" stroke-width="2.4" fill="none"/><polygon points="188,79 176,70 174,83" fill="var(--ac)"/>
+<g font-family="inherit" font-weight="700" text-anchor="middle"><text x="200" y="28" font-size="22" fill="#e07b1a">O</text><text x="200" y="86" font-size="18">C</text><text x="252" y="26" font-size="15" fill="#e07b1a">δ⁻</text><text x="236" y="84" font-size="15" fill="var(--ac)">δ⁺</text><text x="72" y="104" font-size="20" fill="var(--ac)">Nu⁻</text><text x="150" y="128" font-size="17">R</text><text x="250" y="128" font-size="17">R′ / H</text></g></svg>
+<p>الأوكسجين يسحب الإلكترونات، فالكربون <span dir="ltr">δ⁺</span> وهذا اللي يجذب الـ <span dir="ltr">nucleophile</span>.</p>
+</div>
+<a class="btn" href="#struct">Structure &amp; Nomenclature</a>
+<a class="btn" href="#ald-phys">Physical Properties</a>
+<a class="btn" href="#ald-prep">Preparation</a>
+<a class="btn" href="#ald-rx">Reactions</a>
+</div>
+
+<div class="view" id="v-struct">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Structure &amp; Nomenclature</h1>
+<div class="card">
+<h2>Aldehyde vs Ketone</h2>
+<div class="g2"><div><svg class="st" viewBox="0 0 160 110" width="110" role="img" aria-label="carbonyl">
+<g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"><line x1="76" y1="38" x2="76" y2="62"/><line x1="84" y1="38" x2="84" y2="62"/><line x1="44" y1="88" x2="73" y2="68"/><line x1="116" y1="88" x2="87" y2="68"/></g>
+<g font-family="inherit" font-weight="700" font-size="20" text-anchor="middle"><text x="80" y="30" fill="#e07b1a">O</text><text x="80" y="82" font-size="15" fill="currentColor">C</text><text x="30" y="100">R</text><text x="130" y="100" fill="var(--ac)">H</text></g></svg><span style="display:block;margin-top:4px">Aldehyde</span><b>R–CO–H</b></div><div><svg class="st" viewBox="0 0 160 110" width="110" role="img" aria-label="carbonyl">
+<g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"><line x1="76" y1="38" x2="76" y2="62"/><line x1="84" y1="38" x2="84" y2="62"/><line x1="44" y1="88" x2="73" y2="68"/><line x1="116" y1="88" x2="87" y2="68"/></g>
+<g font-family="inherit" font-weight="700" font-size="20" text-anchor="middle"><text x="80" y="30" fill="#e07b1a">O</text><text x="80" y="82" font-size="15" fill="currentColor">C</text><text x="30" y="100">R</text><text x="130" y="100" fill="currentColor">R′</text></g></svg><span style="display:block;margin-top:4px">Ketone</span><b>R–CO–R′</b></div></div>
+<p>الـ <span dir="ltr">aldehyde</span> على الـ <span dir="ltr">C=O</span> مربوط <span dir="ltr">H</span> واحد على الأقل. الـ <span dir="ltr">ketone</span> مربوط فيه مجموعتين كربون.</p>
+</div>
+<div class="card">
+<h2>α-carbon &amp; aldehydic H</h2>
+<svg class="st" viewBox="0 0 330 130" width="340" role="img" aria-label="alpha carbon">
+<g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"><line x1="68" y1="84" x2="84" y2="84"/><line x1="138" y1="84" x2="156" y2="84"/><line x1="192" y1="84" x2="212" y2="84"/><line x1="172" y1="62" x2="172" y2="36"/><line x1="180" y1="62" x2="180" y2="36"/></g>
+<g font-family="inherit" font-weight="700" text-anchor="middle" font-size="19"><text x="42" y="91">CH₃</text><text x="110" y="91" fill="var(--ac)">CH₂</text><text x="176" y="91">C</text><text x="176" y="28" fill="#e07b1a">O</text><text x="230" y="91" fill="#e07b1a">H</text></g>
+<g font-family="inherit" font-size="14" font-weight="600" text-anchor="middle"><text x="110" y="116" fill="var(--ac)">α-carbon</text><text x="262" y="116" fill="#e07b1a">aldehydic H</text></g></svg>
+<p>الـ <span dir="ltr">α-carbon</span> هو الكربون اللي جنب الـ <span dir="ltr">C=O</span>، والـ <span dir="ltr">H</span> اللي عليه هو <span dir="ltr">α-hydrogen</span> (نحتاجه بالـ <span dir="ltr">aldol</span>). الـ <span dir="ltr">H</span> على الـ <span dir="ltr">C=O</span> نفسه اسمه <span dir="ltr">aldehydic H</span>، وهو بالـ <span dir="ltr">aldehyde</span> بس.</p>
+</div>
+<div class="card">
+<h2>Naming steps</h2>
+<ol class="steps">
+<li>أطول سلسلة فيها الـ <span dir="ltr">C=O</span> → الاسم الأساس (<span dir="ltr">pent, hex…</span>)</li>
+<li>الرابطة بالسلسلة: <span dir="ltr">–an</span> / <span dir="ltr">–en</span> / <span dir="ltr">–yn</span></li>
+<li>الـ group الأهم يصير suffix: <span dir="ltr">–al</span> للـ aldehyde، <span dir="ltr">–one</span> للـ ketone</li>
+<li>الترقيم من الطرف الأقرب للـ <span dir="ltr">C=O</span></li>
+<li>الباقي prefixes مرتبة <span dir="ltr">alphabetically</span></li>
+</ol>
+<p>الـ <span dir="ltr">aldehyde</span> دايماً <span dir="ltr">C1</span> فما نكتب له رقم.</p>
+</div>
+<div class="card">
+<h2>Priority</h2>
+<div class="order">Aldehyde &gt; Ketone &gt; Alcohol &gt; Amine</div>
+<div class="tw sm"><table><tr><th>Group</th><th>Suffix</th><th>Prefix</th></tr><tr><td>Aldehyde</td><td>–al</td><td>oxo</td></tr><tr><td>Ketone</td><td>–one</td><td>oxo</td></tr><tr><td>Alcohol</td><td>–ol</td><td>hydroxy</td></tr><tr><td>Amine</td><td>–amine</td><td>amino</td></tr></table></div>
+<p>اللي معه أعلى أولوية يصير الـ suffix، والباقي prefixes.</p>
+</div>
+<div class="card">
+<h2>Examples</h2>
+<div class="exl"><div class="e"><div class="f">CH₃CH₂CH₂CH₂CH₂CHO</div><div class="nm">Hexanal</div></div><div class="e"><div class="f">CH₃COCH₂CH₂CH₂CH₃</div><div class="nm">2-Hexanone</div></div><div class="e"><div class="f">CH₃CH₂COCH₂C(CH₃)₃</div><div class="nm">5,5-Dimethyl-3-hexanone</div></div><div class="e"><div class="f">CH₃COCH₂COCH₃</div><div class="nm">2,4-Pentanedione</div></div><div class="e"><div class="f">CH₃CH(OH)CH₂COCH₃</div><div class="nm">4-Hydroxy-2-pentanone</div></div><div class="e"><div class="f">CH₃CH(NH₂)CH₂COCH₂CHO</div><div class="nm">5-Amino-3-oxohexanal</div></div><div class="e"><div class="f">CH₃COC≡CCH₂OH</div><div class="nm">5-Hydroxy-3-pentyn-2-one</div></div><div class="e"><div class="f">(CH₃)₂C=CHCH₂CH₂C(CH₃)=CHCHO</div><div class="nm">3,7-Dimethyl-2,6-octadienal</div></div><div class="e"><div class="f"><span class="rr"><svg class="rg" viewBox="0 0 80 78" width="44" height="43" aria-hidden="true"><polygon points="40.0,33.0 56.5,42.5 56.5,61.5 40.0,71.0 23.5,61.5 23.5,42.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><line x1="37.5" y1="33.0" x2="37.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><line x1="42.5" y1="33.0" x2="42.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><text x="40.0" y="13.0" text-anchor="middle" font-size="15" font-weight="700" fill="#e07b1a" font-family="inherit">O</text></svg></span></div><div class="nm">Cyclohexanone</div></div><div class="e"><div class="f"><span class="rr"><svg class="rg" viewBox="0 0 80 78" width="44" height="43" aria-hidden="true"><polygon points="40.0,33.0 59.0,52.0 40.0,71.0 21.0,52.0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><line x1="37.5" y1="33.0" x2="37.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><line x1="42.5" y1="33.0" x2="42.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><text x="40.0" y="13.0" text-anchor="middle" font-size="15" font-weight="700" fill="#e07b1a" font-family="inherit">O</text></svg></span></div><div class="nm">Cyclobutanone</div></div></div><p>الـ <span dir="ltr">C=O</span> إذا ما كان الأهم يصير <span dir="ltr">oxo</span> (مثل <span dir="ltr">3-oxo</span>).</p>
+</div>
+</div>
+<div class="view" id="v-ald-phys">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Physical Properties</h1>
+<div class="card">
+<h2>Boiling point</h2>
+<div class="bp">
+<div class="r"><div class="n">Butane<small>CH₃CH₂CH₂CH₃</small></div><div class="b"><i style="width:6%"></i></div><div class="t">−1°C</div></div>
+<div class="r"><div class="n">Propanal<small>CH₃CH₂CHO</small></div><div class="b"><i style="width:50%"></i></div><div class="t">49°C</div></div>
+<div class="r"><div class="n">1-Propanol<small>CH₃CH₂CH₂OH</small></div><div class="b"><i style="width:98%"></i></div><div class="t">97°C</div></div>
+</div><div class="order">Alkane &lt; Aldehyde / Ketone &lt; Alcohol</div><p>الـ <span dir="ltr">C=O</span> قطبي (<span dir="ltr">dipole–dipole</span>) فيغلي أعلى من الـ <span dir="ltr">alkane</span>.</p><p>بس ما فيه <span dir="ltr">O–H</span> فما يسوي <span dir="ltr">H-bond</span> بين جزيئاته، فيغلي أقل من الـ <span dir="ltr">alcohol</span>.</p>
+</div>
+<div class="card">
+<h2>Solubility</h2>
+<svg class="st" viewBox="0 0 300 120" width="300" role="img" aria-label="H-bond with water">
+<g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"><line x1="140" y1="62" x2="140" y2="84"/><line x1="146" y1="62" x2="146" y2="84"/><line x1="143" y1="84" x2="120" y2="100"/><line x1="143" y1="84" x2="166" y2="100"/></g>
+<g stroke="var(--ac)" stroke-width="2" stroke-dasharray="3 4" fill="none"><line x1="132" y1="50" x2="104" y2="38"/><line x1="154" y1="50" x2="182" y2="38"/></g>
+<g font-family="inherit" font-weight="700" text-anchor="middle"><text x="143" y="56" font-size="20" fill="#e07b1a">O</text><text x="80" y="36" font-size="16" fill="var(--ac)">H₂O</text><text x="208" y="36" font-size="16" fill="var(--ac)">H₂O</text></g></svg><p>الأكسجين بالـ <span dir="ltr">C=O</span> يقبل <span dir="ltr">H-bond</span> من الماء، عشان جذي الصغار (حوالي ٤ كربونات أو أقل) تذوب بالماء.</p><p>هو <span dir="ltr">H-bond acceptor</span> بس، مو <span dir="ltr">donor</span>.</p>
+</div>
+
+</div>
+<div class="view" id="v-ald-prep">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Preparation</h1>
+<div class="card">
+<h2>1. Hydration of alkyne</h2>
+<div class="rx"><span>R–C≡C–H</span><span>+ H₂O</span><span class="ar">H₂SO₄<small>HgSO₄</small></span><span class="pr">R–CO–CH₃</span></div><p>يتكون <span dir="ltr">enol</span> أول، وبعدين يتحول لـ <span dir="ltr">ketone</span>. الـ <span dir="ltr">alkyne</span> الطرفي يعطي <span dir="ltr">methyl ketone</span>.</p><div class="rx"><span><svg><use href="#ring"/></svg></span><span>–C≡CH</span><span>+ H₂O</span><span class="ar">H₂SO₄<small>HgSO₄</small></span><span><svg><use href="#ring"/></svg></span><span class="pr">–CO–CH₃</span></div>
+</div>
+<div class="card">
+<h2>2. Ozonolysis of alkene</h2>
+<div class="rx"><span>R₂C=CR₂</span><span class="ar">1) O₃<small>2) Zn / H₂O</small></span><span class="pr">2 R₂C=O</span></div><p>الـ <span dir="ltr">C=C</span> ينقطع وكل جهة تصير <span dir="ltr">C=O</span> (أي <span dir="ltr">aldehyde</span> أو <span dir="ltr">ketone</span>).</p><div class="rx"><span><svg class="rg" viewBox="0 0 80 78" width="64" height="62" aria-hidden="true"><polygon points="40.0,33.0 56.5,42.5 56.5,61.5 40.0,71.0 23.5,61.5 23.5,42.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><line x1="40.0" y1="33.0" x2="40.0" y2="16.0" stroke="currentColor" stroke-width="2.2"/><text x="40.0" y="13.0" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ac)" font-family="inherit">CH₃</text><line x1="42.5" y1="38.6" x2="50.4" y2="43.2" stroke="currentColor" stroke-width="2.2"/></svg></span><span class="ar">1) O₃<small>2) Zn / H₂O</small></span><span class="pr">CH₃–CO–(CH₂)₄–CHO</span></div>
+</div>
+<div class="card">
+<h2>3. Oxidation of alcohols</h2>
+<div class="rx"><span>1° alcohol</span><span class="ar">PCC</span><span class="pr">Aldehyde</span></div><div class="rx"><span>2° alcohol</span><span class="ar">PCC / KMnO₄</span><span class="pr">Ketone</span></div><div class="rx"><span>3° alcohol</span><span class="ar">oxidant</span><span><span class="no">no reaction</span></span></div><p>الـ <span dir="ltr">1° alcohol</span> مع oxidant قوي (<span dir="ltr">KMnO₄</span>) يكمل لين <span dir="ltr">carboxylic acid</span>. الـ <span dir="ltr">PCC</span> يوقفه عند الـ <span dir="ltr">aldehyde</span>.</p>
+</div>
+<div class="card">
+<h2>4. Friedel–Crafts acylation</h2>
+<div class="rx"><span><svg><use href="#ring"/></svg></span><span>+ R–COCl</span><span class="ar">AlCl₃</span><span><svg><use href="#ring"/></svg></span><span class="pr">–CO–R</span></div><p>يعطي <span dir="ltr">aromatic ketone</span>. هذا نفس تفاعل الـ <span dir="ltr">acylation</span> بمحاضرة الـ <span dir="ltr">benzene</span>.</p>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw sm"><table><tr><th>Method</th><th>Starting material</th><th>Reagent</th><th>Product</th></tr><tr><td>Hydration</td><td>Alkyne</td><td>H₂O, H₂SO₄, HgSO₄</td><td>Ketone</td></tr><tr><td>Ozonolysis</td><td>Alkene</td><td>1) O₃  2) Zn / H₂O</td><td>Aldehyde / Ketone</td></tr><tr><td>Oxidation</td><td>1° alcohol</td><td>PCC</td><td>Aldehyde</td></tr><tr><td>Oxidation</td><td>2° alcohol</td><td>PCC / KMnO₄</td><td>Ketone</td></tr><tr><td>Acylation</td><td>Benzene</td><td>RCOCl, AlCl₃</td><td>Aromatic ketone</td></tr></table></div>
+</div>
+
+</div>
+<div class="view" id="v-ald-rx">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Reactions</h1>
+<a class="btn" href="#ald-redox">Oxidation &amp; Reduction</a>
+<a class="btn" href="#ald-add">Nucleophilic addition</a>
+<a class="btn" href="#ald-nit">Nitrogen derivatives</a>
+<a class="btn" href="#ald-aldol">Tautomerism &amp; Aldol</a>
+</div>
+<div class="view" id="v-ald-redox">
+<a class="back" href="#ald-rx" aria-label="رجوع">←</a>
+<h1>Oxidation &amp; Reduction</h1>
+<div class="card">
+<h2>Oxidation — Tollens test</h2>
+<div class="rx"><span>R–CHO</span><span class="ar">Ag(NH₃)₂OH</span><span class="pr">R–COO⁻</span><span>+ Ag ↓</span></div><div class="rx"><span>R–CO–R′</span><span class="ar">Ag(NH₃)₂OH</span><span><span class="no">no reaction</span></span></div><p>الـ <span dir="ltr">aldehyde</span> يتأكسد بسهولة (فيه <span dir="ltr">aldehydic H</span>) والـ <span dir="ltr">Ag⁺</span> يتحول لفضة تلصق على الزجاج مثل المرآة. الـ <span dir="ltr">ketone</span> ما يتأكسد.</p>
+</div>
+<div class="card">
+<h2>Reduction</h2>
+<div class="rx"><span>R–CHO</span><span class="ar">1) NaBH₄<small>2) H₃O⁺</small></span><span class="pr">R–CH₂OH</span></div><div class="rx"><span>R–CO–R′</span><span class="ar">1) NaBH₄<small>2) H₃O⁺</small></span><span class="pr">R–CH(OH)–R′</span></div><p>الـ <span dir="ltr">aldehyde</span> يعطي <span dir="ltr">1° alcohol</span> والـ <span dir="ltr">ketone</span> يعطي <span dir="ltr">2° alcohol</span>.</p><p>الـ <span dir="ltr">NaBH₄</span> يختزل الـ <span dir="ltr">C=O</span> بس، والـ <span dir="ltr">C=C</span> يبقى.</p>
+</div>
+<div class="card">
+<h2>Examples</h2>
+<div class="rx"><span><svg class="rg" viewBox="0 0 80 78" width="64" height="62" aria-hidden="true"><polygon points="40.0,33.0 58.1,46.1 51.2,67.4 28.8,67.4 21.9,46.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><line x1="37.5" y1="33.0" x2="37.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><line x1="42.5" y1="33.0" x2="42.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><text x="40.0" y="13.0" text-anchor="middle" font-size="15" font-weight="700" fill="#e07b1a" font-family="inherit">O</text><line x1="45.4" y1="64.0" x2="34.6" y2="64.0" stroke="currentColor" stroke-width="2.2"/></svg></span><span class="ar">1) NaBH₄<small>2) H₃O⁺</small></span><span><svg class="rg" viewBox="0 0 80 78" width="64" height="62" aria-hidden="true"><polygon points="40.0,33.0 58.1,46.1 51.2,67.4 28.8,67.4 21.9,46.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><line x1="40.0" y1="33.0" x2="40.0" y2="16.0" stroke="currentColor" stroke-width="2.2"/><text x="40.0" y="13.0" text-anchor="middle" font-size="15" font-weight="700" fill="#e07b1a" font-family="inherit">OH</text><line x1="45.4" y1="64.0" x2="34.6" y2="64.0" stroke="currentColor" stroke-width="2.2"/></svg></span></div><div class="rx"><span>CH₃–CO–CH₂CH₃</span><span class="ar">1) NaBH₄<small>2) H₃O⁺</small></span><span class="pr">CH₃–CH(OH)–CH₂CH₃</span></div>
+</div>
+
+</div>
+<div class="view" id="v-ald-add">
+<a class="back" href="#ald-rx" aria-label="رجوع">←</a>
+<h1>Nucleophilic addition</h1>
+<div class="card">
+<h2>Reaction sites</h2>
+<p>الـ <span dir="ltr">Nu</span> يهاجم الكربون، لأن عليه <span dir="ltr">δ⁺</span>.</p><p>الـ <span dir="ltr">H⁺</span> والـ <span dir="ltr">E⁺</span> يروحون للأكسجين، لأن عليه <span dir="ltr">δ⁻</span> وفيه <span dir="ltr">two lone pairs</span>.</p>
+</div>
+<div class="card">
+<h2>Base-initiated</h2>
+<div class="rx"><span>R₂C=O</span><span>+ Nu⁻</span><span class="ar">1</span><span>R₂C(O⁻)–Nu</span><span class="ar">2<small>H–Nu</small></span><span class="pr">R₂C(OH)–Nu</span></div><ol class="steps"><li>الـ <span dir="ltr">Nu⁻</span> يهاجم الكربون</li><li>الـ <span dir="ltr">π</span> يروح للأكسجين ويتكون <span dir="ltr">alkoxide</span></li><li>الأكسجين ياخذ <span dir="ltr">H⁺</span></li></ol>
+</div>
+<div class="card">
+<h2>Acid-initiated</h2>
+<div class="rx"><span>R₂C=O</span><span>+ H⁺</span><span class="ar">1</span><span>R₂C⁺–OH</span><span class="ar">2<small>Nu⁻</small></span><span class="pr">R₂C(OH)–Nu</span></div><ol class="steps"><li>الـ <span dir="ltr">H⁺</span> على الأكسجين: <span dir="ltr">carbocation</span></li><li>الـ <span dir="ltr">Nu⁻</span> يروح للكربون</li></ol>
+</div>
+<div class="card">
+<h2>Addition products</h2>
+<div class="tw sm"><table><tr><th>Nucleophile</th><th>Product</th></tr><tr><td>R′OH, H⁺</td><td>Hemiacetal → (+ R′OH) Acetal</td></tr><tr><td>H₂O</td><td>Hydrate (gem-diol) R₂C(OH)₂</td></tr><tr><td>1) R′MgX  2) H₃O⁺</td><td>Alcohol</td></tr><tr><td>HCN</td><td>Cyanohydrin R₂C(OH)CN</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Alcohol → acetal</h2>
+<div class="rx"><span>R–CHO</span><span class="ar">R′OH, H⁺</span><span>Hemiacetal</span><span class="ar">R′OH, H⁺</span><span class="pr">Acetal</span></div><div class="rx"><span>CH₃COCH₃</span><span class="ar">2 CH₃OH<small>H⁺</small></span><span class="pr">(CH₃)₂C(OCH₃)₂</span></div><p>الأخير <span dir="ltr">2,2-dimethoxypropane</span> (<span dir="ltr">acetal</span>).</p>
+</div>
+<div class="card">
+<h2>Grignard</h2>
+<div class="rx"><span>Aldehyde / Ketone</span><span class="ar">1) R′MgX<small>2) H₃O⁺</small></span><span class="pr">Alcohol</span></div><div class="tw sm"><table><tr><th>Carbonyl</th><th>Product</th></tr><tr><td>Formaldehyde</td><td>1° alcohol</td></tr><tr><td>Other aldehyde</td><td>2° alcohol</td></tr><tr><td>Ketone</td><td>3° alcohol</td></tr></table></div><div class="rx"><span><svg><use href="#ring"/></svg></span><span>–CO–CH₃</span><span class="ar">1) C₂H₅MgBr<small>2) H₂O / H⁺</small></span><span><svg><use href="#ring"/></svg></span><span class="pr">–C(OH)(CH₃)CH₂CH₃</span></div><p>الـ <span dir="ltr">Grignard</span> مرّ علينا بمحاضرة الأحماض: مع الـ <span dir="ltr">CO₂</span> يعطي <span dir="ltr">carboxylic acid</span>، ومع الـ <span dir="ltr">ester</span> يعطي <span dir="ltr">3° alcohol</span>.</p>
+</div>
+<div class="card">
+<h2>Water</h2>
+<div class="rx"><span>R₂C=O</span><span>+ H₂O</span><span class="ar">H⁺ / OH⁻</span><span class="pr">R₂C(OH)₂</span></div><p>الـ <span dir="ltr">hydrate</span> غير ثابت عادةً.</p>
+</div>
+
+</div>
+<div class="view" id="v-ald-nit">
+<a class="back" href="#ald-rx" aria-label="رجوع">←</a>
+<h1>Nitrogen derivatives</h1>
+<div class="card">
+<h2>Nitrogen derivatives</h2>
+<div class="tw sm"><table><tr><th>Nucleophile</th><th>Product</th><th>C=N–</th></tr><tr><td>R′NH₂</td><td>Imine (Schiff base)</td><td>C=N–R′</td></tr><tr><td>NH₂OH</td><td>Oxime</td><td>C=N–OH</td></tr><tr><td>NH₂NH₂</td><td>Hydrazone</td><td>C=N–NH₂</td></tr><tr><td>C₆H₅NHNH₂</td><td>Phenylhydrazone</td><td>C=N–NH–C₆H₅</td></tr></table></div><p>كلها + <span dir="ltr">H₂O</span>. الـ <span dir="ltr">C=O</span> يصير <span dir="ltr">C=N</span>.</p>
+</div>
+<div class="card">
+<h2>Examples</h2>
+<div class="rx"><span><svg class="rg" viewBox="0 0 80 78" width="64" height="62" aria-hidden="true"><polygon points="40.0,33.0 58.1,46.1 51.2,67.4 28.8,67.4 21.9,46.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><line x1="37.5" y1="33.0" x2="37.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><line x1="42.5" y1="33.0" x2="42.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><text x="40.0" y="13.0" text-anchor="middle" font-size="15" font-weight="700" fill="#e07b1a" font-family="inherit">O</text></svg></span><span>+ CH₃NH₂</span><span><svg class="rg" viewBox="0 0 80 78" width="64" height="62" aria-hidden="true"><polygon points="40.0,33.0 58.1,46.1 51.2,67.4 28.8,67.4 21.9,46.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><line x1="37.5" y1="33.0" x2="37.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><line x1="42.5" y1="33.0" x2="42.5" y2="16.0" stroke="currentColor" stroke-width="2.2"/><text x="40.0" y="13.0" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ac)" font-family="inherit">N–CH₃</text></svg></span><span>+ H₂O</span></div><div class="rx"><span>CH₃COCH₃</span><span>+ NH₂NH₂</span><span class="pr">(CH₃)₂C=N–NH₂</span><span>+ H₂O</span></div>
+</div>
+
+</div>
+<div class="view" id="v-ald-aldol">
+<a class="back" href="#ald-rx" aria-label="رجوع">←</a>
+<h1>Tautomerism &amp; Aldol</h1>
+<div class="card">
+<h2>Keto ⇌ Enol</h2>
+<div class="rx"><span>R–CO–CH₂R′</span><span>⇌</span><span class="pr">R–C(OH)=CHR′</span></div><div class="g2"><div>Keto<b>C=O</b></div><div>Enol<b>C=C–OH</b></div></div><p>نفس المركب بشكلين. الفرق: مكان الـ <span dir="ltr">H</span> ومكان الـ <span dir="ltr">double bond</span>.</p><p>هذا اسمه <span dir="ltr">tautomers</span>.</p><p>هم <span dir="ltr">structural isomers</span> يتحولون لبعض بسرعة.</p>
+</div>
+<div class="card">
+<h2>α-Hydrogen</h2>
+<p>الـ <span dir="ltr">H</span> على الكربون اللي جنب الـ <span dir="ltr">C=O</span>.</p><p>حمضي، لأن الـ <span dir="ltr">enolate</span> اللي يتكون ثابت بالـ <span dir="ltr">resonance</span> والشحنة تتوزع على الأكسجين.</p><div class="rx"><span>R–CO–CH₂R′</span><span class="ar">base</span><span>R–CO–CH⁻R′</span><span>↔</span><span>R–C(O⁻)=CHR′</span></div>
+</div>
+<div class="card">
+<h2>Aldol condensation</h2>
+<div class="rx"><span>2 R–CH₂–CHO</span><span class="ar">KOH</span><span class="pr">β-Hydroxy aldehyde</span></div><ol class="steps"><li>الـ <span dir="ltr">OH⁻</span> يشيل <span dir="ltr">α-H</span> ويتكون <span dir="ltr">enolate</span></li><li>الـ <span dir="ltr">enolate</span> يهاجم الـ <span dir="ltr">C=O</span> لجزيء ثاني ويتكون <span dir="ltr">alkoxide</span></li><li>الـ <span dir="ltr">alkoxide</span> ياخذ <span dir="ltr">H⁺</span> من الماء ويتكون <span dir="ltr">β-hydroxy aldehyde</span></li></ol><div class="rx"><span>β-Hydroxy aldehyde</span><span class="ar">– H₂O</span><span class="pr">α,β-Unsaturated aldehyde</span></div>
+</div>
+<div class="card">
+<h2>Crossed aldol</h2>
+<div class="rx"><span>(CH₃)₃C–CHO</span><span>+ CH₃COCH₃</span><span class="ar">OH⁻</span><span class="pr">(CH₃)₃C–CH(OH)–CH₂–CO–CH₃</span></div><p>الـ <span dir="ltr">(CH₃)₃C–CHO</span> ما عنده <span dir="ltr">α-H</span>، فما يقدر يكون الـ <span dir="ltr">enolate</span>. الـ <span dir="ltr">acetone</span> هو اللي يعطي الـ <span dir="ltr">enolate</span> ويهاجمه.</p>
+</div>
+
+</div>
+
+
+</main>
+
+<script>
+const show=()=>{const h=location.hash.slice(1)||'home';const v=document.getElementById('v-'+h)||document.getElementById('v-home');
+document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x===v));window.scrollTo(0,0)};
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>

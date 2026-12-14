@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carboxylic Acids</title>
+<meta name="claude:search" content="Study page for the organic chemistry lecture on carboxylic acids and their derivatives, with short cards, drawings and brief Arabic explanations.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* IDEA a clean lab notebook. COLOUR white, ink, one blue. TYPE IBM Plex Sans Arabic. LAYOUT one column, big buttons. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--ink:light-dark(#1b1f24,#e8ebef);--mut:light-dark(#5b6470,#9aa3ad);--line:light-dark(#e6e9ed,#262b31);--ac:light-dark(#2b74c4,#5aa2ea);--card:light-dark(#f6f8fa,#181c21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:10px 0 22px;direction:ltr;text-align:right}
+h2{font-size:19px;margin:0 0 10px;direction:ltr;text-align:right;color:var(--ac)}
+p{margin:10px 0}b{font-weight:700}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ring" viewBox="0 0 40 44"><polygon points="20,3 36.5,12.5 36.5,31.5 20,41 3.5,31.5 3.5,12.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="22" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<main>
+<style>
+.btn{display:block;padding:22px 20px;margin:0 0 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;direction:ltr;text-align:right}
+.btn:hover,.btn:focus-visible{border-color:var(--ac);outline:none}
+.back{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:22px}
+</style>
+<style>
+.st{display:block;max-width:100%;height:auto;margin:0 auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.g>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-weight:600;font-size:15px}
+.g>div b{display:block;color:var(--ac);margin-top:6px}
+.fig{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+span[dir=ltr]{display:inline-block;white-space:nowrap}
+.tw{direction:ltr}
+.gk{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px 6px;text-align:left}
+.dn{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
+ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
+</style>
+<style>
+.tree{direction:ltr;margin:6px 0}
+.root{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px}
+.br{margin-left:4px;padding-top:12px;font-size:15px}
+.leaf{position:relative;padding:6px 0 12px 22px;border-left:2px solid var(--line)}
+.leaf:last-child{border-left-color:transparent;padding-bottom:0}
+.leaf::before{content:"";position:absolute;left:-2px;top:0;width:16px;height:26px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);border-bottom-left-radius:10px}
+.leaf .k{display:inline-block;padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
+.leaf .k{vertical-align:middle;line-height:1.25}.leaf .k small{display:block;font-size:12.5px;color:var(--ac)}
+.leaf .to{color:var(--mut)}.leaf .v{font-weight:700;color:var(--ac)}
+.leaf:has(.mol){padding-right:68px;min-height:74px}.leaf:has(.mol) .e{margin-right:-60px}.mol{position:absolute;right:-8px;top:4px;width:76px;height:auto}
+.cn{direction:ltr;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;row-gap:4px;font-weight:700;max-width:270px;margin:0 auto}
+.cn .c{position:relative;font-size:17px}.cn .c:not(.l)::after{content:"";position:absolute;left:calc(50% + 10px);right:calc(-50% + 10px);top:50%;border-top:2px solid var(--ink)}.cn .c.w::after{right:calc(-50% + 30px)}
+.cn .n{color:var(--ac);font-size:15px}.cn .gr{font-size:15px}.cn .gr small{display:block;font-size:11.5px;font-weight:600;color:var(--mut);line-height:1.3}
+.leaf .e{display:block;color:var(--mut);font-size:13.5px;margin-top:4px}
+</style>
+<style>
+.lgrp{direction:ltr;display:flex;align-items:center;gap:10px;margin:18px 0 4px;font-weight:700;font-size:16px}
+.lgrp:first-of-type{margin-top:4px}
+.lgrp i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff}
+.lnote{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+.lrow{direction:ltr;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:6px 0}
+.lrow b{font-size:15.5px}.lst{font-weight:600;font-size:17px;white-space:nowrap}
+.lup{direction:ltr;text-align:center;font-weight:700;color:var(--ac);margin:4px 0 12px}
+</style>
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 18px}
+.rx{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-weight:600;font-size:16px}
+.rx>span{white-space:nowrap}
+.rx svg{width:30px;height:33px;vertical-align:middle}
+.ar{display:inline-flex;flex-direction:column;align-items:center;font-size:12.5px;font-weight:600;color:var(--ac);line-height:1.3;padding:0 2px}
+.ar::after{content:"";display:block;width:100%;min-width:46px;height:9px;margin-top:2px;background:var(--ink);clip-path:polygon(0 3.7px,calc(100% - 8px) 3.7px,calc(100% - 8px) 0,100% 4.5px,calc(100% - 8px) 9px,calc(100% - 8px) 5.3px,0 5.3px)}
+.pr{color:var(--ac)}
+.no{color:var(--mut)}
+.tw{overflow-x:auto;margin:10px 0}
+table{direction:ltr;border-collapse:collapse;width:100%;font-size:14.5px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:700}
+.order{direction:ltr;text-align:center;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-size:15.5px}
+</style>
+<style>.rx.dr{flex-wrap:nowrap;justify-content:center;gap:6px;padding:12px 6px}.rx.dr .ar{font-size:12px}</style>
+<style>
+.g2{direction:ltr;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
+.g2>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-weight:600;font-size:15px}
+.g2>div b{display:block;color:var(--ac);margin-top:4px}
+.st text{unicode-bidi:isolate;direction:ltr}
+</style>
+<style>
+.rx svg.rg{width:62px;height:auto;vertical-align:middle;display:inline-block}
+.exl{direction:ltr}.exl .e{padding:9px 0;border-top:1px solid var(--line)}.exl .e:first-child{border-top:0}.exl .f{font-size:14.5px;color:var(--mut);overflow-wrap:anywhere}.exl .nm{font-weight:700;color:var(--ac);font-size:16px}.exl .rr svg{width:44px;height:auto}
+.tw.sm table{table-layout:fixed;font-size:12.5px}.tw.sm td,.tw.sm th{padding:6px;overflow-wrap:anywhere}
+.rr{display:inline-block;line-height:0}
+.rx small{display:block;font-size:11.5px;color:var(--ac);font-weight:600;margin-top:2px;text-align:center}
+.bp{direction:ltr;margin:6px 0 12px}
+.bp .r{display:grid;grid-template-columns:96px 1fr 48px;align-items:center;gap:8px;margin:8px 0}
+.bp .n{font-weight:700;font-size:14.5px;line-height:1.2}.bp .n small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+.bp .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bp .b i{display:block;height:100%;background:var(--ac);border-radius:6px}
+.bp .t{font-weight:700;font-size:14px;text-align:right}
+</style>
+<div class="view on" id="v-home">
+<h1>Carboxylic Acids</h1>
+<a class="btn" href="#nom">Structure &amp; Nomenclature</a>
+<a class="btn" href="#phys">Physical Properties</a>
+<a class="btn" href="#acidity">Acidity</a>
+<a class="btn" href="#prep">Preparation</a>
+<a class="btn" href="#rx">Reactions</a>
+</div>
+
+<div class="view" id="v-nom">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Structure &amp; Nomenclature</h1>
+
+<div class="card">
+<div class="tree">
+<span class="root">Carboxylic acid &nbsp;R–COOH</span>
+<div class="br">
+<div class="leaf"><span class="k">Aliphatic<small>chain</small></span> <span class="to">→</span> <span class="v">-oic acid</span><span class="e">3‑bromopropanoic acid</span><svg class="mol" viewBox="0 0 88 64" role="img" aria-label="3-bromopropanoic acid"><g stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"><polyline points="17,43 24,36 34,44 44,36"/><line x1="42.3" y1="35" x2="42.3" y2="23"/><line x1="45.7" y1="35" x2="45.7" y2="23"/><line x1="44" y1="36" x2="55" y2="43"/></g><g fill="currentColor" font-size="11" font-weight="600"><text x="2" y="52">Br</text><text x="44" y="20" text-anchor="middle">O</text><text x="56" y="50">OH</text></g></svg></div>
+<div class="leaf"><span class="k">Aliphatic<small>ring</small></span> <span class="to">→</span> <span class="v">carboxylic acid</span><span class="e">3‑bromocyclopentanecarboxylic acid</span><svg class="mol" viewBox="0 0 88 64" role="img" aria-label="3-bromocyclopentanecarboxylic acid"><g stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"><polygon points="38,36 28.3,49.3 12.7,44.2 12.7,27.8 28.3,22.7"/><line x1="12.7" y1="27.8" x2="8" y2="20"/><line x1="38" y1="36" x2="52" y2="36"/><line x1="50.3" y1="35" x2="50.3" y2="23"/><line x1="53.7" y1="35" x2="53.7" y2="23"/><line x1="52" y1="36" x2="63" y2="43"/></g><g fill="currentColor" font-size="11" font-weight="600"><text x="0" y="16">Br</text><text x="52" y="20" text-anchor="middle">O</text><text x="64" y="50">OH</text></g></svg></div>
+<div class="leaf"><span class="k">Aromatic</span> <span class="to">→</span> <span class="v">benzoic acid</span><span class="e">4‑bromobenzoic acid</span><svg class="mol" viewBox="0 0 88 64" role="img" aria-label="4-bromobenzoic acid"><g stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"><polygon points="49,36 43,46.4 31,46.4 25,36 31,25.6 43,25.6"/><circle cx="37" cy="36" r="6.5"/><line x1="25" y1="36" x2="17" y2="36"/><line x1="49" y1="36" x2="60" y2="36"/><line x1="58.3" y1="35" x2="58.3" y2="23"/><line x1="61.7" y1="35" x2="61.7" y2="23"/><line x1="60" y1="36" x2="71" y2="43"/></g><g fill="currentColor" font-size="11" font-weight="600"><text x="2" y="40">Br</text><text x="60" y="20" text-anchor="middle">O</text><text x="72" y="50">OH</text></g></svg></div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="cn">
+<span class="c">C</span><span class="c">C</span><span class="c w">C</span><span class="c l">COOH</span>
+<span class="n">4</span><span class="n">3</span><span class="n">2</span><span class="n">1</span>
+<span class="gr">γ<small>gamma</small></span><span class="gr">β<small>beta</small></span><span class="gr">α<small>alpha</small></span><span class="gr"><small style="font-size:12px;color:var(--ink)">carboxyl carbon</small></span>
+</div>
+</div>
+
+<div class="card">
+<div class="tree">
+<span class="root">Derivatives</span>
+<div class="br">
+<div class="leaf"><span class="k">Acid chloride</span> <span class="to">→</span> <span class="v">-yl chloride</span><span class="e">propanoyl chloride</span></div>
+<div class="leaf"><span class="k">Acid anhydride</span> <span class="to">→</span> <span class="v">anhydride</span><span class="e">propanoic anhydride</span></div>
+<div class="leaf"><span class="k">Ester</span> <span class="to">→</span> <span class="v">alkyl + ‑ate</span><span class="e">ethyl propanoate</span></div>
+<div class="leaf"><span class="k">Amide</span> <span class="to">→</span> <span class="v">-amide</span><span class="e">propanamide</span></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="view" id="v-phys">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Physical Properties</h1>
+
+<div class="card">
+<h2>Boiling point</h2>
+<div class="lup">lowest ↓ highest</div>
+
+<div class="lgrp"><i>1</i>Non-polar</div>
+<p class="lnote">قوى ضعيفة بس. ما يذوبون بالماي.</p>
+<div class="lrow"><b>Alkane</b><span class="lst">C–C</span></div>
+<div class="lrow"><b>Alkene</b><span class="lst">C=C</span></div>
+<div class="lrow"><b>Alkyne</b><span class="lst">C≡C</span></div>
+
+<div class="lgrp"><i>2</i>Polar, no hydrogen bond to itself</div>
+<p class="lnote">ما عندهم <span dir="ltr">O–H</span> ولا <span dir="ltr">N–H</span>. الصغار يذوبون بالماي، إلا الـ <span dir="ltr">alkyl halide</span>.</p>
+<div class="lrow"><b>Ether</b><span class="lst">R–O–R′</span></div>
+<div class="lrow"><b>Alkyl halide</b><span class="lst">R–X</span></div>
+<div class="lrow"><b>Aldehyde</b><span class="lst"><svg viewBox="0 0 116 62" style="width:92px;height:auto;display:block" role="img" aria-label="R-C(=O)-H"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51">H</text></g></svg></span></div>
+<div class="lrow"><b>Ketone</b><span class="lst"><svg viewBox="0 0 122 62" style="width:97px;height:auto;display:block" role="img" aria-label="R-C(=O)-R′"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51">R′</text></g></svg></span></div>
+<div class="lrow"><b>Ester</b><span class="lst"><svg viewBox="0 0 134 62" style="width:107px;height:auto;display:block" role="img" aria-label="R-C(=O)-OR′"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51">OR′</text></g></svg></span></div>
+
+<div class="lgrp"><i>3</i>Hydrogen bonding</div>
+<p class="lnote">يمسكون بعض بروابط هيدروجينية. الصغار يذوبون بالماي زين.</p>
+<div class="lrow"><b>Amine</b><span class="lst">R–NH₂</span></div>
+<div class="lrow"><b>Alcohol</b><span class="lst">R–OH</span></div>
+<div class="lrow"><b>Carboxylic acid</b><span class="lst"><svg viewBox="0 0 128 62" style="width:102px;height:auto;display:block" role="img" aria-label="R-C(=O)-OH"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51">OH</text></g></svg></span></div>
+<div class="lrow"><b>Amide</b><span class="lst"><svg viewBox="0 0 138 62" style="width:110px;height:auto;display:block" role="img" aria-label="R-C(=O)-NH₂"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51">NH₂</text></g></svg></span></div>
+</div>
+
+<div class="card">
+<h2>Why the acid is so high: dimer</h2>
+<div class="fig"><svg class="st" viewBox="60 40 260 120" style="width:260px" role="img" aria-label="two carboxylic acid molecules joined by two hydrogen bonds"><g stroke="currentColor" stroke-width="2" fill="none"><line x1="82" y1="100" x2="103" y2="100"/><line x1="119" y1="89" x2="141" y2="66"/><line x1="123" y1="93" x2="145" y2="70"/><line x1="121" y1="109" x2="143" y2="132"/><line x1="159" y1="140" x2="177" y2="140"/><line x1="298" y1="100" x2="277" y2="100"/><line x1="259" y1="91" x2="237" y2="68"/><line x1="221" y1="60" x2="203" y2="60"/><line x1="261" y1="111" x2="239" y2="134"/><line x1="257" y1="107" x2="235" y2="130"/></g><g stroke="#1D9E75" stroke-width="3" stroke-dasharray="3 4" fill="none"><line x1="160" y1="60" x2="186" y2="60"/><line x1="194" y1="140" x2="220" y2="140"/></g><g fill="currentColor" font-size="18" font-weight="600" text-anchor="middle" dominant-baseline="central"><text x="72" y="100">R</text><text x="112" y="100">C</text><text x="150" y="60">O</text><text x="150" y="140">O</text><text x="186" y="140">H</text><text x="308" y="100">R</text><text x="268" y="100">C</text><text x="230" y="60">O</text><text x="194" y="60">H</text><text x="230" y="140">O</text></g></svg></div>
+<p>كل جزيئين حمض يمسكون بعض برابطتين هيدروجينيتين ويقفلون كزوج. الـ <span dir="ltr">alcohol</span> بين كل جزيئين منه رابطة وحدة بس.</p>
+</div>
+
+<div class="card">
+<h2>Solubility in water</h2>
+<p>الـ <span dir="ltr">–COOH</span> تحب الماي، والسلسلة الكربونية ما تحبه.</p>
+<div class="order">up to ~4 carbons: fully soluble<br>longer chain: less soluble</div>
+</div>
+</div>
+
+<div class="view" id="v-acidity">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Acidity</h1>
+
+<div class="card">
+<h2>Why it is acidic</h2>
+<div class="fig"><svg class="st" viewBox="0 0 300 100" style="width:300px" role="img" aria-label="two resonance structures of the carboxylate ion"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="52" x2="48" y2="52"/><line x1="65.2" y1="43" x2="84.2" y2="26"/><line x1="68.8" y1="47" x2="87.8" y2="30"/><line x1="67" y1="59" x2="86" y2="76"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="58">R</text><text x="52" y="58">C</text><text x="89" y="26">O</text><text x="89" y="90">O⁻</text></g><text x="150" y="60" text-anchor="middle" font-size="26" fill="currentColor">⟷</text><g stroke="currentColor" stroke-width="2"><line x1="204" y1="52" x2="228" y2="52"/><line x1="247" y1="45" x2="266" y2="28"/><line x1="248.8" y1="57" x2="267.8" y2="74"/><line x1="245.2" y1="61" x2="264.2" y2="78"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="188" y="58">R</text><text x="232" y="58">C</text><text x="269" y="26">O⁻</text><text x="269" y="90">O</text></g></svg></div>
+<p>بعد ما يعطي <span dir="ltr">H⁺</span>، الشحنة السالبة تتوزع على الأكسجينتين (<span dir="ltr">resonance</span>)، فالأيون مستقر.</p>
+</div>
+
+<div class="card">
+<h2>Order</h2>
+<div class="order">Carboxylic acid &gt; Phenol &gt; Alcohol</div>
+<div class="tw"><table>
+<tr><th></th><th>NaOH</th><th>NaHCO₃</th></tr>
+<tr><td>Carboxylic acid</td><td>✓</td><td>✓ + CO₂</td></tr>
+<tr><td>Phenol</td><td>✓</td><td>✗</td></tr>
+<tr><td>Alcohol</td><td>✗</td><td>✗</td></tr>
+</table></div>
+</div>
+
+<div class="card">
+<h2>What makes it stronger</h2>
+<p>أي مجموعة تسحب الإلكترونات تقوّي الحمض. شوفيهم بهالترتيب:</p>
+<div class="lgrp"><i>1</i>Distance from COOH</div>
+<div class="order">C2 &gt; C3 &gt; C4</div>
+<div class="lgrp"><i>2</i>Number of groups</div>
+<div class="order">2 groups &gt; 1 group</div>
+<div class="lgrp"><i>3</i>Type of atom</div>
+<div class="order">F &gt; Cl &gt; Br &gt; I</div>
+<p class="lnote" style="margin-top:12px">مجموعات الـ <span dir="ltr">alkyl</span> تدفع الإلكترونات، فتضعّف الحمض. وكل ما الـ <span dir="ltr">pKa</span> أقل، الحمض أقوى.</p>
+</div>
+</div>
+
+<div class="view" id="v-prep">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Preparation</h1>
+<a class="btn" href="#prep-acids">Carboxylic acids</a>
+<a class="btn" href="#prep-der">Derivatives</a>
+</div>
+
+<div class="view" id="v-rx">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Reactions</h1>
+<a class="btn" href="#rx-acids">Carboxylic acids</a>
+<a class="btn" href="#rx-der">Derivatives</a>
+</div>
+
+<div class="view" id="v-rx-acids">
+<a class="back" href="#rx" aria-label="رجوع">←</a>
+<h1>Reactions of carboxylic acids</h1>
+<a class="btn" href="#to-der">Conversion to derivatives</a>
+<a class="btn" href="#acid-base">Acid–base reactions</a>
+</div>
+
+<div class="view" id="v-rx-der">
+<a class="back" href="#rx" aria-label="رجوع">←</a>
+<h1>Reactions of derivatives</h1>
+<a class="btn" href="#acyl">Nucleophilic acyl substitution</a>
+<a class="btn" href="#addition">Nucleophilic addition</a>
+</div>
+
+
+<div class="view" id="v-prep-acids">
+<a class="back" href="#prep" aria-label="رجوع">←</a>
+<h1>Preparation of carboxylic acids</h1>
+
+<div class="card">
+<h2>1. Oxidation of alkyl benzene</h2>
+<div class="rx"><span><svg><use href="#ring"/></svg>–CH₃</span><span class="ar">KMnO₄, heat</span><span class="pr"><svg><use href="#ring"/></svg>–COOH</span></div>
+<p>السلسلة اللي على الحلقة تتأكسد كلها وتصير <span dir="ltr">–COOH</span>، مهما كان طولها. الحلقة نفسها ما تتأثر.</p>
+<div class="rx"><span><svg><use href="#ring"/></svg>–CH₂CH₃</span><span class="ar">KMnO₄, heat</span><span class="pr"><svg><use href="#ring"/></svg>–COOH</span></div>
+<p>الناتج دايم <span dir="ltr">benzoic acid</span>.</p>
+</div>
+
+<div class="card">
+<h2>2. Oxidation of primary alcohols</h2>
+<div class="rx"><span>R–CH₂OH</span><span class="ar">[O]</span><span>R–CHO</span><span class="ar">[O]</span><span class="pr">R–COOH</span></div>
+<p>الـ <span dir="ltr">primary alcohol</span> يتأكسد أول شي إلى <span dir="ltr">aldehyde</span>، وإذا المؤكسد قوي يكمل إلى <span dir="ltr">carboxylic acid</span>.</p>
+<div class="tw"><table>
+<tr><th>Oxidant</th><th>1° alcohol gives</th></tr>
+<tr><td><b>Strong</b><br>KMnO₄<br>K₂Cr₂O₇ / H⁺</td><td>Aldehyde, then carboxylic acid</td></tr>
+<tr><td><b>Weak (mild)</b><br>PCC</td><td>Aldehyde, then stops</td></tr>
+</table></div>
+<p>عشان نوصل للحمض لازم مؤكسد قوي.</p>
+<div class="rx"><span>CH₃CH₂CH₂OH</span><span class="ar">K₂Cr₂O₇, H⁺</span><span class="pr">CH₃CH₂COOH</span></div>
+</div>
+
+<div class="card">
+<h2>3. Hydrolysis of nitriles</h2>
+<div class="rx"><span>R–C≡N</span><span class="ar">H₂O, H⁺, heat</span><span class="pr">R–COOH</span><span>+ NH₄⁺</span></div>
+<p>الـ <span dir="ltr">nitrile</span> فيه كربون مربوط بنيتروجين برابطة ثلاثية. مع الماي والحمض والحرارة، النيتروجين يطلع والكربون يصير <span dir="ltr">–COOH</span>.</p>
+<p>الـ <span dir="ltr">nitrile</span> نفسه نجيبه من <span dir="ltr">alkyl halide</span>:</p>
+<div class="rx"><span>R–Br</span><span class="ar">NaCN</span><span>R–C≡N</span><span class="ar">H₂O, H⁺</span><span class="pr">R–COOH</span></div>
+<p>يعني الحمض الناتج أطول بكربونة وحدة من الـ <span dir="ltr">alkyl halide</span>.</p>
+</div>
+
+<div class="card">
+<h2>4. Grignard reagent + CO₂</h2>
+<div class="rx"><span>R–Br</span><span class="ar">Mg, ether</span><span>R–MgBr</span><span class="ar">1. CO₂ &nbsp;2. H₃O⁺</span><span class="pr">R–COOH</span></div>
+<p>الـ <span dir="ltr">Grignard reagent</span> يهاجم كربونة الـ <span dir="ltr">CO₂</span>، فتنضاف كربونة للسلسلة وتصير هي الـ <span dir="ltr">–COOH</span>.</p>
+<p>الحمض الناتج أطول بكربونة وحدة من الـ <span dir="ltr">alkyl halide</span>، مثل طريقة الـ <span dir="ltr">nitrile</span>.</p>
+</div>
+
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table>
+<tr><th>Method</th><th>Starting material</th><th>Reagent</th><th>Product</th></tr>
+<tr><td>Oxidation of alkyl benzene</td><td>Alkyl benzene</td><td>KMnO₄, heat</td><td>Benzoic acid</td></tr>
+<tr><td>Oxidation of primary alcohols</td><td>1° alcohol</td><td>KMnO₄ or K₂Cr₂O₇ / H⁺</td><td>Carboxylic acid</td></tr>
+<tr><td>Hydrolysis of nitriles</td><td>Alkyl halide<br>(→ nitrile)</td><td>NaCN, then H₃O⁺, heat</td><td>Carboxylic acid</td></tr>
+<tr><td>Grignard + CO₂</td><td>Alkyl halide<br>(→ Grignard)</td><td>Mg, then CO₂, then H₃O⁺</td><td>Carboxylic acid</td></tr>
+</table></div>
+</div>
+</div>
+
+<div class="view" id="v-prep-der">
+<a class="back" href="#prep" aria-label="رجوع">←</a>
+<h1>Preparation of derivatives</h1>
+
+<div class="card">
+<h2>The idea</h2>
+<div class="fig" style="display:flex;justify-content:center"><svg viewBox="0 0 128 62" style="width:128px;height:auto;flex:none" role="img" aria-label="R-C(=O)-OH"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="#D85A30">OH</text></g></svg></div>
+<p>كل المشتقات تتحضر بنفس الفكرة: الـ <span dir="ltr">OH</span> حق الحمض يطلع، وتدخل مكانه مجموعة ثانية.</p>
+</div>
+
+<div class="card">
+<h2>1. Acid chloride</h2>
+<div class="rx dr"><svg viewBox="0 0 128 62" style="width:99px;height:auto;flex:none" role="img" aria-label="R-C(=O)-OH"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="#D85A30">OH</text></g></svg><span class="ar">SOCl₂</span><svg viewBox="0 0 124 62" style="width:96px;height:auto;flex:none" role="img" aria-label="R-C(=O)-Cl"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="var(--ac)">Cl</text></g></svg></div>
+<p>نحط <span dir="ltr">SOCl₂</span> (اسمه <span dir="ltr">thionyl chloride</span>) أو <span dir="ltr">PCl₅</span>. الـ <span dir="ltr">OH</span> يتبدل بـ <span dir="ltr">Cl</span>.</p>
+</div>
+
+<div class="card">
+<h2>2. Acid anhydride</h2>
+<div class="rx dr"><span>2</span><svg viewBox="0 0 128 62" style="width:89px;height:auto;flex:none" role="img" aria-label="R-C(=O)-OH"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="#D85A30">OH</text></g></svg><span class="ar">heat</span><svg viewBox="0 0 158 62" style="width:110px;height:auto;flex:none" role="img" aria-label="R-C(=O)-O–COR"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="var(--ac)">O–COR</text></g></svg></div>
+<p>جزيئين حمض بالحرارة يطلعون ماي ويمسكون بعض.</p>
+<p>أو <span dir="ltr">acid chloride</span> مع ملح الحمض:</p>
+<div class="rx" style="font-size:14.5px;flex-wrap:nowrap;gap:6px"><span>R–COCl</span><span>+ R–COO⁻Na⁺</span><span class="ar"></span><span class="pr">(RCO)₂O</span></div>
+</div>
+
+<div class="card">
+<h2>3. Ester</h2>
+<div class="rx dr"><svg viewBox="0 0 128 62" style="width:99px;height:auto;flex:none" role="img" aria-label="R-C(=O)-OH"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="#D85A30">OH</text></g></svg><span class="ar">R′OH, H⁺</span><svg viewBox="0 0 134 62" style="width:104px;height:auto;flex:none" role="img" aria-label="R-C(=O)-OR′"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="var(--ac)">OR′</text></g></svg></div>
+<p>حمض مع <span dir="ltr">alcohol</span> بوجود <span dir="ltr">H⁺</span> كـ <span dir="ltr">catalyst</span>، ويطلع ماي. اسم التفاعل <span dir="ltr">Fischer esterification</span>.</p>
+</div>
+
+<div class="card">
+<h2>4. Amide</h2>
+<div class="rx dr"><svg viewBox="0 0 124 62" style="width:96px;height:auto;flex:none" role="img" aria-label="R-C(=O)-Cl"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="#D85A30">Cl</text></g></svg><span class="ar">NH₃</span><svg viewBox="0 0 138 62" style="width:107px;height:auto;flex:none" role="img" aria-label="R-C(=O)-NH₂"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51" fill="var(--ac)">NH₂</text></g></svg></div>
+<p><span dir="ltr">ammonia</span> (أو <span dir="ltr">amine</span>) مع <span dir="ltr">acid chloride</span>. ونفس الشي يصير مع <span dir="ltr">anhydride</span> أو <span dir="ltr">ester</span>.</p>
+</div>
+
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table>
+<tr><th>Method</th><th>Starting material</th><th>Reagent</th><th>Product</th></tr>
+<tr><td>Reaction with SOCl₂</td><td>Carboxylic acid</td><td>SOCl₂ or PCl₅</td><td>Acid chloride</td></tr>
+<tr><td>Dehydration</td><td>2 carboxylic acids</td><td>heat</td><td>Acid anhydride</td></tr>
+<tr><td>Acid chloride + salt</td><td>Acid chloride</td><td>Carboxylate salt</td><td>Acid anhydride</td></tr>
+<tr><td>Fischer esterification</td><td>Carboxylic acid</td><td>Alcohol, H⁺</td><td>Ester</td></tr>
+<tr><td>Reaction with NH₃</td><td>Acid chloride, anhydride or ester</td><td>NH₃ or amine</td><td>Amide</td></tr>
+</table></div>
+</div>
+</div>
+
+<div class="view" id="v-to-der">
+<a class="back" href="#rx-acids" aria-label="رجوع">←</a>
+<h1>Conversion to derivatives</h1>
+<div class="card">
+<p>تفاعل الحمض هني هو نفسه تحضير المشتقات: الـ <span dir="ltr">–OH</span> حق الحمض يتبدل بمجموعة ثانية.</p>
+<div class="rx"><span>R–COOH</span><span class="ar">SOCl₂ or PCl₅</span><span class="pr">R–COCl</span><span>acid chloride</span></div>
+<div class="rx"><span>2 R–COOH</span><span class="ar">heat</span><span class="pr">(RCO)₂O</span><span>acid anhydride</span></div>
+<div class="rx"><span>R–COOH</span><span class="ar">R′OH, H⁺</span><span class="pr">R–COOR′</span><span>ester</span></div>
+<div class="rx"><span>R–COOH</span><span class="ar">NH₃, heat</span><span class="pr">R–CONH₂</span><span>amide</span></div>
+</div>
+<a class="btn" href="#prep-der">Preparation of derivatives</a>
+</div>
+
+<div class="view" id="v-acid-base">
+<a class="back" href="#rx-acids" aria-label="رجوع">←</a>
+<h1>Acid–base reactions</h1>
+
+<div class="card">
+<h2>Acidity order</h2>
+<div class="order">Carboxylic acid &gt; Phenol &gt; Alcohol</div>
+<p>الحمض الكربوكسيلي أقواهم لأن الأيون اللي يتكون بعد ما يطلع <span dir="ltr">H⁺</span> (اسمه <span dir="ltr">carboxylate</span>) مستقر بالـ <span dir="ltr">resonance</span>: الشحنة السالبة موزعة على ذرتين أكسجين.</p>
+</div>
+
+<div class="card">
+<h2>With NaOH (strong base)</h2>
+<div class="rx"><span>R–COOH</span><span>+ NaOH</span><span class="ar"></span><span class="pr">R–COO⁻Na⁺</span><span>+ H₂O</span></div>
+<div class="rx"><span><svg><use href="#ring"/></svg>–OH</span><span>+ NaOH</span><span class="ar"></span><span class="pr"><svg><use href="#ring"/></svg>–O⁻Na⁺</span><span>+ H₂O</span></div>
+<div class="rx"><span>R–OH</span><span>+ NaOH</span><span class="ar"></span><span class="no">no reaction</span></div>
+<p>الـ <span dir="ltr">NaOH</span> قوي، فيتفاعل مع الحمض الكربوكسيلي ومع الـ <span dir="ltr">phenol</span>. الـ <span dir="ltr">alcohol</span> ما يتفاعل.</p>
+</div>
+
+<div class="card">
+<h2>With NaHCO₃ (weak base)</h2>
+<div class="rx"><span>R–COOH</span><span>+ NaHCO₃</span><span class="ar"></span><span class="pr">R–COO⁻Na⁺</span><span>+ H₂O + CO₂↑</span></div>
+<div class="rx"><span><svg><use href="#ring"/></svg>–OH</span><span>+ NaHCO₃</span><span class="ar"></span><span class="no">no reaction</span></div>
+<div class="rx"><span>R–OH</span><span>+ NaHCO₃</span><span class="ar"></span><span class="no">no reaction</span></div>
+<p>الـ <span dir="ltr">NaHCO₃</span> ضعيف، فما يتفاعل إلا مع الحمض الكربوكسيلي، وتطلع فقاعات <span dir="ltr">CO₂</span>.</p>
+</div>
+
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table>
+<tr><th></th><th>NaOH</th><th>NaHCO₃</th></tr>
+<tr><td>Carboxylic acid</td><td>reacts</td><td>reacts + CO₂ bubbles</td></tr>
+<tr><td>Phenol</td><td>reacts</td><td>no reaction</td></tr>
+<tr><td>Alcohol</td><td>no reaction</td><td>no reaction</td></tr>
+</table></div>
+</div>
+</div>
+
+<div class="view" id="v-acyl">
+<a class="back" href="#rx-der" aria-label="رجوع">←</a>
+<h1>Nucleophilic acyl substitution</h1>
+
+<div class="card">
+<h2>General reaction</h2>
+<div class="rx"><span>R–CO–L</span><span>+ Nu–H</span><span class="ar"></span><span class="pr">R–CO–Nu</span><span>+ H–L</span></div>
+<p>الـ <span dir="ltr">L</span> يطلع، والـ <span dir="ltr">Nu</span> يدخل مكانه. الـ <span dir="ltr">C=O</span> يبقى.</p>
+<div class="tw"><table>
+<tr><th>Derivative</th><th>L</th></tr>
+<tr><td>Acid chloride</td><td>–Cl</td></tr>
+<tr><td>Acid anhydride</td><td>–O–CO–R</td></tr>
+<tr><td>Ester</td><td>–OR′</td></tr>
+<tr><td>Amide</td><td>–NH₂</td></tr>
+</table></div>
+</div>
+
+<div class="card">
+<h2>Reactivity order</h2>
+<div class="order">Acid chloride &gt; Acid anhydride &gt; Ester &gt; Amide</div>
+<p>الـ <span dir="ltr">L</span> اللي يطلع أسهل = المشتق أنشط. ويتحول للأضعف بس.</p>
+</div>
+
+<div class="card">
+<h2>Products</h2>
+<div class="tw"><table>
+<tr><th></th><th>H₂O</th><th>R″OH</th><th>R″NH₂</th></tr>
+<tr><td><b>Acid chloride</b></td><td>Acid</td><td>Ester</td><td>Amide</td></tr>
+<tr><td><b>Anhydride</b></td><td>Acid</td><td>Ester</td><td>Amide</td></tr>
+<tr><td><b>Ester</b></td><td>Acid</td><td>Ester</td><td>Amide</td></tr>
+<tr><td><b>Amide</b></td><td>Acid</td><td class="no">no reaction</td><td class="no">no reaction</td></tr>
+</table></div>
+<p>الـ <span dir="ltr">Anhydride</span> يطلع معه <span dir="ltr">acid</span> ثاني. الـ <span dir="ltr">Acid chloride</span> يطلع معه <span dir="ltr">HCl</span>. الـ <span dir="ltr">Ester</span> يطلع معه <span dir="ltr">alcohol</span>.</p>
+</div>
+</div>
+
+<div class="view" id="v-addition">
+<a class="back" href="#rx-der" aria-label="رجوع">←</a>
+<h1>Nucleophilic addition</h1>
+
+<div class="card">
+<h2>1. Esters + Grignard reagent</h2>
+<div class="rx"><span>R–COOR′</span><span>+ 2 R″MgX</span><span class="ar">H₂O / H⁺</span><span class="pr">R–C(OH)R″₂</span><span>+ R′–OH</span></div>
+<p>الناتج <span dir="ltr">tertiary alcohol</span> فيه مجموعتين <span dir="ltr">R″</span> متشابهين، الثنتين من الـ <span dir="ltr">Grignard</span>.</p>
+<p>ليش ٢ <span dir="ltr">Grignard</span>؟ الأول يطلّع <span dir="ltr">–OR′</span> ويتكون <span dir="ltr">ketone</span>، والـ <span dir="ltr">ketone</span> أنشط من الـ <span dir="ltr">ester</span> فيتفاعل على طول مع الثاني.</p>
+<div class="rx"><span><svg><use href="#ring"/></svg>–COOCH₂CH₃</span><span>+ 2 CH₃MgBr</span><span class="ar">H₂O / H⁺</span><span class="pr"><svg><use href="#ring"/></svg>–C(OH)(CH₃)₂</span><span>+ CH₃CH₂OH</span></div>
+</div>
+
+<div class="card">
+<h2>2. Esters + LiAlH₄</h2>
+<div class="rx"><span>R–COOR′</span><span class="ar">LiAlH₄</span><span class="ar">H₂O / H⁺</span><span class="pr">R–CH₂OH</span><span>+ R′–OH</span></div>
+<p>الـ <span dir="ltr">ester</span> ينقسم إلى اثنين <span dir="ltr">alcohol</span>: جهة الـ <span dir="ltr">C=O</span> تصير <span dir="ltr">primary alcohol</span>، وجهة الـ <span dir="ltr">–OR′</span> تطلع <span dir="ltr">alcohol</span> ثاني.</p>
+<div class="rx"><span><svg><use href="#ring"/></svg>–CH₂COOCH₃</span><span class="ar">LiAlH₄</span><span class="ar">H₂O / H⁺</span><span class="pr"><svg><use href="#ring"/></svg>–CH₂CH₂OH</span><span>+ CH₃OH</span></div>
+</div>
+
+<div class="card">
+<h2>3. Amides + LiAlH₄</h2>
+<div class="rx"><span>R–CO–NR₂</span><span class="ar">LiAlH₄</span><span class="ar">H₂O / H⁺</span><span class="pr">R–CH₂–NR₂</span></div>
+<p>هني الناتج <span dir="ltr">amine</span> مو <span dir="ltr">alcohol</span>: الـ <span dir="ltr">C=O</span> يصير <span dir="ltr">CH₂</span> والنيتروجين يبقى بمكانه.</p>
+</div>
+</div>
+
+
+</main>
+
+<script>
+const show=()=>{const h=location.hash.slice(1)||'home';const v=document.getElementById('v-'+h)||document.getElementById('v-home');
+document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x===v));window.scrollTo(0,0)};
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
