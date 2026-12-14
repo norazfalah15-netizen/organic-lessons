@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aromatic Compounds</title>
+<meta name="claude:search" content="Study page for the organic chemistry lecture on aromatic compounds: benzene structure, nomenclature, electrophilic aromatic substitution, directing and activating groups.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* IDEA a clean lab notebook. COLOUR white, ink, one blue. TYPE IBM Plex Sans Arabic. LAYOUT one column, big buttons. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--ink:light-dark(#1b1f24,#e8ebef);--mut:light-dark(#5b6470,#9aa3ad);--line:light-dark(#e6e9ed,#262b31);--ac:light-dark(#2b74c4,#5aa2ea);--card:light-dark(#f6f8fa,#181c21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:10px 0 22px;direction:ltr;text-align:right}
+h2{font-size:19px;margin:0 0 10px;direction:ltr;text-align:right;color:var(--ac)}
+p{margin:10px 0}b{font-weight:700}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>.g svg.rg{width:46px!important;height:auto!important}.rx svg.rg{width:40px!important;height:auto!important}.g .st{margin:0 auto}.g{direction:ltr}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ring" viewBox="0 0 40 44"><polygon points="20,3 36.5,12.5 36.5,31.5 20,41 3.5,31.5 3.5,12.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="22" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<main>
+<style>
+.btn{display:block;padding:22px 20px;margin:0 0 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;direction:ltr;text-align:right}
+.btn:hover,.btn:focus-visible{border-color:var(--ac);outline:none}
+.back{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:22px}
+</style>
+<style>
+.st{display:block;max-width:100%;height:auto;margin:0 auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.g>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-weight:600;font-size:15px}
+.g>div b{display:block;color:var(--ac);margin-top:6px}
+.fig{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+span[dir=ltr]{display:inline-block;white-space:nowrap}
+.tw{direction:ltr}
+.gk{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px 6px;text-align:left}
+.dn{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
+ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
+</style>
+<style>
+.tree{direction:ltr;margin:6px 0}
+.root{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px}
+.br{margin-left:4px;padding-top:12px;font-size:15px}
+.leaf{position:relative;padding:6px 0 12px 22px;border-left:2px solid var(--line)}
+.leaf:last-child{border-left-color:transparent;padding-bottom:0}
+.leaf::before{content:"";position:absolute;left:-2px;top:0;width:16px;height:26px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);border-bottom-left-radius:10px}
+.leaf .k{display:inline-block;padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
+.leaf .k{vertical-align:middle;line-height:1.25}.leaf .k small{display:block;font-size:12.5px;color:var(--ac)}
+.leaf .to{color:var(--mut)}.leaf .v{font-weight:700;color:var(--ac)}
+.leaf:has(.mol){padding-right:68px;min-height:74px}.leaf:has(.mol) .e{margin-right:-60px}.mol{position:absolute;right:-8px;top:4px;width:76px;height:auto}
+.cn{direction:ltr;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;row-gap:4px;font-weight:700;max-width:270px;margin:0 auto}
+.cn .c{position:relative;font-size:17px}.cn .c:not(.l)::after{content:"";position:absolute;left:calc(50% + 10px);right:calc(-50% + 10px);top:50%;border-top:2px solid var(--ink)}.cn .c.w::after{right:calc(-50% + 30px)}
+.cn .n{color:var(--ac);font-size:15px}.cn .gr{font-size:15px}.cn .gr small{display:block;font-size:11.5px;font-weight:600;color:var(--mut);line-height:1.3}
+.leaf .e{display:block;color:var(--mut);font-size:13.5px;margin-top:4px}
+</style>
+<style>
+.lgrp{direction:ltr;display:flex;align-items:center;gap:10px;margin:18px 0 4px;font-weight:700;font-size:16px}
+.lgrp:first-of-type{margin-top:4px}
+.lgrp i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff}
+.lnote{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+.lrow{direction:ltr;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:6px 0}
+.lrow b{font-size:15.5px}.lst{font-weight:600;font-size:17px;white-space:nowrap}
+.lup{direction:ltr;text-align:center;font-weight:700;color:var(--ac);margin:4px 0 12px}
+</style>
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 18px}
+.rx{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-weight:600;font-size:16px}
+.rx>span{white-space:nowrap}
+.rx svg{width:30px;height:33px;vertical-align:middle}
+.ar{display:inline-flex;flex-direction:column;align-items:center;font-size:12.5px;font-weight:600;color:var(--ac);line-height:1.3;padding:0 2px}
+.ar::after{content:"";display:block;width:100%;min-width:46px;height:9px;margin-top:2px;background:var(--ink);clip-path:polygon(0 3.7px,calc(100% - 8px) 3.7px,calc(100% - 8px) 0,100% 4.5px,calc(100% - 8px) 9px,calc(100% - 8px) 5.3px,0 5.3px)}
+.pr{color:var(--ac)}
+.no{color:var(--mut)}
+.tw{overflow-x:auto;margin:10px 0}
+table{direction:ltr;border-collapse:collapse;width:100%;font-size:14.5px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:700}
+.order{direction:ltr;text-align:center;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-size:15.5px}
+</style>
+<style>.rx.dr{flex-wrap:nowrap;justify-content:center;gap:6px;padding:12px 6px}.rx.dr .ar{font-size:12px}</style>
+<style>
+.g2{direction:ltr;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
+.g2>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-weight:600;font-size:15px}
+.g2>div b{display:block;color:var(--ac);margin-top:4px}
+.st text{unicode-bidi:isolate;direction:ltr}
+</style>
+<style>
+.rx svg.rg{width:62px;height:auto;vertical-align:middle;display:inline-block}
+.exl{direction:ltr}.exl .e{padding:9px 0;border-top:1px solid var(--line)}.exl .e:first-child{border-top:0}.exl .f{font-size:14.5px;color:var(--mut);overflow-wrap:anywhere}.exl .nm{font-weight:700;color:var(--ac);font-size:16px}.exl .rr svg{width:44px;height:auto}
+.tw.sm table{table-layout:fixed;font-size:12.5px}.tw.sm td,.tw.sm th{padding:6px;overflow-wrap:anywhere}
+.rr{display:inline-block;line-height:0}
+.rx small{display:block;font-size:11.5px;color:var(--ac);font-weight:600;margin-top:2px;text-align:center}
+.bp{direction:ltr;margin:6px 0 12px}
+.bp .r{display:grid;grid-template-columns:96px 1fr 48px;align-items:center;gap:8px;margin:8px 0}
+.bp .n{font-weight:700;font-size:14.5px;line-height:1.2}.bp .n small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+.bp .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bp .b i{display:block;height:100%;background:var(--ac);border-radius:6px}
+.bp .t{font-weight:700;font-size:14px;text-align:right}
+</style>
+<div class="view on" id="v-home">
+<a class="back" href="/" aria-label="رجوع">←</a>
+<h1>Aromatic Compounds</h1>
+<a class="btn" href="#structure">Structure</a>
+<a class="btn" href="#nom">Nomenclature</a>
+<a class="btn" href="#mech">EAS Mechanism</a>
+<a class="btn" href="#rxn">EAS Reactions</a>
+<a class="btn" href="#dir">Directing Groups</a>
+<a class="btn" href="#act">Activating &amp; Deactivating</a>
+</div>
+
+<div class="view" id="v-structure">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Structure</h1>
+<div class="card">
+<h2>Benzene</h2>
+<div class="fig"><svg class="st" viewBox="0 0 360 120" style="width:360px" role="img" aria-label="Kekule and Robinson structures of benzene"><polygon points="55.0,22.0 87.9,41.0 87.9,79.0 55.0,98.0 22.1,79.0 22.1,41.0" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="55.0" y1="27.0" x2="83.6" y2="43.5" stroke="currentColor" stroke-width="2.4"/><line x1="83.6" y1="76.5" x2="55.0" y2="93.0" stroke="currentColor" stroke-width="2.4"/><line x1="26.4" y1="76.5" x2="26.4" y2="43.5" stroke="currentColor" stroke-width="2.4"/><text x="130" y="68" font-size="22" font-weight="600" text-anchor="middle" fill="currentColor">↔</text><polygon points="205.0,22.0 237.9,41.0 237.9,79.0 205.0,98.0 172.1,79.0 172.1,41.0" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="233.6" y1="43.5" x2="233.6" y2="76.5" stroke="currentColor" stroke-width="2.4"/><line x1="205.0" y1="93.0" x2="176.4" y2="76.5" stroke="currentColor" stroke-width="2.4"/><line x1="176.4" y1="43.5" x2="205.0" y2="27.0" stroke="currentColor" stroke-width="2.4"/><text x="268" y="68" font-size="22" font-weight="600" text-anchor="middle" fill="currentColor">=</text><polygon points="320.0,26.0 349.4,43.0 349.4,77.0 320.0,94.0 290.6,77.0 290.6,43.0" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="320" cy="60" r="19" fill="none" stroke="currentColor" stroke-width="2.4"/><text x="130" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Kekulé</text><text x="320" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Robinson</text></svg></div><div class="order">C₆H₆</div><p>حلقة مسطحة، كل كربون <span dir="ltr">sp²</span> وعليه <span dir="ltr">H</span> واحد. الإلكترونات الستة (<span dir="ltr">π</span>) موزعة على الحلقة كلها، عشان جذي نرسم دايرة.</p><p>الـ <span dir="ltr">Kekulé</span> شكلين يتبادلون (<span dir="ltr">↔</span> يعني resonance)، والجزيء الحقيقي شكل واحد.</p>
+</div>
+<div class="card">
+<h2>Bond length</h2>
+<div class="bp"><div class="r"><div class="n">C–C<small>single</small></div><div class="b"><i style="width:100%"></i></div><div class="t">1.54 Å</div></div><div class="r"><div class="n">Benzene<small></small></div><div class="b"><i style="width:90%"></i></div><div class="t">1.39 Å</div></div><div class="r"><div class="n">C=C<small>double</small></div><div class="b"><i style="width:87%"></i></div><div class="t">1.34 Å</div></div></div><p>كل روابط الـ benzene متساوية، وطولها بين الـ single والـ double.</p>
+</div>
+<div class="card">
+<h2>Stability</h2>
+<div class="bp"><div class="r"><div class="n">Expected<small>3 × C=C</small></div><div class="b"><i style="width:100%"></i></div><div class="t">85.8</div></div><div class="r"><div class="n">Actual<small></small></div><div class="b"><i style="width:58%"></i></div><div class="t">49.8</div></div></div><div class="order">85.8 − 49.8 = 36 kcal/mol</div><p>الفرق اسمه <span dir="ltr">resonance energy</span>، وهذا الثبات الإضافي.</p><p>الأرقام هي حرارة الهدرجة (<span dir="ltr">kcal/mol</span>).</p>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table><tr><th>Property</th><th>Benzene</th></tr><tr><td>Shape</td><td>Planar, sp²</td></tr><tr><td>C–C bonds</td><td>All equal, 1.39 Å</td></tr><tr><td>Resonance energy</td><td>36 kcal/mol</td></tr><tr><td>Reaction</td><td>Substitution (not addition)</td></tr></table></div>
+</div>
+</div>
+
+<div class="view" id="v-nom">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Nomenclature</h1>
+<div class="card">
+<h2>Common names</h2>
+<div class="g"><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–CH₃<b>Toluene</b></div><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–CHO<b>Benzaldehyde</b></div><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–CO₂H<b>Benzoic acid</b></div><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–OH<b>Phenol</b></div><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–NH₂<b>Aniline</b></div><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–SO₃H<b>Benzenesulfonic acid</b></div><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–OCH₃<b>Anisole</b></div><div><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span>–CH=CH₂<b>Styrene</b></div></div>
+</div>
+<div class="card">
+<h2>Rules</h2>
+<ol class="steps"><li>مجموعة وحدة: الاسم + <span dir="ltr">benzene</span>، بدون رقم.</li><li>الاسم الشائع هو الأساس ويأخذ رقم <span dir="ltr">1</span>.</li><li>الفروع الباقية: أصغر أرقام، وترتيبها <span dir="ltr">alphabetical</span>.</li></ol><div class="tw"><table><tr><th>Positions</th><th>Name</th></tr><tr><td>1,2</td><td>ortho</td></tr><tr><td>1,3</td><td>meta</td></tr><tr><td>1,4</td><td>para</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Mono</h2>
+<div class="g"><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">NO₂</text></svg><b>Nitrobenzene</b></div><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Cl</text></svg><b>Chlorobenzene</b></div><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">CH₂CH₂CH₃</text></svg><b>Propylbenzene</b></div></div>
+</div>
+<div class="card">
+<h2>Di</h2>
+<div class="g"><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><line x1="101.0" y1="65.0" x2="114.8" y2="57.0" stroke="currentColor" stroke-width="2.2"/><text x="126.4" y="57.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><text x="75.0" y="61.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">1</text><text x="94.9" y="72.5" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">2</text></svg><b>1,2-Dibromobenzene</b></div><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">NH₂</text><line x1="101.0" y1="95.0" x2="114.8" y2="103.0" stroke="currentColor" stroke-width="2.2"/><text x="126.4" y="113.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><text x="75.0" y="61.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">1</text><text x="94.9" y="95.5" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">3</text></svg><b>3-Bromoaniline</b></div><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">OH</text><line x1="75.0" y1="110.0" x2="75.0" y2="126.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="141.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><text x="75.0" y="61.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">1</text><text x="75.0" y="107.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">4</text></svg><b>4-Bromophenol</b></div></div>
+</div>
+<div class="card">
+<h2>Poly</h2>
+<div class="g"><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">CH₃</text><line x1="101.0" y1="65.0" x2="114.8" y2="57.0" stroke="currentColor" stroke-width="2.2"/><text x="129.6" y="57.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">NO₂</text><line x1="75.0" y1="110.0" x2="75.0" y2="126.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="141.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Cl</text><text x="75.0" y="61.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">1</text><text x="94.9" y="72.5" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">2</text><text x="75.0" y="107.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">4</text></svg><b>4-Chloro-2-nitrotoluene</b></div><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">OH</text><line x1="101.0" y1="65.0" x2="114.8" y2="57.0" stroke="currentColor" stroke-width="2.2"/><text x="126.4" y="57.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><line x1="75.0" y1="110.0" x2="75.0" y2="126.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="141.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><line x1="49.0" y1="65.0" x2="35.2" y2="57.0" stroke="currentColor" stroke-width="2.2"/><text x="23.6" y="57.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><text x="75.0" y="61.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">1</text><text x="94.9" y="72.5" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">2</text><text x="75.0" y="107.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">4</text><text x="55.1" y="72.5" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">6</text></svg><b>2,4,6-Tribromophenol</b></div><div><svg class="st" viewBox="0 8 150 134" style="width:130px" role="img"><polygon points="75.0,50.0 101.0,65.0 101.0,95.0 75.0,110.0 49.0,95.0 49.0,65.0" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="75" cy="80" r="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="75.0" y1="50.0" x2="75.0" y2="34.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="30.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">CH₂CH₃</text><line x1="101.0" y1="65.0" x2="114.8" y2="57.0" stroke="currentColor" stroke-width="2.2"/><text x="126.4" y="57.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">Br</text><line x1="75.0" y1="110.0" x2="75.0" y2="126.0" stroke="currentColor" stroke-width="2.2"/><text x="75.0" y="141.0" font-size="14" font-weight="600" text-anchor="middle" fill="currentColor">NO₂</text><text x="75.0" y="61.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">1</text><text x="94.9" y="72.5" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">2</text><text x="75.0" y="107.0" font-size="11" font-weight="700" text-anchor="middle" style="fill:var(--ac)">4</text></svg><b>2-Bromo-1-ethyl-4-nitrobenzene</b></div></div>
+</div>
+<div class="card">
+<h2>Phenyl &amp; Benzyl</h2>
+<div class="fig"><svg class="st" viewBox="0 0 330 240" style="width:100%;max-width:330px" role="img" aria-label="phenyl benzyl toluene"><polygon points="45.0,12.0 69.2,26.0 69.2,54.0 45.0,68.0 20.8,54.0 20.8,26.0" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="45" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="73" y1="40" x2="108" y2="40" stroke="currentColor" stroke-width="2.4"/><text x="124" y="47" font-size="22" font-weight="500" text-anchor="middle" fill="#888">R</text><text x="320" y="47" font-size="20" font-weight="700" text-anchor="end" fill="var(--ac)">Phenyl</text><polygon points="45.0,92.0 69.2,106.0 69.2,134.0 45.0,148.0 20.8,134.0 20.8,106.0" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="45" cy="120" r="15" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="73" y1="120" x2="92" y2="120" stroke="currentColor" stroke-width="2.4"/><text x="122" y="127" font-size="21" font-weight="700" text-anchor="middle" fill="#e07b00">CH₂</text><line x1="152" y1="120" x2="176" y2="120" stroke="currentColor" stroke-width="2.4"/><text x="192" y="127" font-size="22" font-weight="500" text-anchor="middle" fill="#888">R</text><text x="320" y="127" font-size="20" font-weight="700" text-anchor="end" fill="#e07b00">Benzyl</text><polygon points="45.0,172.0 69.2,186.0 69.2,214.0 45.0,228.0 20.8,214.0 20.8,186.0" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="45" cy="200" r="15" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="73" y1="200" x2="92" y2="200" stroke="currentColor" stroke-width="2.4"/><text x="120" y="207" font-size="21" font-weight="700" text-anchor="middle" fill="#e07b00">CH₃</text><text x="320" y="207" font-size="20" font-weight="700" text-anchor="end" fill="currentColor">Toluene</text></svg></div><div class="exl"><div class="e"><span class="nm">Phenyl</span><div class="f">الحلقة مرتبطة مباشرة بالسلسلة</div></div><div class="e"><span class="nm">Benzyl</span><div class="f">الحلقة + CH₂ كلهم فرع</div></div><div class="e"><span class="nm">Toluene</span><div class="f">مركب كامل، ما يصير فرع</div></div></div><p>الحلقة تصير فرع إذا السلسلة أكبر من 6 كربونات، أو فيها <span dir="ltr">double bond</span> أو مجموعة أهم.</p>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table><tr><th>Case</th><th>Name</th><th>Example</th></tr><tr><td>1 group</td><td>group + benzene</td><td>Nitrobenzene</td></tr><tr><td>2 groups</td><td>1,2 / 1,3 / 1,4</td><td>4-Bromophenol</td></tr><tr><td>Common name</td><td>Base = position 1</td><td>4-Chloro-2-nitrotoluene</td></tr><tr><td>Ring as branch</td><td>Phenyl / Benzyl</td><td>2-Methyl-5-phenyl-2-pentene</td></tr></table></div>
+</div>
+</div>
+
+<div class="view" id="v-mech">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>EAS Mechanism</h1>
+<div class="card">
+<h2>General reaction</h2>
+<div class="rx"><span>Ar–H</span><span>+</span><span>E⁺</span><span class="ar">–H⁺</span><span>Ar–E</span></div><p>الـ <span dir="ltr">E⁺</span> يبدل <span dir="ltr">H</span> من الحلقة، وهذا اسمه <span dir="ltr">Electrophilic Aromatic Substitution</span>.</p>
+</div>
+<div class="card">
+<h2>Mechanism</h2>
+<div class="fig"><svg class="st" viewBox="0 0 420 150" style="width:100%;max-width:440px" role="img" aria-label="two step mechanism of electrophilic aromatic substitution"><polygon points="38.0,66.0 57.1,77.0 57.1,99.0 38.0,110.0 18.9,99.0 18.9,77.0" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="38" cy="88" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/><text x="78" y="94" font-size="16" font-weight="600" text-anchor="middle" fill="currentColor">+</text><text x="102" y="94" font-size="17" font-weight="600" text-anchor="middle" fill="currentColor">E⁺</text><line x1="124" y1="88" x2="156" y2="88" stroke="currentColor" stroke-width="2"/><polygon points="162,88 154,84 154,92" fill="currentColor"/><text x="143" y="79" font-size="11" font-weight="600" text-anchor="middle" style="fill:var(--ac)">slow</text><polygon points="198.0,66.0 217.1,77.0 217.1,99.0 198.0,110.0 178.9,99.0 178.9,77.0" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M203.5,78.5 A11,11 0 1 1 192.5,78.5" fill="none" stroke="currentColor" stroke-width="2.2"/><text x="198" y="93" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">+</text><line x1="198" y1="66" x2="186" y2="54" stroke="currentColor" stroke-width="2"/><line x1="198" y1="66" x2="210" y2="54" stroke="currentColor" stroke-width="2"/><text x="180" y="49" font-size="15" font-weight="600" text-anchor="middle" fill="currentColor">H</text><text x="217" y="49" font-size="15" font-weight="600" text-anchor="middle" fill="currentColor">E</text><line x1="232" y1="88" x2="264" y2="88" stroke="currentColor" stroke-width="2"/><polygon points="270,88 262,84 262,92" fill="currentColor"/><text x="251" y="79" font-size="11" font-weight="600" text-anchor="middle" style="fill:var(--ac)">fast</text><polygon points="306.0,66.0 325.1,77.0 325.1,99.0 306.0,110.0 286.9,99.0 286.9,77.0" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="306" cy="88" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="306" y1="66" x2="306" y2="53" stroke="currentColor" stroke-width="2"/><text x="306" y="48" font-size="15" font-weight="600" text-anchor="middle" fill="currentColor">E</text><text x="362" y="94" font-size="16" font-weight="600" text-anchor="middle" fill="currentColor">+ H⁺</text><text x="198" y="136" font-size="13" font-weight="600" text-anchor="middle" style="fill:var(--ac)">Arenium ion</text></svg></div><ol class="steps"><li>الحلقة تعطي الـ <span dir="ltr">E⁺</span> إلكترونين من الـ <span dir="ltr">π</span>، فيتكون <span dir="ltr">arenium ion</span> (شحنته + موزعة بالـ <span dir="ltr">resonance</span>). الحلقة تخسر الـ <span dir="ltr">aromatic</span>، وهذي الخطوة الأبطأ.</li><li>يطلع <span dir="ltr">H⁺</span> ويرجع زوج الإلكترونات للحلقة، فترجع <span dir="ltr">aromatic</span>.</li></ol>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table><tr><th>Step</th><th>What happens</th></tr><tr><td>1 (slow)</td><td>E⁺ + ring → arenium ion</td></tr><tr><td>2 (fast)</td><td>Arenium ion − H⁺ → Ar–E</td></tr></table></div><p>الناتج <span dir="ltr">substitution</span> وليس <span dir="ltr">addition</span> لأن الحلقة ترجع <span dir="ltr">aromatic</span>.</p>
+</div>
+</div>
+
+<div class="view" id="v-rxn">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>EAS Reactions</h1>
+<div class="card">
+<h2>Halogenation</h2>
+<div class="rx"><span><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span><span class="ar">Br₂ / FeBr₃</span><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –Br</span><span class="pr">Bromobenzene</span></div><div class="rx"><span><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span><span class="ar">Cl₂ / FeCl₃</span><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –Cl</span><span class="pr">Chlorobenzene</span></div>
+</div>
+<div class="card">
+<h2>Friedel–Crafts</h2>
+<div class="rx"><span><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span><span class="ar">R–Cl / AlCl₃</span><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –R</span><span class="pr">Alkylbenzene</span></div><div class="rx"><span><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span><span class="ar">R–CO–Cl / AlCl₃</span><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –CO–R</span><span class="pr">Acylbenzene (ketone)</span></div>
+</div>
+<div class="card">
+<h2>Sulfonation &amp; Nitration</h2>
+<div class="rx"><span><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span><span class="ar">H₂SO₄</span><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –SO₃H</span><span class="pr">Benzenesulfonic acid</span></div><div class="rx"><span><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span><span class="ar">HNO₃ / H₂SO₄</span><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –NO₂</span><span class="pr">Nitrobenzene</span></div>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw sm"><table><tr><th>Reagent</th><th>E⁺</th><th>Product</th></tr><tr><td>Br₂ / FeBr₃</td><td>Br⁺</td><td>Bromobenzene</td></tr><tr><td>Cl₂ / FeCl₃</td><td>Cl⁺</td><td>Chlorobenzene</td></tr><tr><td>RCl / AlCl₃</td><td>R⁺</td><td>Alkylbenzene</td></tr><tr><td>RCOCl / AlCl₃</td><td>RCO⁺</td><td>Aryl ketone</td></tr><tr><td>H₂SO₄</td><td>SO₃ / HSO₃⁺</td><td>Benzenesulfonic acid</td></tr><tr><td>HNO₃ / H₂SO₄</td><td>NO₂⁺</td><td>Nitrobenzene</td></tr></table></div>
+</div>
+</div>
+
+<div class="view" id="v-dir">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Directing Groups</h1>
+<div class="card">
+<h2>Ortho / Para directors</h2>
+<div class="rx"><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –CH₃</span><span class="ar">Br₂ / FeBr₃</span><span>ortho + para</span></div><div class="g2"><div>–NH₂ , –NHR , –NR₂</div><div>–OH , –OR</div><div>–NHCOR</div><div>–R , –C₆H₅</div><div style="grid-column:span 2">–F , –Cl , –Br , –I</div></div>
+</div>
+<div class="card">
+<h2>Meta directors</h2>
+<div class="rx"><span><span class="rr"><svg class="rg" viewBox="0 0 40 44"><use href="#ring"/></svg></span> –NO₂</span><span class="ar">Br₂ / FeBr₃</span><span>meta</span></div><div class="g2"><div>–NO₂</div><div>–CF₃</div><div>–CN</div><div>–SO₃H</div><div>–CHO , –COR</div><div>–CO₂H , –CO₂R</div><div style="grid-column:span 2">–NR₃⁺</div></div>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table><tr><th>Group on ring</th><th>Next group goes</th></tr><tr><td>Gives electrons (NH₂, OH, R)</td><td>ortho / para</td></tr><tr><td>Halogens (F, Cl, Br, I)</td><td>ortho / para</td></tr><tr><td>Pulls electrons (NO₂, C=O, CN, SO₃H)</td><td>meta</td></tr></table></div>
+</div>
+</div>
+
+<div class="view" id="v-act">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Activating &amp; Deactivating</h1>
+<div class="card">
+<h2>Order of reactivity</h2>
+<div class="order">–NH₂ , –OH &gt; –OR &gt; –R &gt; H &gt; –X &gt; –C=O , –SO₃H &gt; –NO₂</div><p>الأقوى تسريعاً لليسار، والأقوى إبطاءً لليمين.</p>
+</div>
+<div class="card">
+<h2>Activating</h2>
+<div class="tw"><table><tr><th>Group</th><th>Effect</th></tr><tr><td>–NH₂ , –NHR , –NR₂ , –OH</td><td>Strong</td></tr><tr><td>–OR , –NHCOR</td><td>Moderate</td></tr><tr><td>–R , –C₆H₅</td><td>Weak</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Deactivating</h2>
+<div class="tw"><table><tr><th>Group</th><th>Effect</th></tr><tr><td>–F , –Cl , –Br , –I</td><td>Weak</td></tr><tr><td>–CHO , –COR , –CO₂H , –CO₂R , –SO₃H , –CN</td><td>Moderate</td></tr><tr><td>–NO₂ , –CF₃ , –NR₃⁺</td><td>Strong</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw"><table><tr><th>Type</th><th>Rate</th><th>Directs to</th></tr><tr><td>Activating</td><td>Faster than benzene</td><td>ortho / para</td></tr><tr><td>Deactivating</td><td>Slower than benzene</td><td>meta</td></tr><tr><td>Halogens (exception)</td><td>Slower</td><td>ortho / para</td></tr></table></div>
+</div>
+</div>
+
+<script>
+const show=()=>{const h=location.hash.slice(1)||'home';const v=document.getElementById('v-'+h)||document.getElementById('v-home');
+document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x===v));window.scrollTo(0,0)};
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
