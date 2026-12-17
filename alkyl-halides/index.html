@@ -628,12 +628,6 @@ SEC3.push({t:'Types of halides',h:()=>`
 </div>
 <div class="box"><b>الفرق عن الـ ${en('alkyl halide')} العادي:</b><br>الكربون اللي عليه الهالوجين في الـ ${en('allylic')} والـ ${en('benzylic')} هو ${en('sp³')} ومرتبط مباشرة بكربون فيه ${en('π system')}.</div>
 <div class="box warn">الـ ${en('vinylic')} والـ ${en('aryl')} ما يسوون ${SN1} ولا ${SN2}، لأن كربون الهالوجين ${en('sp²')}.</div>
-<h3>Classify (Q9)</h3>
-${T(['Compound','Type'],[[fw('Ar–CH=CH–CH2–Br'),'Allylic'],[fw('Ar–CH=C(Br)–CH3'),'Vinylic'],['Br on the ring','Aryl'],[fw('Br–CH2–Ar'),'Benzylic']])}
-<div class="note"><p>القاعدة: انظري للكربون اللي عليه الـ ${en('Br')}. إذا هو ${en('sp³')} وجنبه ${en('C=C')} أو حلقة مباشرة، فهو ${en('allylic')} أو ${en('benzylic')}.</p></div>
-<h3>Resonance stabilization (Q11, Q12)</h3>
-<p>يسوون ${SN1} و${SN2} بسبب الـ ${en('resonance')}: الـ ${en('benzylic')} والـ ${en('allylic')} بس.</p>
-<p>اللي ما هو ${en('allylic')} ولا ${en('benzylic')}: الهالوجين مو على كربون جنب ${en('C=C')} أو الحلقة مباشرة (بينهم كربون ${en('sp³')} ثاني).</p>
 `});
 
 SEC3.push({t:'SN1: why the carbocation is stable',h:()=>`
@@ -649,36 +643,33 @@ ${resRow(['cat_allyl1','cat_allyl2'])}
 <h3>Benzyl cation</h3>
 ${resRow(['bz1','bz2','bz3','bz4','bz5'])}
 <div class="note"><p>الشحنة موزعة على <b>4 مواقع</b>: ${en('CH₂')} والـ ${en('ortho')} (اثنين) والـ ${en('para')}. المجموع 5 ${en('resonance structures')}.</p></div>
-<h3>Relative SN1 rates (Q3)</h3>
+<h3>Relative SN1 rates</h3>
 ${T(['Halide','Rate'],[['CH₃–Br , CH₃CH₂–Br','1.0'],['(CH₃)₂CH–Br (2°)','11.6'],['Allylic','33'],['Benzylic','380'],['(CH₃)₃C–Br (3°)','1.2 × 10⁶']])}
 <div class="ltr"><span class="chip">3°</span> &gt; <span class="chip">Benzylic</span> &gt; <span class="chip">Allylic</span> &gt; <span class="chip">2°</span> &gt;&gt; <span class="chip">1°</span> = <span class="chip">Methyl</span></div>
-<div class="box"><b>ليش الـ allyl بروميد أسرع من الـ ethyl بروميد، والـ benzyl أسرع أكثر (Q4)؟</b><br>لأن الـ ${en('π bonds')} توزع الشحنة بالـ ${en('resonance')} فتثبّت الـ ${en('carbocation')} والـ ${en('transition state')}.<br>أما الـ ${en('alkyl groups')} فتوزعها عن طريق ${en('σ bonds')} (${en('inductive')}).</div>
+<div class="box"><b>ليش الـ allyl بروميد أسرع من الـ ethyl بروميد، والـ benzyl أسرع أكثر؟</b><br>لأن الـ ${en('π bonds')} توزع الشحنة بالـ ${en('resonance')} فتثبّت الـ ${en('carbocation')} والـ ${en('transition state')}.<br>أما الـ ${en('alkyl groups')} فتوزعها عن طريق ${en('σ bonds')} (${en('inductive')}).</div>
 `});
 
 SEC3.push({t:'Allylic rearrangement',h:()=>`
 <p>الـ ${en('allylic carbocation')} شحنته على موقعين، فالماي يقدر يهاجم أي موقع. إذا الموقعين مختلفين يطلع ناتجين.</p>
-<h3>Q5: 1-bromo-2-butene + H₂O</h3>
+<h3>1-bromo-2-butene + H₂O</h3>
 ${rx2([[it(fw('CH3CH=CHCH2Br'),'1-bromo-2-butene')],[it(fw('CH3CH=CHCH2⁺'),'1° allylic cation'),it(fw('CH3CH⁺CH=CH2'),'2° allylic cation')],[it(fw('CH3CH=CHCH2OH'),'but-2-en-1-ol'),it(fw('CH3CH(OH)CH=CH2'),'but-3-en-2-ol')]],['– Br⁻ (resonance)','+ H₂O'],'الناتج الثاني = allylic rearrangement')}
 <div class="box warn">ملف الحل كاتب الناتج الثاني <span class="en">but-3-en-1-ol</span>، وهذا خطأ مطبعي. المركب المرسوم اسمه <span class="en">but-3-en-2-ol</span>.</div>
-<h3>Q13</h3>
 ${rx2([[it(fw('(CH3)2C=CHCH2Cl'),'1° allyl chloride')],[it(fw('(CH3)2C=CHCH2OH'),'1° alcohol  15%'),it(fw('(CH3)2C(OH)CH=CH2'),'3° alcohol  85%')]],['H₂O'])}
 <p>الـ ${en('3° alcohol')} هو الأكبر لأن الـ ${en('resonance structure')} اللي الشحنة فيها على كربون ${en('3°')} أثبت وتساهم أكثر.</p>
 <p>المادتين الأوليتين تعطي نفس الخليط، لأن الاثنين يكوّنون نفس الـ ${en('allylic carbocation')}.</p>
-<h3>Q8</h3>
 ${rx2([[it(sv('cx_sm',false,.7),'3-chloro-5,6-dimethylcyclohex-1-ene'),it(fw('CH3OH'))],[it(sv('cx_p1',false,.7),'3-methoxy-5,6-dimethylcyclohex-1-ene'),it(sv('cx_p2',false,.7),'3-methoxy-4,5-dimethylcyclohex-1-ene')]],['45 °C, – Cl⁻ (allylic cation, resonance)'])}
-<h3>Q10</h3>
 ${rx2([[it(fw('C6H5CH=CHCH2Cl'),'cinnamyl chloride')],[it(fw('C6H5CH=CHCH2OH'),'major (conjugated)'),it(fw('C6H5CH(OH)CH=CH2'),'rearranged')]],['H₂O, SN1'])}
 ${rx2([[it(sv('cy_sm',false,.7),'3-bromo-6-methylcyclohexene')],[it(sv('cy_p1',false,.7),'4-methylcyclohex-2-en-1-ol'),it(sv('cy_p2',false,.7),'6-methylcyclohex-2-en-1-ol')]],['H₂O, SN1'])}
 <div class="box warn">الـ ${en('benzylic')} ما يسوي ${en('rearrangement')}: الشحنة على الحلقة، لكن لو الماي هاجم الحلقة تضيع الـ ${en('aromaticity')}. فالماي يهاجم الـ ${en('CH₂')} بس، والناتج واحد.</div>
 `});
 
 SEC3.push({t:'SN2 of allylic and benzylic halides',h:()=>`
-<p>الـ ${en('allylic')} والـ ${en('benzylic')} يسوون ${SN2} (Q6) مع ${en('nucleophile')} قوي ومذيب ${en('polar aprotic')} مثل ${en('DMF')}.</p>
+<p>الـ ${en('allylic')} والـ ${en('benzylic')} يسوون ${SN2} مع ${en('nucleophile')} قوي ومذيب ${en('polar aprotic')} مثل ${en('DMF')}.</p>
 ${rx2([[it(sv('allylBr',false,.7),'allyl bromide'),it(fw('KCN'))],[it(sv('allylCN',false,.7),'but-3-enenitrile')]],['DMF, 35 °C'])}
 ${rx2([[it(sv('benzylBr0',false,.7),'benzyl bromide'),it(fw('CH3COO⁻K⁺'))],[it(sv('benzylOAc',false,.7),'benzyl acetate (ester)')]],['DMF, 35 °C'])}
 ${rx2([[it(sv('benzylBr0',false,.7),'benzyl bromide'),it(fw('KI'))],[it(sv('benzylI',false,.7),'benzyl iodide')]],['DMF, 35 °C'])}
 <div class="note"><p>نفس الـ ${SN2}: خطوة وحدة، و${en('Br')} يتبدل بـ ${en('Nu')} بدون ${en('rearrangement')}.</p></div>
-<h3>Relative SN2 rates (Q7)</h3>
+<h3>Relative SN2 rates</h3>
 ${T(['Halide','Rate'],[['CH₃–X (methyl)','30'],['CH₃CH₂–X (1°)','1'],['(CH₃)₂CH–X (2°)','0.025'],['Allylic','40'],['Benzylic','120']])}
 <div class="ltr"><span class="chip">1° Benzylic</span> &gt; <span class="chip">1° Allylic</span> &gt; <span class="chip">Methyl</span> &gt; <span class="chip">1°</span> &gt; <span class="chip">2°</span> &gt;&gt;&gt; <span class="chip">3°</span></div>
 <div class="box">السبب: الـ ${en('π system')} المجاور يثبّت الـ ${en('transition state')}.<br>والـ ${en('alkyl groups')} الكبيرة تقلل السرعة لأنها تسوي ${en('steric hindrance')}.</div>
@@ -733,7 +724,7 @@ SEC4.push({t:'Elimination basics',h:()=>`
  <div class="st">${IMG.bh3}<div class="nm">2-bromobutane</div><div class="sb">${en('5 β-H')}</div></div>
  <div class="st">${IMG.bh4}<div class="nm">1-bromo-1-methylcyclohexane</div><div class="sb">${en('7 β-H')}</div></div>
 </div>
-<div class="box warn">ما فيه ${en('β-H')} = ما فيه ${en('elimination')}. مثال: ${en('CH₃Br')} (Q14).</div>
+<div class="box warn">ما فيه ${en('β-H')} = ما فيه ${en('elimination')}. مثال: ${en('CH₃Br')}.</div>
 <h3>Elimination vs substitution</h3>
 <p>أي ${en('nucleophile')} هو بنفس الوقت ${en('base')}:</p>
 ${T(['Attacks','Reaction','Product'],[['the carbon','Substitution','alcohol, ether, ester'],['a β-H','Elimination','alkene']])}
@@ -748,14 +739,14 @@ ${T(['','E1','E2'],[
 ['Like','SN1','SN2'],
 ['Rate','3° > 2° >> 1°','3° > 2° > 1°'],
 ['1° halide','never','yes']])}
-<h3>E1 (Q3)</h3>
+<h3>E1</h3>
 <div class="step"><b>1</b><div>الـ ${en('Br⁻')} يطلع ويتكون ${en('carbocation')}. نفس أول خطوة بالـ ${SN1}، وهي أبطأ خطوة.</div></div>
 <div class="step"><b>2</b><div>الماي (${en('weak base')}) يشيل ${en('β-H')} فيتكون ${en('C=C')}.</div></div>
 ${rx2([[im('tbuBr','2-bromo-2-methylpropane')],[im('tbuCat','3° carbocation')],[im('ibut','2-methylpropene')]],['– Br⁻ (slow)','H₂O removes β-H'])}
-<h3>E2 (Q4)</h3>
+<h3>E2</h3>
 <p>خطوة وحدة: الـ ${en('base')} يشيل ${en('β-H')}، وبنفس اللحظة يتكون ${en('C=C')} ويطلع ${en('Br⁻')}.</p>
 ${rx2([[im('iprBr','2-bromopropane'),it(fw('CH3CH2O⁻ Na⁺'))],[im('propene','propene')]],['ethanol, 70 °C'])}
-<h3>E2 transition state (Q19, Q20)</h3>
+<h3>E2 transition state</h3>
 <p>بالـ ${en('E2')} ما فيه إلا خطوة وحدة، فهذي الـ 4 تغييرات <b>تصير كلها بنفس اللحظة</b>، مو وحدة ورا الثانية. الأرقام تبين مسار الإلكترونات بس، مو ترتيب زمني.</p>
 <div class="rx" style="margin:10px 0"><svg viewBox="0 0 360 200" width="340" style="max-width:100%;height:auto;max-height:none" font-family="-apple-system,system-ui,sans-serif" font-weight="700">
 <line x1="62" y1="45" x2="108" y2="45" stroke="#2b74c4" stroke-width="3" stroke-dasharray="7 5"/>
@@ -774,7 +765,7 @@ ${rx2([[im('iprBr','2-bromopropane'),it(fw('CH3CH2O⁻ Na⁺'))],[im('propene','
 ${T(['#','Bond',''],[['1','EtO–H','forming'],['2','C–H','breaking'],['3','C=C','forming'],['4','C–Br','breaking']])}
 <div class="box">الـ ${en('δ−')} على الطرفين: أكسجين الـ ${en('base')} (قاعد يعطي شحنته) والـ ${en('Br')} (قاعد ياخذ الإلكترونين ويطلع ${en('Br⁻')}).</div>
 <div class="note"><p>بالـ ${en('E1')} نفس التغييرات تصير، بس على خطوتين: أول ${en('C–Br')} تنكسر (${en('carbocation')})، وبعدين الـ ${en('base')} ياخذ الـ ${en('H')} ويتكون ${en('C=C')}.</p></div>
-<h3>Rate (Q5, Q13)</h3>
+<h3>Rate</h3>
 <div class="ltr" style="text-align:center"><span class="chip">3°</span> &gt; <span class="chip">2°</span> &gt; <span class="chip">1°</span></div>
 <p>الـ ${en('alkyl groups')} على الـ ${en('α carbon')} تثبّت الـ ${en('transition state')}.</p>
 `});
@@ -782,7 +773,7 @@ ${T(['#','Bond',''],[['1','EtO–H','forming'],['2','C–H','breaking'],['3','C=
 SEC4.push({t:'Zaitsev vs Hofmann',h:()=>`
 <p>إذا فيه أكثر من نوع ${en('β carbon')}، يطلع أكثر من ${en('alkene')}.</p>
 ${T(['Rule','Major product','When'],[['Zaitsev','more substituted alkene','small base (EtO⁻, OH⁻, CH₃O⁻)'],['Hofmann','less substituted alkene','bulky base or crowded β-carbon']])}
-<h3>2-bromobutane (Q6, Q8)</h3>
+<h3>2-bromobutane</h3>
 ${rx2([[im('b2','2-bromobutane')],[im('but2','but-2-ene  80%'),im('but1','but-1-ene  20%')]],['CH₃CH₂O⁻ (small)'])}
 ${rx2([[im('b2','2-bromobutane')],[im('but2','but-2-ene  50%'),im('but1','but-1-ene  50%')]],['(CH₃)₃CO⁻ (bulky)'])}
 <div class="note"><p>الـ ${en('base')} الكبير ما يقدر يوصل للـ ${en('H')} الداخلي (المزدحم)، فيشيل ${en('H')} من الطرف، يعني يختار الـ ${en('less substituted')}.</p></div>
@@ -791,31 +782,30 @@ ${rx2([[im('b2','2-bromobutane')],[im('but2','but-2-ene  50%'),im('but1','but-1-
 <div class="ltr" style="text-align:center;line-height:2.2"><span class="chip">tetra</span> &gt; <span class="chip">tri</span> &gt; <span class="chip">di</span> &gt; <span class="chip">mono</span> &gt; <span class="chip am">CH₂=CH₂</span></div>
 <p>و ${en('trans')} أثبت من ${en('cis')} (أقل ${en('steric hindrance')}).</p>
 <p>كل ما كان الـ ${en('alkene')} أثبت، كانت الـ ${en('heat of hydrogenation')} أقل.</p>
-<h3>Q7</h3>
 ${rx2([[im('q7','3-bromo-3-methylpentane')],[im('q7b','3-methylpent-2-ene (major)'),im('q7a','3-methylenepentane')]],['KOH, H₂O, 70 °C'])}
 <p>الـ ${en('β carbons')} اثنين منهم متشابهين (${en('CH₂')})، فيطلعون نفس الناتج.</p>
-<h3>Q15, Q16 (Zaitsev)</h3>
+<h3>Zaitsev</h3>
 ${rx2([[im('q15','2-bromo-2-methylbutane')],[im('q15z','2-methylbut-2-ene (major)'),im('q15h','2-methylbut-1-ene')]],['CH₃CH₂O⁻ Na⁺'])}
 ${rx2([[im('q16','1-bromo-1-methylcyclopentane')],[im('q16z','1-methylcyclopentene (major)'),im('q16h','methylenecyclopentane')]],['CH₃O⁻ Na⁺'])}
-<h3>Q9 (Hofmann: crowded β-carbon)</h3>
+<h3>Hofmann: crowded β-carbon</h3>
 ${rx2([[im('q9','2-bromo-2,4,4-trimethylpentane')],[im('q9h','2,4,4-trimethylpent-1-ene (major)'),im('q9z','2,4,4-trimethylpent-2-ene')]],['CH₃CH₂O⁻'])}
 <div class="box warn">الـ ${en('tert-butyl')} الكبير جنب الـ ${en('CH₂')} يزحمه، فالـ ${en('base')} يشيل ${en('H')} من الـ ${en('CH₃')}، حتى لو الـ ${en('base')} صغير.</div>
 `});
 
 SEC4.push({t:'Anti-elimination',h:()=>`
-<p>الـ ${en('E2')} يصير لما الـ ${en('β-H')} والـ ${en('Br')} يكونون ${en('anti')} (عكس بعض، 180°). لهذا اسمه ${en('anti-elimination')} (Q10, Q17).</p>
+<p>الـ ${en('E2')} يصير لما الـ ${en('β-H')} والـ ${en('Br')} يكونون ${en('anti')} (عكس بعض، 180°). لهذا اسمه ${en('anti-elimination')}.</p>
 <div class="box">السبب: الـ ${en('base')} والـ ${en('Br⁻')} يكونون أبعد ما يمكن عن بعض.</div>
 <h3>Steps</h3>
 <div class="step"><b>1</b><div>ارسمي ${en('Newman projection')}.</div></div>
 <div class="step"><b>2</b><div>حطي الـ ${en('Br')} تحت، والـ ${en('β-H')} فوق (${en('anti')}).</div></div>
 <div class="step"><b>3</b><div>الـ ${en('H')} والـ ${en('Br')} يطلعون، والمجموعات اللي على نفس الجهة تبقى على نفس الجهة بالـ ${en('alkene')}.</div></div>
-<h3>(1R,2R)-1-bromo-1,2-diphenylpropane (Q11)</h3>
+<h3>(1R,2R)-1-bromo-1,2-diphenylpropane</h3>
 ${rx2([[`<div class="it nw">${IMG.nRR}<small>Br and H anti</small></div>`],[im('Zp','(Z)-1,2-diphenylprop-1-ene')]],['CH₃CH₂O⁻, ethanol, 80 °C'])}
 <p>الـ ${en('phenyls')} على نفس الجهة، فيطلع ${en('Z')} بس.</p>
-<h3>(1R,2S)-1-bromo-1,2-diphenylpropane (Q18)</h3>
+<h3>(1R,2S)-1-bromo-1,2-diphenylpropane</h3>
 ${rx2([[`<div class="it nw">${IMG.nRS}<small>Br and H anti</small></div>`],[im('Ep','(E)-1,2-diphenylprop-1-ene')]],['CH₃CH₂O⁻, ethanol, 80 °C'])}
 <p>الـ ${en('phenyls')} على جهتين، فيطلع ${en('E')} بس.</p>
-<div class="note"><p>فيه ${en('β-H')} واحد بس، فما فيه إلا شكل واحد يكون فيه ${en('anti')}.</p><p>${en('Stereoisomers')} مختلفة تعطي نواتج مختلفة = ${en('stereospecific reaction')} (Q19).</p></div>
+<div class="note"><p>فيه ${en('β-H')} واحد بس، فما فيه إلا شكل واحد يكون فيه ${en('anti')}.</p><p>${en('Stereoisomers')} مختلفة تعطي نواتج مختلفة = ${en('stereospecific reaction')}.</p></div>
 `});
 
 SEC4.push({t:'Substitution vs elimination',h:()=>`
@@ -827,7 +817,7 @@ ${T(['Halide','Strong base (OH⁻, RO⁻)','Weak base / good Nu (I⁻, CH₃COO�
 <div class="box warn">ما يصير: ${SN1} و E1 للـ ${en('1°')} و ${en('methyl')}، و ${SN2} للـ ${en('3°')}، و E2 للـ ${en('methyl')} (ما فيه ${en('β-H')}).</div>
 <h3>Temperature</h3>
 <p>الحرارة العالية تفضّل الـ ${en('elimination')}، لأن ${en('Ea')} حقه أعلى من الـ ${en('substitution')}، فمع الحرارة جزيئات أكثر توصل له.</p>
-<h3>Factors (Q12)</h3>
+<h3>Factors</h3>
 ${T(['Factor','Substitution','Elimination'],[
 ['Alkyl halide','SN2: 1° best','3° > 2° > 1°'],
 ['Base / Nu','SN2: good Nu','E2: strong base'],
@@ -846,21 +836,20 @@ const SEC5=[];
 SEC5.push({t:'Free radicals basics',h:()=>`
 <p>الـ ${en('free radical')}: ذرة أو مجموعة فيها إلكترون واحد مو مزدوج (${en('unpaired electron')})، ونرمز له بنقطة.</p>
 <div class="ltr" style="text-align:center;margin:8px 0"><span class="chip">Cl•</span> <span class="chip">CH₃•</span> <span class="chip">Br•</span></div>
-<h3>Conditions (Q3)</h3>
+<h3>Conditions</h3>
 ${T(['Needs','Symbol'],[['Light','hν'],['Heat','Δ']])}
-<h3>General equation (Q4)</h3>
+<h3>General equation</h3>
 ${rx(it(fw('R–H + X2')),ar('hν or Δ'),it(fw('R–X + HX')))}
 <p>نبدل ${en('H')} من الـ ${en('alkane')} بهالوجين. اسمها ${en('free-radical halogenation')}.</p>
-<h3>Q1</h3>
 <div class="box">الـ ${en('halogenation')} المباشر للـ ${en('hydrocarbons')} غالباً يصير ${en('explosively')}.</div>
 <p>الـ ${en('hydrocarbons')} مو نشيطة، وما تتفاعل بدرجة حرارة الغرفة بدون ضوء أو حرارة.</p>
-<h3>Rancidity (Q2)</h3>
+<h3>Rancidity</h3>
 <p>الدهون والزبدة تخرب بـ ${en('free-radical reactions')} مع أكسجين الجو.</p>
 ${T(['Type','How'],[['Hydrolytic','fat → glycerol + fatty acids (lipase, heat, moisture)'],['Oxidative','O₂ damages the oil → color, odor, taste change; toxic peroxides']])}
 `});
 
 SEC5.push({t:'Mechanism and stereochemistry',h:()=>`
-<h3>3 steps (Q9)</h3>
+<h3>3 steps</h3>
 <div class="step"><b>1</b><div><span class="en" style="font-weight:700">Initiation</span>: الضوء أو الحرارة يكسرون ${en('Cl–Cl')} (${en('homolytic')})، فيطلع ${en('Cl•')} اثنين.
 <div class="ltr" style="margin:6px 0">Cl–Cl → 2 Cl•</div></div></div>
 <div class="step"><b>2</b><div><span class="en" style="font-weight:700">Propagation</span>: كل خطوة تسوي ${en('radical')} جديد، فيصير ${en('chain reaction')}.
@@ -869,42 +858,42 @@ SEC5.push({t:'Mechanism and stereochemistry',h:()=>`
 <div class="ltr" style="margin:6px 0;line-height:2">Cl• + Cl• → Cl₂<br>CH₃• + Cl• → CH₃Cl<br>CH₃• + CH₃• → CH₃CH₃</div></div></div>
 ${T(['Step','Number of radicals'],[['Initiation','increases'],['Propagation','stays the same'],['Termination','decreases']])}
 <div class="box">ليش ${en('Cl–Cl')} ينكسر أول؟ لأنه أضعف (58) من ${en('C–H')} (102 ${en('kcal/mol')}).</div>
-<h3>Stereochemistry (Q14)</h3>
+<h3>Stereochemistry</h3>
 <p>الـ ${en('radical')} كربونه ${en('sp²')} ومسطح (${en('planar')})، والإلكترون بالـ ${en('p orbital')}، مثل الـ ${en('carbocation')}.</p>
 <p>فالـ ${en('Cl')} يقدر يدخل من فوق أو تحت بنفس الاحتمال، فيطلع ${en('racemic')}.</p>
 ${rx2([[i5('s1','(S)-1-chloro-2-methylbutane'),it(fw('Cl2'))],[i5('rac','(R) + (S)-1,2-dichloro-2-methylbutane')]],['hν'],'','<span class="en" style="color:var(--mu)">racemic</span>')}
 `});
 
 SEC5.push({t:'Products',h:()=>`
-<h3>Methane + Cl₂ (Q5, Q6)</h3>
+<h3>Methane + Cl₂</h3>
 ${T(['Ratio CH₄ : Cl₂','Result'],[['Excess Cl₂ (1:4)','polychlorination: CH₃Cl, CH₂Cl₂, CHCl₃, CCl₄ (main CCl₄)'],['Excess CH₄ (10:1)','monochlorination: CH₃Cl']])}
 <div class="note"><p>الـ ${en('Cl•')} نشيط وما يختار، فإذا الـ ${en('Cl₂')} كثير يكمل على الـ ${en('CH₃Cl')} ويبدل كل الـ ${en('H')}.</p></div>
-<h3>Types of carbon (Q8)</h3>
+<h3>Types of carbon</h3>
 <div class="rx">${IMG5.q8}</div><p style="text-align:center;color:var(--mu);font-size:14px">${en("1 = 1°, 2 = 2°, 3 = 3°, 4 = 4°")}</p>
 ${T(['Type','Bonded to'],[['1°','1 carbon'],['2°','2 carbons'],['3°','3 carbons'],['4°','4 carbons (no H)']])}
-<h3>Monochlorination (Q7)</h3>
+<h3>Monochlorination</h3>
 <p>كل نوع كربون مختلف (وعليه ${en('H')}) يعطي ناتج. المركب المتماثل يعطي نواتج أقل.</p>
 ${rx2([[i5('neo','2,2-dimethylpropane')],[i5('neoCl','1 product')]],['Cl₂, light'])}
 ${rx2([[i5('pent','pentane')],[i5('p1','1-chloropentane'),i5('p2','2-chloropentane'),i5('p3','3-chloropentane')]],['Cl₂, light'])}
 <p>والـ ${en('ethane')} يعطي ناتج واحد: ${en('CH₃CH₂Cl')}.</p>
-<h3>Methylcyclopentane (Q17)</h3>
+<h3>Methylcyclopentane</h3>
 <div class="rx">${IMG5.mcp}</div><p style="text-align:center;color:var(--mu);font-size:14px">${en("1 = 1°, 2 = 2°, 3 = 3°")}</p>
 ${rx2([[i5('m1'),i5('m2'),i5('m3'),i5('m4')]],[])}
 <div class="box">4 ${en('monochlorination products')}.</div>
 `});
 
 SEC5.push({t:'Halogens and selectivity',h:()=>`
-<h3>Reactivity of halogens (Q10)</h3>
+<h3>Reactivity of halogens</h3>
 <div class="ltr" style="text-align:center"><span class="chip am">I₂</span> &lt; <span class="chip">Br₂</span> &lt; <span class="chip">Cl₂</span> &lt; <span class="chip am">F₂</span></div>
 ${T(['Halogen','Reaction'],[['F₂','explosive (propagation exothermic)'],['Cl₂, Br₂','intermediate → most useful'],['I₂','almost no reaction (propagation endothermic)']])}
-<h3>Cl₂ vs Br₂ (Q11)</h3>
+<h3>Cl₂ vs Br₂</h3>
 ${rx2([[i5('isob','2-methylpropane'),it(fw('Cl2'))],[i5('iCl','1-chloro-2-methylpropane  50%'),i5('tCl','2-chloro-2-methylpropane  30%')]],['hν'])}
 ${rx2([[i5('isob','2-methylpropane'),it(fw('Br2'))],[i5('tBr','2-bromo-2-methylpropane  ~100%')]],['hν'])}
 ${T(['','Cl₂','Br₂'],[['Reactivity','more reactive','less reactive'],['Selectivity','less selective → mixture','more selective → 3° H'],['Transition state','early, not affected by radical stability','late, affected by radical stability']])}
 <div class="box">الأقل نشاط = الأكثر اختيار. عشان جذي الـ ${en('bromination')} أفضل لتحضير ${en('alkyl halide')}.</div>
-<h3>Relative rates (Q12)</h3>
+<h3>Relative rates</h3>
 ${T(['H on','Br₂','Cl₂'],[['methyl','0.0007','0.004'],['1°','1','1'],['2°','220','4.3'],['3°','19,400','6.0'],['1° benzylic','64,000','1.3'],['2° benzylic','6.2 × 10⁵','2.6'],['3° benzylic','1.14 × 10⁶','9.5']])}
-<h3>Radical stability (Q13)</h3>
+<h3>Radical stability</h3>
 <div class="ltr" style="text-align:center;line-height:2.3"><span class="chip am">methyl</span> &lt; <span class="chip">1°</span> &lt; <span class="chip">2°</span> &lt; <span class="chip">3°</span> &lt; <span class="chip">allylic</span> &lt; <span class="chip">benzylic</span></div>
 <p>كل ما كانت طاقة كسر ${en('C–H')} أقل، كان الـ ${en('radical')} أثبت (104 ← 98 ← 94.5 ← 91 ← 88/89).</p>
 <p>الـ ${en('allylic')} والـ ${en('benzylic')} أثبت بسبب الـ ${en('resonance')}، نفس اللي بالـ ${en('carbocation')}.</p>
@@ -913,14 +902,14 @@ ${T(['H on','Br₂','Cl₂'],[['methyl','0.0007','0.004'],['1°','1','1'],['2°'
 SEC5.push({t:'Benzylic halogenation',h:()=>`
 <p>الـ ${en('radical')} يتكون على الـ ${en('benzylic carbon')} (الأثبت)، فالهالوجين يدخل هناك، مو على الحلقة.</p>
 ${T(['Reagent','Use'],[['Br₂ or Cl₂ + hν / heat','halogenation'],['NBS','bromination at allylic / benzylic position'],['Benzoyl peroxide','initiator'],['CCl₄','solvent']])}
-<h3>Toluene (Q18)</h3>
+<h3>Toluene</h3>
 ${rx2([[i5('tol','toluene')],[i5('bnBr','benzyl bromide')]],['Br₂, CCl₄, heat, benzoyl peroxide'])}
 ${rx2([[i5('tol','toluene')],[i5('bnCl','benzyl chloride')]],['Cl₂, CCl₄, hν, benzoyl peroxide'])}
-<h3>Ethylbenzene (Q16, Q18)</h3>
+<h3>Ethylbenzene</h3>
 ${rx2([[i5('etb','ethylbenzene')],[i5('e1Br','1-bromo-1-phenylethane  100%')]],['Br₂ or NBS, CCl₄, heat'])}
 ${rx2([[i5('etb','ethylbenzene')],[i5('e1Cl','1-chloro-1-phenylethane  56%'),i5('e2Cl','2-chloro-1-phenylethane  44%')]],['Cl₂, CCl₄, hν'])}
 <div class="box warn">إذا فيه أكثر من كربون بالسلسلة، نستخدم ${en('Br₂')} لأنه يختار الـ ${en('benzylic')} بس. الـ ${en('Cl₂')} يعطي خليط.</div>
-<h3>More (Q16)</h3>
+<h3>More</h3>
 ${rx2([[i5('prop','propene')],[i5('prBr','3-bromoprop-1-ene')]],['NBS, CCl₄, heat'])}
 ${rx2([[i5('ph3','1-bromo-3-phenylpropane')],[i5('ph3b','1,3-dibromo-1-phenylpropane')]],['NBS, CCl₄, heat'])}
 <div class="note"><p>بملف الحل بعض الأسماء غلط (كاتب للـ ${en('toluene')} «1-bromo-1-phenylethane»، وللـ ${en('Cl')} «bromo»). الصح اللي هني.</p></div>
