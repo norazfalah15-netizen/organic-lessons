@@ -105,6 +105,7 @@ th{background:var(--ac)}
 .card{background:var(--cd)}
 .box{background:var(--cd);border-inline-start-color:var(--ac)}
 table{background:var(--bg)}
+.ord{display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-start;gap:3px;white-space:nowrap;font-size:12px;direction:ltr;text-align:left}.ord .chip{font-size:11.5px;padding:1px 6px;margin:0}
 </style>
 </head>
 <body>
@@ -639,9 +640,9 @@ ${resRow(['bz1','bz2','bz3','bz4','bz5'])}
 <h3>Relative rates</h3>
 ${T(['Halide','SN1','SN2'],[['Methyl','1.0','30'],['1°','1.0','1'],['2°','11.6','0.025'],['Allylic','33','40'],['Benzylic','380','120'],['3°','1.2 × 10⁶','–']])}
 <div class="t4">SN1</div>
-<div class="ltr"><span class="chip">3°</span> &gt; <span class="chip">Benzylic</span> &gt; <span class="chip">Allylic</span> &gt; <span class="chip">2°</span> &gt;&gt; <span class="chip">1°</span> = <span class="chip">Methyl</span></div>
+<div class="ltr ord"><span class="chip">3°</span> &gt; <span class="chip">Benzylic</span> &gt; <span class="chip">Allylic</span> &gt; <span class="chip">2°</span> &gt;&gt; <span class="chip">1°</span> = <span class="chip">Methyl</span></div>
 <div class="t4">SN2</div>
-<div class="ltr"><span class="chip">Benzylic</span> &gt; <span class="chip">Allylic</span> &gt; <span class="chip">Methyl</span> &gt; <span class="chip">1°</span> &gt; <span class="chip">2°</span> &gt;&gt;&gt; <span class="chip">3°</span></div>
+<div class="ltr ord"><span class="chip">Benzylic</span> &gt; <span class="chip">Allylic</span> &gt; <span class="chip">Methyl</span> &gt; <span class="chip">1°</span> &gt; <span class="chip">2°</span> &gt;&gt;&gt; <span class="chip">3°</span></div>
 `});
 
 SEC3.push({t:'Allylic rearrangement',h:()=>`
