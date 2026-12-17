@@ -55,7 +55,7 @@ sub{font-size:.7em}
 .rx .pl{font-size:20px;color:var(--mu)}
 .arr{display:flex;flex-direction:column;align-items:center;font-size:12.5px;color:var(--mu);min-width:56px;line-height:1.2}
 .arr i{font-style:normal;font-size:26px;line-height:.8;color:var(--ac)}
-.rx svg{max-height:120px;height:auto}
+.rx svg{max-height:150px;height:auto}
 .rx2{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:12px 8px;margin:10px 0;direction:ltr;text-align:center}
 .rx2 .row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
 .rx2 .dn{display:flex;flex-direction:column;align-items:center;color:var(--mu);font-size:13px;margin:4px 0;line-height:1.2}
@@ -105,7 +105,6 @@ th{background:var(--ac)}
 .card{background:var(--cd)}
 .box{background:var(--cd);border-inline-start-color:var(--ac)}
 table{background:var(--bg)}
-.rx.rs{gap:6px 4px;padding:14px 4px}.rx.rs svg{max-height:none;max-width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -615,7 +614,7 @@ S.no2_cat=()=>{const m=new M(),r=m.ring(6,0,0,90,false,[[1,2],[3,4],[5,0]]);m.go
 S.pn=()=>{const m=new M(),r=m.ring(6,0,0,90,false,[[1,2],[3,4],[5,0]]);m.go(r[0],90,'CH_2⁺');return m};
 const ph=(a,b)=>it(sv(a,false,.62),b);
 const arrH='<div class="pl" style="font-size:24px">⟷</div>';
-const resRow=(keys,labels)=>`<div class="rx rs">${keys.map((k,i)=>(i?arrH:'')+it(sv(k,false,1),labels?labels[i]:'')).join('')}</div>`;
+const resRow=(keys,labels)=>`<div class="rx">${keys.map((k,i)=>(i?arrH:'')+it(sv(k,false,.64),labels?labels[i]:'')).join('')}</div>`;
 
 const SEC3=[];
 
