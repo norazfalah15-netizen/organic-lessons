@@ -797,7 +797,7 @@ ${T(['Step','Number of radicals'],[['Initiation','increases'],['Propagation','st
 `});
 
 SEC5.push({t:'Products',h:()=>`
-${T(['Ratio CH₄ : Cl₂','Result'],[['Excess Cl₂ (1:4)','polychlorination (main CCl₄)'],['Excess CH₄ (10:1)','monochlorination: CH₃Cl']])}
+${T(['Ratio CH₄ : Cl₂','Result'],[['Excess Cl₂','mixture: CH₃Cl, CH₂Cl₂, CHCl₃, CCl₄'],['CH₄ : Cl₂ = 1:4','CCl₄'],['CH₄ : Cl₂ = 10:1 (excess CH₄)','CH₃Cl']])}
 <h3>Types of carbon</h3>
 <div class="rx">${IMG5.q8}</div>
 ${T(['Type','Bonded to'],[['1°','1 carbon'],['2°','2 carbons'],['3°','3 carbons'],['4°','4 carbons (no H)']])}
@@ -809,9 +809,10 @@ ${rx2([[i5('pent','pentane')],[i5('p1','1-chloropentane'),i5('p2','2-chloropenta
 
 SEC5.push({t:'Halogens and selectivity',h:()=>`
 <div class="ltr ord"><span class="chip am">I₂</span>&lt;<span class="chip">Br₂</span>&lt;<span class="chip">Cl₂</span>&lt;<span class="chip am">F₂</span></div>
-${T(['Halogen','Reaction'],[['F₂','explosive'],['Cl₂, Br₂','most useful'],['I₂','almost no reaction']])}
+${T(['Halogen','Reaction','Propagation'],[['F₂','explosive','exothermic'],['Cl₂, Br₂','most useful','in between'],['I₂','almost no reaction','endothermic']])}
 <h3>Cl₂ vs Br₂</h3>
 ${T(['','Cl₂','Br₂'],[['Reactivity','more reactive','less reactive'],['Selectivity','less → mixture','more → 3° H'],['Transition state','early','late']])}
+${rx2([[i5('isob','2-methylpropane'),it(fw('Cl2'))],[i5('iCl','1-chloro-2-methylpropane  50%'),i5('tCl','2-chloro-2-methylpropane  30%')]],['hν'])}
 ${rx2([[i5('isob','2-methylpropane'),it(fw('Br2'))],[i5('tBr','2-bromo-2-methylpropane  ~100%')]],['hν'])}
 <div class="box">الأقل نشاط = الأكثر اختيار، فالـ ${en('bromination')} أفضل لتحضير ${en('alkyl halide')}.</div>
 <h3>Relative rates</h3>
@@ -825,6 +826,9 @@ SEC5.push({t:'Benzylic halogenation',h:()=>`
 <div class="box">الـ ${en('radical')} يتكون على الـ ${en('benzylic carbon')} (الأثبت)، فالهالوجين يدخل هناك، مو على الحلقة.</div>
 ${T(['Reagent','Use'],[['Br₂ or Cl₂ + hν / heat','halogenation'],['NBS','bromination at allylic / benzylic position'],['Benzoyl peroxide','initiator'],['CCl₄','solvent']])}
 ${rx2([[i5('tol','toluene')],[i5('bnBr','benzyl bromide')]],['Br₂, CCl₄, heat, benzoyl peroxide'])}
+${rx2([[i5('tol','toluene')],[i5('bnCl','benzyl chloride  100%')]],['Cl₂, CCl₄, hν, benzoyl peroxide'])}
+${rx2([[i5('etb','ethylbenzene')],[i5('e1Br','1-bromo-1-phenylethane  100%')]],['NBS, CCl₄, heat, benzoyl peroxide'])}
+${rx2([[i5('etb','ethylbenzene')],[i5('e1Cl','1-chloro-1-phenylethane  56%'),i5('e2Cl','2-chloro-1-phenylethane  44%')]],['Cl₂, CCl₄, hν, benzoyl peroxide'])}
 <div class="box warn">إذا فيه أكثر من كربون بالسلسلة، نستخدم ${en('Br₂')} لأنه يختار الـ ${en('benzylic')} بس. الـ ${en('Cl₂')} يعطي خليط.</div>
 `});
 
