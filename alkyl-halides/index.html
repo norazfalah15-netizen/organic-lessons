@@ -847,8 +847,13 @@ SEC5.push({t:'Summary',h:()=>`
 ${T(['Topic','Key point'],[['Steps','Initiation → Propagation → Termination'],['Conditions','hν or Δ'],['Radical stability','methyl < 1° < 2° < 3° < allylic < benzylic'],['Selectivity','Br₂ > Cl₂'],['Benzylic','NBS or Br₂'],['Inhibitors','antioxidants']])}
 `});
 
+const SEC5M=[
+{t:'Basics and mechanism',h:()=>SEC5[0].h()+'<h3>Mechanism</h3>'+SEC5[1].h()},
+{t:'Products and selectivity',h:()=>SEC5[2].h()+'<h3>Halogens and selectivity</h3>'+SEC5[3].h()},
+{t:'Benzylic halogenation and initiators',h:()=>SEC5[4].h()+'<h3>Initiators and inhibitors</h3>'+SEC5[5].h()},
+SEC5[6]];
 /* ---------- router ---------- */
-const LECT=[{k:'a',t:'Alkyl Halides',s:SEC},{k:'b',t:'SN1 & SN2',s:SEC2},{k:'c',t:'Allylic & Benzylic',s:SEC3},{k:'d',t:'E1 & E2',s:SEC4},{k:'e',t:'Free Radical Reactions',s:SEC5}];
+const LECT=[{k:'a',t:'Alkyl Halides',s:SEC},{k:'b',t:'SN1 & SN2',s:SEC2},{k:'c',t:'Allylic & Benzylic',s:SEC3},{k:'d',t:'E1 & E2',s:SEC4},{k:'e',t:'Free Radical Reactions',s:SEC5M}];
 const app=document.getElementById('app');
 function picker(){
  app.innerHTML=`<div class="top"><a class="back" href="/" aria-label="رجوع" style="display:flex;align-items:center;justify-content:center;text-decoration:none">←</a></div><div class="home" style="margin-top:12px">${LECT.map((l,i)=>`<a href="#${l.k}"><span class="n">${i+1}</span><span class="t" style="direction:ltr">${l.t}</span></a>`).join('')}</div>`;
