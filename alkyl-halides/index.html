@@ -254,9 +254,16 @@ const rx2=(rows,conds,foot,post)=>{let h='<div class="rx2">';rows.forEach((r,i)=
 /* ---------- sections ---------- */
 const SEC=[];
 
-SEC.push({t:'Halogens, uses and toxicity',h:()=>`
-<p>${en('Alkyl halide')} هو ${en('Organic compound')} مرتبط فيه ذرة هالوجين وحدة أو أكثر.</p>
-<h3>The halogens in alkyl halides</h3>
+SEC.push({t:'Types and classification',h:()=>`
+<div class="grid">${sn('CH3I','Methyl halide','',true)}${sn('chloroethane','Alkyl halide','',true)}${sn('vinylCl','Vinylic halide','',true)}${sn('bromobenzene','Aryl halide','',true)}${sn('allylCl','Allylic halide','',true)}${sn('benzylBr','Benzylic halide','',true)}</div>
+${T(['Type','C–X carbon','1°, 2°, 3°'],[['Methyl','<span class="chip">sp³</span>','No'],['Alkyl','<span class="chip">sp³</span>','Yes'],['Allylic','<span class="chip">sp³</span>','Yes'],['Benzylic','<span class="chip">sp³</span>','Yes'],['Vinylic','<span class="chip am">sp²</span>','No'],['Aryl','<span class="chip am">sp²</span>','No']])}
+<h3>Primary, secondary, tertiary</h3>
+<div class="box"><div class="ltr">1 carbon → Primary (1°)<br>2 carbons → Secondary (2°)<br>3 carbons → Tertiary (3°)</div></div>
+<div class="grid" style="grid-template-columns:repeat(3,1fr);direction:ltr">${sn('chloroethane','1°','',true)}${sn('bromobutane2','2°','',true)}${sn('chloromethylbutane','3°','',true)}</div>
+<div class="note"><p>عدد الكربونات المرتبطة بكربون ${en('C–X')}.</p></div>
+`});
+
+SEC.push({t:'Uses and properties',h:()=>`
 <div class="chips">
  <div class="hal"><b>F</b>Fluorine</div><div class="hal"><b>Cl</b>Chlorine</div><div class="hal"><b>Br</b>Bromine</div><div class="hal"><b>I</b>Iodine</div>
 </div>
@@ -271,76 +278,12 @@ SEC.push({t:'Halogens, uses and toxicity',h:()=>`
 <tr><td class="l">Carbon tetrachloride</td><td>Cl</td><td class="l">Solvent, may cause liver damage</td></tr>
 <tr><td class="l">Chloroform</td><td>Cl</td><td class="l">Solvent, may cause liver damage</td></tr>
 </table></div>
-<h3>Toxicity</h3>
-<div class="box warn">مو كل المركبات الهالوجينية آمنة للشرب.<br>مثال: المذيبات ${en('Carbon tetrachloride')} و ${en('Chloroform')} ممكن تسبب تلف بالكبد.</div>
-`});
-
-SEC.push({t:'Types of organohalogen compounds',h:()=>{
- const r=(k,type,ex,ar,hy,mk)=>`<div class="tr"><div class="tx"><div class="tn">${type}</div><div>${ar}</div><div style="margin-top:4px"><span class="chip${hy==='sp²'?' am':''}">C–X: ${hy}</span></div></div><div class="sv2">${S[k](mk).svg(1)}</div></div>`;
- return `
-<p>تصنيف المركب حسب الكربون اللي مرتبط فيه الهالوجين (الكربون اللي فيه رابطة <span class="en">C–X</span>).</p>
-<div class="gt">الهالوجين على كربون عادي</div>
-${r('CH3I','Methyl halide','Methyl iodide','كربون واحد بس','sp³',false)}
-${r('chloroethane','Alkyl halide','Chloroethane','سلسلة كربونات','sp³',true)}
-<div class="gt">الهالوجين على كربون الرابطة المزدوجة أو الحلقة نفسه</div>
-${r('vinylCl','Vinylic halide','Vinyl chloride','على رابطة مزدوجة','sp²',true)}
-${r('bromobenzene','Aryl halide','Bromobenzene','على حلقة بنزين','sp²',true)}
-<div class="gt">الهالوجين على الكربون المرتبط بالرابطة المزدوجة أو بالحلقة</div>
-${r('allylCl','Allylic halide','Allyl chloride','جنب رابطة مزدوجة','sp³',true)}
-${r('benzylBr','Benzylic halide','Benzyl bromide','جنب حلقة بنزين','sp³',true)}
-`}});
-
-SEC.push({t:'Primary, secondary and tertiary halides',h:()=>`
-<p>تصنيف المركب حسب كم كربون (مجموعة ألكيل) مرتبط بالكربون اللي فيه الهالوجين (الكربون اللي فيه رابطة <span class="en">C–X</span>).</p>
-<div class="box"><div class="ltr">1 carbon → Primary (1°)<br>2 carbons → Secondary (2°)<br>3 carbons → Tertiary (3°)</div></div>
-<h3>Primary (1°)</h3>
-<div class="grid">
- ${sn('chloroethane','Alkyl halide','',true)}
- ${sn('benzylBr','Benzylic halide','',true)}
- ${sn('allylCl','Allylic halide','',true)}
-</div>
-<h3>Secondary (2°)</h3>
-<div class="grid">
- ${sn('bromobutane2','Alkyl halide','',true)}
- ${sn('benzylic2','Benzylic halide','',true)}
- ${sn('chlorobutene3','Allylic halide','',true)}
-</div>
-<h3>Tertiary (3°)</h3>
-<div class="grid">
- ${sn('chloromethylbutane','Alkyl halide','',true)}
- ${sn('benzylic3','Benzylic halide','',true)}
- ${sn('chloromethylbutene','Allylic halide','',true)}
-</div>
-<div class="box">تصنيف <span class="en">1°</span> و <span class="en">2°</span> و <span class="en">3°</span> يكون بس لـ
-<div class="ltr">Alkyl<br>Allylic<br>Benzylic</div>
-لأن كربون الهالوجين مرتبط بأربع روابط، واحدة منها على الأقل مع كربون.
-<div class="ltr" style="margin-top:12px">Methyl<br>Vinylic<br>Aryl</div>
-ما يتصنفون <span class="en">1°</span> و <span class="en">2°</span> و <span class="en">3°</span>.</div>
-`});
-
-SEC.push({t:'Physical properties',h:()=>`
+<div class="box warn">${en('Carbon tetrachloride')} و ${en('Chloroform')} ممكن يسببون تلف بالكبد.</div>
 <h3>Boiling point</h3>
-<div class="sb2">نوع الهالوجين</div>
-<p>الأثقل يرفع درجة الغليان.</p>
-<div class="ltr">Atomic mass: I &gt; Br &gt; Cl &gt; F</div>
-<div class="ltr"><span class="chip">R–I</span> &gt; <span class="chip">R–Br</span> &gt; <span class="chip">R–Cl</span> &gt; <span class="chip">R–F</span></div>
-<div class="sb2">عدد الهالوجين</div>
-<p>كل ما زادوا ارتفعت درجة الغليان.</p>
-<p><b>الأقل:</b></p><div class="ltr">${fm('CH3F')} (−78 °C)<br>${fm('CH3Cl')} (−24 °C)</div>
-<p><b>الأعلى:</b></p><div class="ltr">${fm('CBr4')} (189 °C)</div>
-<div class="box note"><p><span class="en">Alkyl iodides</span> الصلبة ما تغلي، يصير لها <span class="en">sublimation</span>، فما لها درجة غليان (<span class="en">${fm('CHI3')}، ${fm('CI4')}</span>).</p>
-<p>إذا انسخنت، ما تصير سايل وتغلي، تتحول من صلب لغاز على طول <span class="en"><span class="chip">Solid</span> → <span class="chip">Gas</span></span></p></div>
-<div class="sb2">طول سلسلة الكربون</div>
-<p>كل ما طالت ارتفعت درجة الغليان.</p>
-<div class="ltr">${fm('CH3Cl')} (−24 °C)<br>${fm('CH3CH2Cl')} (12.5 °C)</div>
+${T(['Factor','Effect'],[['Type of X','R–I > R–Br > R–Cl > R–F'],['Number of X','more X → higher<br>CH₃F −78 °C &lt; CH₃Cl −24 °C &lt; CBr₄ 189 °C'],['Chain length','longer → higher<br>CH₃Cl −24 °C &lt; CH₃CH₂Cl 12.5 °C'],['Solid alkyl iodides','sublime: Solid → Gas<br>CHI₃, CI₄']])}
 <h3>Water solubility</h3>
-<div class="box warn"><span class="en">Alkyl halides</span> ما تذوب بالماي.<div class="ltr">Water-insoluble</div></div>
-<ul class="big">
-<li>رابطة <span class="en">C–X</span> قطبية بشكل ضعيف.</li>
-<li>التجاذب بينها <span class="en">dipole–dipole</span> بس.</li>
-<li>ما تسوي روابط هيدروجينية (<span class="en">H-bonds</span>) لا مع بعضها ولا مع جزيئات الماي.</li>
-</ul>
-<div class="box note">كل ما كان الهالوجين أثقل قلّ الذوبان <span class="en">I &gt; Br &gt; Cl &gt; F</span><br>كل ما زاد عدد الهالوجينات قلّ الذوبان.<br>كل ما طالت سلسلة الكربون قلّ الذوبان.</div>
+<div class="box warn"><div class="ltr">Alkyl halides: water-insoluble</div></div>
+${T(['Reason','Less soluble with'],[['weak C–X polarity<br>dipole–dipole only<br>no H-bonds','heavier X<br>more X<br>longer chain']])}
 `});
 
 SEC.push({t:'Preparation and reactions',h:()=>`
@@ -391,6 +334,10 @@ ${rx2([[it(fc('CH3CH2O⁻Na⁺')),it(fc('R–CH2–CH2–Br'))],[it(fc('R–CH=C
 <tr class="g"><td rowspan="2">Halogen</td><td><div style="margin:6px 0;white-space:nowrap;font-size:13px">${fw('I⁻ (NaI)')}</div></td><td><div style="margin:6px 0">${fw('I⁻')}<br>→ Alkyl iodide</div></td></tr>
 <tr><td><div style="margin:6px 0;white-space:nowrap;font-size:13px">${fw('Br⁻ (NaBr)')}</div></td><td><div style="margin:6px 0">${fw('Br⁻')}<br>→ Alkyl bromide</div></td></tr>
 </table></div>
+`});
+
+SEC.push({t:'Summary',h:()=>`
+${T(['Topic','Key point'],[['sp³ C–X','methyl, alkyl, allylic, benzylic'],['sp² C–X','vinylic, aryl'],['1°, 2°, 3°','alkyl, allylic, benzylic only'],['Boiling point','R–I &gt; R–Br &gt; R–Cl &gt; R–F<br>↑ with number of X and chain length'],['Solubility','water-insoluble (no H-bonds)'],['Preparation','alkene + HX or X₂<br>alcohol + HX, SOCl₂, PCl₃, PBr₃'],['Reactions','substitution and elimination']])}
 `});
 
 /* ---------- SN1 & SN2 lecture ---------- */
