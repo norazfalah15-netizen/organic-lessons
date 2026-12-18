@@ -671,6 +671,7 @@ const IMG={"tbuBr": "<svg version='1.1' baseProfile='full'\n              xmlns=
 
 /* ================= Lecture D: E1 & E2 ================= */
 IMG.but1=IMG.but1.replace('<svg ','<svg style="transform:rotate(180deg)" ');
+IMG.nRR=IMG.nRR.replace(/(id="text_1">[\s\S]*?fill: )#222222/,'$1#2b74c4').replace(/(id="text_4">[\s\S]*?fill: )#222222/,'$1#d9541e').replace(/(id="line2d_1">[\s\S]*?stroke: )#222222/,'$1#2b74c4').replace(/(id="line2d_4">[\s\S]*?stroke: )#222222/,'$1#d9541e');
 const im=(k,l)=>it(IMG[k],l);
 const SEC4=[];
 
