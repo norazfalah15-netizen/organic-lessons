@@ -560,8 +560,6 @@ ${T(['Good','Poor'],[['I⁻ &gt; Br⁻ &gt; Cl⁻ &gt; CH₃COO⁻','HO⁻, RO�
 <div class="gt">Concentration and temperature</div>
 <p>تركيز الـ&nbsp;<span class="en">nucleophile</span> يأثر على <span class="en">${SN2}</span> بس (لأن الـ <span class="en">Nu</span> داخل في الـ <span class="en">rate</span>).</p>
 ${T(['SN2','SN1'],[['Rate = k [R–X] [Nu]','Rate = k [R–X]'],['Bimolecular','Unimolecular']])}
-<div class="gt">Summary</div>
-${T(['','SN2','SN1'],[['Methyl, 1°','Favored','Doesn’t occur'],['2°','Aprotic solvent, good Nu','Protic solvent, poor Nu'],['3°','Doesn’t occur','Favored'],['Solvent','Aprotic','Protic'],['Nucleophile','Good','Poor'],['Rate','k [R–X] [Nu]','k [R–X]'],['Stereochemistry','Inversion<br><span class="en">R → S</span><br><span class="en">S → R</span>','Racemization<br><span class="en">R, S</span>']])}
 `});
 
 const pf=s=>`<span>${s.replace(/([A-Za-z)])(\d+)/g,'$1<sub>$2</sub>').replace(/\(S\)/g,'(<b class="cs">S</b>)').replace(/\(R\)/g,'(<b class="cr">R</b>)')}</span>`;
@@ -853,7 +851,12 @@ const SEC5M=[
 {t:'Benzylic halogenation and initiators',h:()=>SEC5[4].h()+'<h3>Initiators and inhibitors</h3>'+SEC5[5].h()},
 SEC5[6]];
 /* ---------- router ---------- */
-const LECT=[{k:'a',t:'Alkyl Halides',s:SEC},{k:'b',t:'SN1 & SN2',s:SEC2},{k:'c',t:'Allylic & Benzylic',s:SEC3},{k:'d',t:'E1 & E2',s:SEC4},{k:'e',t:'Free Radical Reactions',s:SEC5M}];
+const SUMH=()=>`<div class="gt" style="direction:ltr">SN1 &amp; SN2</div>
+${T(['','SN2','SN1'],[['Methyl, 1°','Favored','Doesn’t occur'],['2°','Aprotic solvent, good Nu','Protic solvent, poor Nu'],['3°','Doesn’t occur','Favored'],['Solvent','Aprotic','Protic'],['Nucleophile','Good','Poor'],['Rate','k [R–X] [Nu]','k [R–X]'],['Stereochemistry','Inversion<br><span class="en">R → S</span><br><span class="en">S → R</span>','Racemization<br><span class="en">R, S</span>']])}
+<div class="gt" style="direction:ltr">Allylic &amp; Benzylic</div>${SEC3[SEC3.length-1].h()}
+<div class="gt" style="direction:ltr">E1 &amp; E2</div>${SEC4[SEC4.length-1].h()}
+<div class="gt" style="direction:ltr">Free Radical Reactions</div>${SEC5[6].h()}`;
+const LECT=[{k:'a',t:'Alkyl Halides',s:SEC},{k:'b',t:'SN1 & SN2',s:SEC2},{k:'c',t:'Allylic & Benzylic',s:SEC3.slice(0,-1)},{k:'d',t:'E1 & E2',s:SEC4.slice(0,-1)},{k:'e',t:'Free Radical Reactions',s:SEC5M.slice(0,-1)},{k:'f',t:'Summary',s:[{t:'Summary',h:SUMH}]}];
 const app=document.getElementById('app');
 function picker(){
  app.innerHTML=`<div class="top"><a class="back" href="/" aria-label="رجوع" style="display:flex;align-items:center;justify-content:center;text-decoration:none">←</a></div><div class="home" style="margin-top:12px">${LECT.map((l,i)=>`<a href="#${l.k}"><span class="n">${i+1}</span><span class="t" style="direction:ltr">${l.t}</span></a>`).join('')}</div>`;
@@ -863,12 +866,12 @@ function lect(L){
  window.scrollTo(0,0)}
 function sec(L,i){
  const s=L.s[i];
- app.innerHTML=`<div class="top"><button class="back" onclick="location.hash='#${L.k}'">←</button><h2>${s.t}</h2></div>${s.h()}`;
+ app.innerHTML=`<div class="top"><button class="back" onclick="location.hash='#${L.k=='f'?'':L.k}'">←</button><h2>${s.t}</h2></div>${s.h()}`;
  window.scrollTo(0,0)}
 function route(){
  const h=location.hash.replace(/^#s(\d)$/,'#a$1');
- const m=h.match(/^#([abcde])(\d?)$/);
- if(m){const L=LECT.find(x=>x.k===m[1]);if(!m[2])return lect(L);if(L.s[m[2]-1])return sec(L,m[2]-1)}
+ const m=h.match(/^#([abcdef])(\d?)$/);
+ if(m){const L=LECT.find(x=>x.k===m[1]);if(L.k=='f')return sec(L,0);if(!m[2])return lect(L);if(L.s[m[2]-1])return sec(L,m[2]-1)}
  picker()}
 window.addEventListener('hashchange',route);route();
 </script>
