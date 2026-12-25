@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Summary</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* IDEA a clean lab notebook. COLOUR white, ink, one blue. TYPE IBM Plex Sans Arabic. LAYOUT one column, big buttons. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--ink:light-dark(#1b1f24,#e8ebef);--mut:light-dark(#5b6470,#9aa3ad);--line:light-dark(#e6e9ed,#262b31);--ac:light-dark(#2b74c4,#5aa2ea);--card:light-dark(#f6f8fa,#181c21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:10px 0 22px;direction:ltr;text-align:right}
+h2{font-size:19px;margin:0 0 10px;direction:ltr;text-align:right;color:var(--ac)}
+p{margin:10px 0}b{font-weight:700}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.btn{display:block;padding:22px 20px;margin:0 0 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;direction:ltr;text-align:right}
+.btn:hover,.btn:focus-visible{border-color:var(--ac);outline:none}
+.back{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:22px}
+</style>
+<style>
+.st{display:block;max-width:100%;height:auto;margin:0 auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.g>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-weight:600;font-size:15px}
+.g>div b{display:block;color:var(--ac);margin-top:6px}
+.fig{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+span[dir=ltr]{display:inline-block;white-space:nowrap}
+.tw{direction:ltr}
+.gk{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px 6px;text-align:left}
+.dn{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
+ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
+</style>
+<style>
+.tree{direction:ltr;margin:6px 0}
+.root{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px}
+.br{margin-left:4px;padding-top:12px;font-size:15px}
+.leaf{position:relative;padding:6px 0 12px 22px;border-left:2px solid var(--line)}
+.leaf:last-child{border-left-color:transparent;padding-bottom:0}
+.leaf::before{content:"";position:absolute;left:-2px;top:0;width:16px;height:26px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);border-bottom-left-radius:10px}
+.leaf .k{display:inline-block;padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
+.leaf .k{vertical-align:middle;line-height:1.25}.leaf .k small{display:block;font-size:12.5px;color:var(--ac)}
+.leaf .to{color:var(--mut)}.leaf .v{font-weight:700;color:var(--ac)}
+.leaf:has(.mol){padding-right:68px;min-height:74px}.leaf:has(.mol) .e{margin-right:-60px}.mol{position:absolute;right:-8px;top:4px;width:76px;height:auto}
+.cn{direction:ltr;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;row-gap:4px;font-weight:700;max-width:270px;margin:0 auto}
+.cn .c{position:relative;font-size:17px}.cn .c:not(.l)::after{content:"";position:absolute;left:calc(50% + 10px);right:calc(-50% + 10px);top:50%;border-top:2px solid var(--ink)}.cn .c.w::after{right:calc(-50% + 30px)}
+.cn .n{color:var(--ac);font-size:15px}.cn .gr{font-size:15px}.cn .gr small{display:block;font-size:11.5px;font-weight:600;color:var(--mut);line-height:1.3}
+.leaf .e{display:block;color:var(--mut);font-size:13.5px;margin-top:4px}
+</style>
+<style>
+.lgrp{direction:ltr;display:flex;align-items:center;gap:10px;margin:18px 0 4px;font-weight:700;font-size:16px}
+.lgrp:first-of-type{margin-top:4px}
+.lgrp i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff}
+.lnote{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+.lrow{direction:ltr;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:6px 0}
+.lrow b{font-size:15.5px}.lst{font-weight:600;font-size:17px;white-space:nowrap}
+.lup{direction:ltr;text-align:center;font-weight:700;color:var(--ac);margin:4px 0 12px}
+</style>
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 18px}
+.rx{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-weight:600;font-size:16px}
+.rx>span{white-space:nowrap}
+.rx svg{width:30px;height:33px;vertical-align:middle}
+.ar{display:inline-flex;flex-direction:column;align-items:center;font-size:12.5px;font-weight:600;color:var(--ac);line-height:1.3;padding:0 2px}
+.ar::after{content:"";display:block;width:100%;min-width:46px;height:9px;margin-top:2px;background:var(--ink);clip-path:polygon(0 3.7px,calc(100% - 8px) 3.7px,calc(100% - 8px) 0,100% 4.5px,calc(100% - 8px) 9px,calc(100% - 8px) 5.3px,0 5.3px)}
+.pr{color:var(--ac)}
+.no{color:var(--mut)}
+.tw{overflow-x:auto;margin:10px 0}
+table{direction:ltr;border-collapse:collapse;width:100%;font-size:14.5px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:700}
+.order{direction:ltr;text-align:center;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-size:15.5px}
+</style>
+<style>.rx.dr{flex-wrap:nowrap;justify-content:center;gap:6px;padding:12px 6px}.rx.dr .ar{font-size:12px}</style>
+<style>
+.g2{direction:ltr;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
+.g2>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-weight:600;font-size:15px}
+.g2>div b{display:block;color:var(--ac);margin-top:4px}
+.st text{unicode-bidi:isolate;direction:ltr}
+</style>
+<style>
+.pmg{direction:ltr;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 6px;margin:6px 0 12px}.pm{width:31%;text-align:center}.pm b{display:block;font-size:12.5px;margin-top:2px}
+.rx svg.rg{width:62px;height:auto;vertical-align:middle;display:inline-block}
+.exl{direction:ltr}.exl .e{padding:9px 0;border-top:1px solid var(--line)}.exl .e:first-child{border-top:0}.exl .f{font-size:14.5px;color:var(--mut);overflow-wrap:anywhere}.exl .nm{font-weight:700;color:var(--ac);font-size:16px}.exl .rr svg{width:44px;height:auto}
+.tw.sm table{table-layout:fixed;font-size:12.5px}.tw.sm td,.tw.sm th{padding:6px;overflow-wrap:anywhere}
+.rr{display:inline-block;line-height:0}
+.rx small{display:block;font-size:11.5px;color:var(--ac);font-weight:600;margin-top:2px;text-align:center}
+.bp{direction:ltr;margin:6px 0 12px}
+.bp .r{display:grid;grid-template-columns:96px 1fr 48px;align-items:center;gap:8px;margin:8px 0}
+.bp .n{font-weight:700;font-size:14.5px;line-height:1.2}.bp .n small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+.bp .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bp .b i{display:block;height:100%;background:var(--ac);border-radius:6px}
+.bp .t{font-weight:700;font-size:14px;text-align:right}
+</style>
+<style>
+.rx svg.rg{width:62px;height:auto;vertical-align:middle;display:inline-block}
+.exl{direction:ltr}.exl .e{padding:9px 0;border-top:1px solid var(--line)}.exl .e:first-child{border-top:0}.exl .f{font-size:14.5px;color:var(--mut);overflow-wrap:anywhere}.exl .nm{font-weight:700;color:var(--ac);font-size:16px}.exl .rr svg{width:44px;height:auto}
+.tw.sm table{table-layout:fixed;font-size:12.5px}.tw.sm td,.tw.sm th{padding:6px;overflow-wrap:anywhere}
+.rr{display:inline-block;line-height:0}
+.rx small{display:block;font-size:11.5px;color:var(--ac);font-weight:600;margin-top:2px;text-align:center}
+.bp{direction:ltr;margin:6px 0 12px}
+.bp .r{display:grid;grid-template-columns:96px 1fr 48px;align-items:center;gap:8px;margin:8px 0}
+.bp .n{font-weight:700;font-size:14.5px;line-height:1.2}.bp .n small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+.bp .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bp .b i{display:block;height:100%;background:var(--ac);border-radius:6px}
+.bp .t{font-weight:700;font-size:14px;text-align:right}
+</style>
+<style>.g svg.rg{width:46px!important;height:auto!important}.rx svg.rg{width:40px!important;height:auto!important}.g .st{margin:0 auto}.g{direction:ltr}</style><style>.gt{margin:22px 0 6px;font-weight:700;color:var(--mut);font-size:15px;direction:ltr;text-align:right}.box{background:var(--card);border-inline-start:5px solid var(--ac);border-radius:12px;padding:12px 16px;margin:14px 0}.en{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}.ltr{direction:ltr;text-align:right}.lh{margin:34px 0 14px;font-size:26px}.ah .gt:first-child{margin-top:0}.ah table{width:100%}</style>
+</head>
+<body>
+<main>
+<a class="back" href="/" aria-label="رجوع">←</a>
+<h1>Summary</h1>
+<h1 class="lh">Aldehydes &amp; Ketones</h1>
+<div class="card">
+<h2>Preparation</h2>
+<div class="tw sm"><table><tr><th>Method</th><th>Starting material</th><th>Reagent</th><th>Product</th></tr><tr><td>Hydration</td><td>Alkyne</td><td>H₂O, H₂SO₄, HgSO₄</td><td>Ketone</td></tr><tr><td>Ozonolysis</td><td>Alkene</td><td>1) O₃  2) Zn / H₂O</td><td>Aldehyde / Ketone</td></tr><tr><td>Oxidation</td><td>1° alcohol</td><td>PCC</td><td>Aldehyde</td></tr><tr><td>Oxidation</td><td>2° alcohol</td><td>PCC / KMnO₄</td><td>Ketone</td></tr><tr><td>Acylation</td><td>Benzene</td><td>RCOCl, AlCl₃</td><td>Aromatic ketone</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Oxidation &amp; Reduction</h2>
+<div class="tw sm"><table><tr><th>Reaction</th><th>Reagent</th><th>Aldehyde</th><th>Ketone</th></tr><tr><td>Oxidation</td><td>Ag(NH₃)₂OH (Tollens)</td><td>R–COO⁻ + Ag ↓</td><td>no reaction</td></tr><tr><td>Reduction</td><td>1) NaBH₄  2) H₃O⁺</td><td>1° alcohol</td><td>2° alcohol</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Nucleophilic addition</h2>
+<div class="tw sm"><table><tr><th>Nucleophile</th><th>Reagent</th><th>Product</th></tr><tr><td>Alcohol</td><td>R′OH, H⁺</td><td>Hemiacetal → Acetal</td></tr><tr><td>Water</td><td>H₂O</td><td>Hydrate (gem-diol)</td></tr><tr><td>Grignard</td><td>1) R′MgX  2) H₃O⁺</td><td>1° / 2° / 3° alcohol</td></tr><tr><td>Cyanide</td><td>HCN</td><td>Cyanohydrin</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Nitrogen derivatives</h2>
+<div class="rx"><span>C=O</span><span class="ar">R′NH₂<small>Primary amine</small><small>– H₂O</small></span><span class="pr">Imine<small>R₂C=N–R′</small></span></div><div class="rx"><span>C=O</span><span class="ar">NH₂OH<small>Hydroxylamine</small><small>– H₂O</small></span><span class="pr">Oxime<small>R₂C=N–OH</small></span></div><div class="rx"><span>C=O</span><span class="ar">NH₂NH₂<small>Hydrazine</small><small>– H₂O</small></span><span class="pr">Hydrazone<small>R₂C=N–NH₂</small></span></div><div class="rx"><span>C=O</span><span class="ar">C₆H₅NHNH₂<small>Phenylhydrazine</small><small>– H₂O</small></span><span class="pr">Phenylhydrazone<small>R₂C=N–NH–C₆H₅</small></span></div>
+</div>
+<div class="card">
+<h2>Tautomerism &amp; Aldol</h2>
+<div class="tw sm"><table><tr><th>Reaction</th><th>Reagent</th><th>Product</th></tr><tr><td>Aldol</td><td>OH⁻ (2 aldehyde)</td><td>β-Hydroxy aldehyde</td></tr><tr><td>Condensation</td><td>– H₂O</td><td>α,β-Unsaturated aldehyde</td></tr><tr><td>Crossed aldol</td><td>OH⁻ (no α-H aldehyde + ketone)</td><td>β-Hydroxy ketone</td></tr></table></div>
+</div>
+<h1 class="lh">Carboxylic Acids</h1>
+<div class="card">
+<h2>Preparation of carboxylic acids</h2>
+<div class="tw"><table>
+<tr><th>Method</th><th>Starting material</th><th>Reagent</th><th>Product</th></tr>
+<tr><td>Oxidation of alkyl benzene</td><td>Alkyl benzene</td><td>KMnO₄, heat</td><td>Benzoic acid</td></tr>
+<tr><td>Oxidation of primary alcohols</td><td>1° alcohol</td><td>KMnO₄ or K₂Cr₂O₇ / H⁺</td><td>Carboxylic acid</td></tr>
+<tr><td>Hydrolysis of nitriles</td><td>Alkyl halide<br>(→ nitrile)</td><td>NaCN, then H₃O⁺, heat</td><td>Carboxylic acid</td></tr>
+<tr><td>Grignard + CO₂</td><td>Alkyl halide<br>(→ Grignard)</td><td>Mg, then CO₂, then H₃O⁺</td><td>Carboxylic acid</td></tr>
+</table></div>
+</div>
+<div class="card">
+<h2>Preparation of derivatives</h2>
+<div class="tw"><table>
+<tr><th>Method</th><th>Starting material</th><th>Reagent</th><th>Product</th></tr>
+<tr><td>Reaction with SOCl₂</td><td>Carboxylic acid</td><td>SOCl₂ or PCl₅</td><td>Acid chloride</td></tr>
+<tr><td>Dehydration</td><td>2 carboxylic acids</td><td>heat</td><td>Acid anhydride</td></tr>
+<tr><td>Acid chloride + salt</td><td>Acid chloride</td><td>Carboxylate salt</td><td>Acid anhydride</td></tr>
+<tr><td>Fischer esterification</td><td>Carboxylic acid</td><td>Alcohol, H⁺</td><td>Ester</td></tr>
+<tr><td>Reaction with NH₃</td><td>Acid chloride, anhydride or ester</td><td>NH₃ or amine</td><td>Amide</td></tr>
+</table></div>
+</div>
+<h1 class="lh">Aromatic Compounds</h1>
+<div class="card">
+<h2>Structure</h2>
+<div class="tw"><table><tr><th>Property</th><th>Benzene</th></tr><tr><td>Shape</td><td>Planar, sp²</td></tr><tr><td>C–C bonds</td><td>All equal, 1.39 Å</td></tr><tr><td>Resonance energy</td><td>36 kcal/mol</td></tr><tr><td>Reaction</td><td>Substitution (not addition)</td></tr></table></div>
+</div>
+<div class="card">
+<h2>EAS Mechanism</h2>
+<div class="tw"><table><tr><th>Step</th><th>What happens</th></tr><tr><td>1 (slow)</td><td>E⁺ + ring → arenium ion</td></tr><tr><td>2 (fast)</td><td>Arenium ion − H⁺ → ring–E</td></tr></table></div>
+</div>
+<div class="card">
+<h2>EAS Reactions</h2>
+<div class="tw sm"><table><tr><th>Reagent</th><th>E⁺</th><th>Product</th></tr><tr><td>Br₂ / FeBr₃</td><td>Br⁺</td><td>Bromobenzene</td></tr><tr><td>Cl₂ / FeCl₃</td><td>Cl⁺</td><td>Chlorobenzene</td></tr><tr><td>RCl / AlCl₃</td><td>R⁺</td><td>Alkylbenzene</td></tr><tr><td>RCOCl / AlCl₃</td><td>RCO⁺</td><td>Aryl ketone</td></tr><tr><td>H₂SO₄</td><td>SO₃ / HSO₃⁺</td><td>Benzenesulfonic acid</td></tr><tr><td>HNO₃ / H₂SO₄</td><td>NO₂⁺</td><td>Nitrobenzene</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Directing Groups</h2>
+<div class="tw"><table><tr><th>Group on ring</th><th>Next group goes</th></tr><tr><td>Electron donating group</td><td>ortho / para</td></tr><tr><td>Halogens (F, Cl, Br, I)</td><td>ortho / para</td></tr><tr><td>Electron withdrawing group</td><td>meta</td></tr></table></div>
+</div>
+<div class="card">
+<h2>Activating &amp; Deactivating</h2>
+<div class="tw"><table><tr><th>Type</th><th>Rate</th><th>Directs to</th></tr><tr><td>Activating<small dir="ltr" style="display:block;font-size:11px;font-weight:500;color:#64748b;margin-top:2px">Electron donating group</small></td><td>Faster than benzene</td><td>ortho / para</td></tr><tr><td>Deactivating<small dir="ltr" style="display:block;font-size:11px;font-weight:500;color:#64748b;margin-top:2px">Electron withdrawing group</small></td><td>Slower than benzene</td><td>meta</td></tr><tr><td>Halogens (exception)<small dir="ltr" style="display:block;font-size:11px;font-weight:500;color:#64748b;margin-top:2px">Electron withdrawing group</small></td><td>Slower than benzene</td><td>ortho / para</td></tr></table></div>
+</div>
+<h1 class="lh">Alkyl Halides</h1>
+<div class="card ah"><div class="gt" style="direction:ltr">SN1 &amp; SN2</div>
+<div class="tw"><table class="ltr"><tbody><tr><th></th><th>SN2</th><th>SN1</th></tr><tr><td>Methyl, 1°</td><td>Favored</td><td>Doesn’t occur</td></tr><tr><td>2°</td><td>Aprotic solvent, good Nu</td><td>Protic solvent, poor Nu</td></tr><tr><td>3°</td><td>Doesn’t occur</td><td>Favored</td></tr><tr><td>Solvent</td><td>Aprotic</td><td>Protic</td></tr><tr><td>Nucleophile</td><td>Good</td><td>Poor</td></tr><tr><td>Rate</td><td>k [R–X] [Nu]</td><td>k [R–X]</td></tr><tr><td>Stereochemistry</td><td>Inversion<br><span class="en">R → S</span><br><span class="en">S → R</span></td><td>Racemization<br><span class="en">R, S</span></td></tr></tbody></table></div>
+<div class="gt" style="direction:ltr">Allylic &amp; Benzylic</div>
+<div class="tw"><table class="ltr"><tbody><tr><th>Type</th><th>SN1</th><th>SN2</th><th>Rearrangement</th></tr><tr><td>Allylic</td><td>✓</td><td>✓</td><td>Yes</td></tr><tr><td>Benzylic</td><td>✓</td><td>✓</td><td>No</td></tr><tr><td>Vinylic / Aryl</td><td>✗</td><td>✗</td><td>–</td></tr></tbody></table></div>
+<div class="box">الـ <span class="en">allylic</span> والـ <span class="en">benzylic</span>: الـ <span class="en">π system</span> يوزع الشحنة بالـ <span class="en">resonance</span> فيثبّت الـ <span class="en">cation</span> والـ <span class="en">transition state</span>.<br>الـ <span class="en">vinylic</span> والـ <span class="en">aryl</span>: كربون الهالوجين <span class="en">sp²</span>، فما يتفاعلون.</div>
+
+<div class="gt" style="direction:ltr">E1 &amp; E2</div>
+<div class="tw"><table class="ltr"><tbody><tr><th></th><th>E1</th><th>E2</th></tr><tr><td>Base</td><td>weak</td><td>strong</td></tr><tr><td>Steps</td><td>2</td><td>1</td></tr><tr><td>Halide</td><td>3° &gt; 2°</td><td>3° &gt; 2° &gt; 1°</td></tr><tr><td>Stereo</td><td>none</td><td>anti</td></tr><tr><td>Product</td><td>Zaitsev</td><td>Zaitsev (Hofmann if bulky)</td></tr></tbody></table></div>
+<div class="box"><span class="en">Elimination</span> يزيد مع: <b>حرارة أعلى</b>، <span class="en">strong base</span>، <span class="en">3° halide</span>.</div>
+
+<div class="gt" style="direction:ltr">Free Radical Reactions</div>
+<div class="tw"><table class="ltr"><tbody><tr><th>Topic</th><th>Key point</th></tr><tr><td>Steps</td><td>Initiation → Propagation → Termination</td></tr><tr><td>Conditions</td><td>hν or Δ</td></tr><tr><td>Radical stability</td><td>methyl &lt; 1° &lt; 2° &lt; 3° &lt; allylic &lt; benzylic</td></tr><tr><td>Selectivity</td><td>Br₂ &gt; Cl₂</td></tr><tr><td>Benzylic</td><td>NBS or Br₂</td></tr><tr><td>Inhibitors</td><td>antioxidants</td></tr></tbody></table></div>
+</div>
+</main>
+</body>
+</html>

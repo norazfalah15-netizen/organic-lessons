@@ -856,7 +856,7 @@ ${T(['','SN2','SN1'],[['Methyl, 1°','Favored','Doesn’t occur'],['2°','Aproti
 <div class="gt" style="direction:ltr">Allylic &amp; Benzylic</div>${SEC3[SEC3.length-1].h()}
 <div class="gt" style="direction:ltr">E1 &amp; E2</div>${SEC4[SEC4.length-1].h()}
 <div class="gt" style="direction:ltr">Free Radical Reactions</div>${SEC5[6].h()}`;
-const LECT=[{k:'a',t:'Alkyl Halides',s:SEC},{k:'b',t:'SN1 & SN2',s:SEC2},{k:'c',t:'Allylic & Benzylic',s:SEC3.slice(0,-1)},{k:'d',t:'E1 & E2',s:SEC4.slice(0,-1)},{k:'e',t:'Free Radical Reactions',s:SEC5M.slice(0,-1)},{k:'f',t:'Summary',s:[{t:'Summary',h:SUMH}]}];
+const LECT=[{k:'a',t:'Alkyl Halides',s:SEC},{k:'b',t:'SN1 & SN2',s:SEC2},{k:'c',t:'Allylic & Benzylic',s:SEC3.slice(0,-1)},{k:'d',t:'E1 & E2',s:SEC4.slice(0,-1)},{k:'e',t:'Free Radical Reactions',s:SEC5M.slice(0,-1)}];
 const app=document.getElementById('app');
 function picker(){
  app.innerHTML=`<div class="top"><a class="back" href="/" aria-label="رجوع" style="display:flex;align-items:center;justify-content:center;text-decoration:none">←</a></div><div class="home" style="margin-top:12px">${LECT.map((l,i)=>`<a href="#${l.k}"><span class="n">${i+1}</span><span class="t" style="direction:ltr">${l.t}</span></a>`).join('')}</div>`;

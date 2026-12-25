@@ -109,7 +109,6 @@ th{font-weight:700}
 <a class="btn" href="#rxn">EAS Reactions</a>
 <a class="btn" href="#dir">Directing Groups</a>
 <a class="btn" href="#act">Activating &amp; Deactivating</a>
-<a class="btn" href="#summary">Summary</a>
 </div>
 
 <div class="view" id="v-structure">
@@ -192,30 +191,6 @@ th{font-weight:700}
 </div>
 </div>
 
-<div class="view" id="v-summary">
-<a class="back" href="#home" aria-label="رجوع">←</a>
-<h1>Summary</h1>
-<div class="card">
-<h2>Structure</h2>
-<div class="tw"><table><tr><th>Property</th><th>Benzene</th></tr><tr><td>Shape</td><td>Planar, sp²</td></tr><tr><td>C–C bonds</td><td>All equal, 1.39 Å</td></tr><tr><td>Resonance energy</td><td>36 kcal/mol</td></tr><tr><td>Reaction</td><td>Substitution (not addition)</td></tr></table></div>
-</div>
-<div class="card">
-<h2>EAS Mechanism</h2>
-<div class="tw"><table><tr><th>Step</th><th>What happens</th></tr><tr><td>1 (slow)</td><td>E⁺ + ring → arenium ion</td></tr><tr><td>2 (fast)</td><td>Arenium ion − H⁺ → ring–E</td></tr></table></div>
-</div>
-<div class="card">
-<h2>EAS Reactions</h2>
-<div class="tw sm"><table><tr><th>Reagent</th><th>E⁺</th><th>Product</th></tr><tr><td>Br₂ / FeBr₃</td><td>Br⁺</td><td>Bromobenzene</td></tr><tr><td>Cl₂ / FeCl₃</td><td>Cl⁺</td><td>Chlorobenzene</td></tr><tr><td>RCl / AlCl₃</td><td>R⁺</td><td>Alkylbenzene</td></tr><tr><td>RCOCl / AlCl₃</td><td>RCO⁺</td><td>Aryl ketone</td></tr><tr><td>H₂SO₄</td><td>SO₃ / HSO₃⁺</td><td>Benzenesulfonic acid</td></tr><tr><td>HNO₃ / H₂SO₄</td><td>NO₂⁺</td><td>Nitrobenzene</td></tr></table></div>
-</div>
-<div class="card">
-<h2>Directing Groups</h2>
-<div class="tw"><table><tr><th>Group on ring</th><th>Next group goes</th></tr><tr><td>Electron donating group</td><td>ortho / para</td></tr><tr><td>Halogens (F, Cl, Br, I)</td><td>ortho / para</td></tr><tr><td>Electron withdrawing group</td><td>meta</td></tr></table></div>
-</div>
-<div class="card">
-<h2>Activating &amp; Deactivating</h2>
-<div class="tw"><table><tr><th>Type</th><th>Rate</th><th>Directs to</th></tr><tr><td>Activating<small dir="ltr" style="display:block;font-size:11px;font-weight:500;color:#64748b;margin-top:2px">Electron donating group</small></td><td>Faster than benzene</td><td>ortho / para</td></tr><tr><td>Deactivating<small dir="ltr" style="display:block;font-size:11px;font-weight:500;color:#64748b;margin-top:2px">Electron withdrawing group</small></td><td>Slower than benzene</td><td>meta</td></tr><tr><td>Halogens (exception)<small dir="ltr" style="display:block;font-size:11px;font-weight:500;color:#64748b;margin-top:2px">Electron withdrawing group</small></td><td>Slower than benzene</td><td>ortho / para</td></tr></table></div>
-</div>
-</div>
 <script>
 const show=()=>{const h=location.hash.slice(1)||'home';const v=document.getElementById('v-'+h)||document.getElementById('v-home');
 document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x===v));window.scrollTo(0,0)};
