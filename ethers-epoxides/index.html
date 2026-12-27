@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ethers &amp; Epoxides</title>
+<meta name="claude:search" content="Study page for the organic chemistry lecture on ethers and epoxides: preparation and reactions, with short cards, drawings and brief Arabic explanations.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* IDEA a clean lab notebook. COLOUR white, ink, one blue. TYPE IBM Plex Sans Arabic. LAYOUT one column, big buttons. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--ink:light-dark(#1b1f24,#e8ebef);--mut:light-dark(#5b6470,#9aa3ad);--line:light-dark(#e6e9ed,#262b31);--ac:light-dark(#2b74c4,#5aa2ea);--card:light-dark(#f6f8fa,#181c21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:10px 0 22px;direction:ltr;text-align:right}
+h2{font-size:19px;margin:0 0 10px;direction:ltr;text-align:right;color:var(--ac)}
+p{margin:10px 0}b{font-weight:700}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ring" viewBox="0 0 40 44"><polygon points="20,3 36.5,12.5 36.5,31.5 20,41 3.5,31.5 3.5,12.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="22" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<main>
+<style>
+.btn{display:block;padding:22px 20px;margin:0 0 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;font-weight:600;direction:ltr;text-align:right}
+.btn:hover,.btn:focus-visible{border-color:var(--ac);outline:none}
+.back{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:22px}
+</style>
+<style>
+.st{display:block;max-width:100%;height:auto;margin:0 auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.g>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-weight:600;font-size:15px}
+.g>div b{display:block;color:var(--ac);margin-top:6px}
+.fig{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+span[dir=ltr]{display:inline-block;white-space:nowrap}
+.tw{direction:ltr}
+.gk{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px 6px;text-align:left}
+.dn{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
+ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
+</style>
+<style>
+.tree{direction:ltr;margin:6px 0}
+.root{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px}
+.br{margin-left:4px;padding-top:12px;font-size:15px}
+.leaf{position:relative;padding:6px 0 12px 22px;border-left:2px solid var(--line)}
+.leaf:last-child{border-left-color:transparent;padding-bottom:0}
+.leaf::before{content:"";position:absolute;left:-2px;top:0;width:16px;height:26px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);border-bottom-left-radius:10px}
+.leaf .k{display:inline-block;padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
+.leaf .k{vertical-align:middle;line-height:1.25}.leaf .k small{display:block;font-size:12.5px;color:var(--ac)}
+.leaf .to{color:var(--mut)}.leaf .v{font-weight:700;color:var(--ac)}
+.leaf:has(.mol){padding-right:68px;min-height:74px}.leaf:has(.mol) .e{margin-right:-60px}.mol{position:absolute;right:-8px;top:4px;width:76px;height:auto}
+.cn{direction:ltr;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;row-gap:4px;font-weight:700;max-width:270px;margin:0 auto}
+.cn .c{position:relative;font-size:17px}.cn .c:not(.l)::after{content:"";position:absolute;left:calc(50% + 10px);right:calc(-50% + 10px);top:50%;border-top:2px solid var(--ink)}.cn .c.w::after{right:calc(-50% + 30px)}
+.cn .n{color:var(--ac);font-size:15px}.cn .gr{font-size:15px}.cn .gr small{display:block;font-size:11.5px;font-weight:600;color:var(--mut);line-height:1.3}
+.leaf .e{display:block;color:var(--mut);font-size:13.5px;margin-top:4px}
+</style>
+<style>
+.lgrp{direction:ltr;display:flex;align-items:center;gap:10px;margin:18px 0 4px;font-weight:700;font-size:16px}
+.lgrp:first-of-type{margin-top:4px}
+.lgrp i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff}
+.lnote{color:var(--mut);font-size:14.5px;margin:0 0 8px}
+.lrow{direction:ltr;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:6px 0}
+.lrow b{font-size:15.5px}.lst{font-weight:600;font-size:17px;white-space:nowrap}
+.lup{direction:ltr;text-align:center;font-weight:700;color:var(--ac);margin:4px 0 12px}
+</style>
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 18px}
+.rx{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-weight:600;font-size:16px}
+.rx>span{white-space:nowrap}
+.rx svg{width:30px;height:33px;vertical-align:middle}
+.ar{display:inline-flex;flex-direction:column;align-items:center;font-size:12.5px;font-weight:600;color:var(--ac);line-height:1.3;padding:0 2px}
+.ar::after{content:"";display:block;width:100%;min-width:46px;height:9px;margin-top:2px;background:var(--ink);clip-path:polygon(0 3.7px,calc(100% - 8px) 3.7px,calc(100% - 8px) 0,100% 4.5px,calc(100% - 8px) 9px,calc(100% - 8px) 5.3px,0 5.3px)}
+.pr{color:var(--ac)}
+.no{color:var(--mut)}
+.tw{overflow-x:auto;margin:10px 0}
+table{direction:ltr;border-collapse:collapse;width:100%;font-size:14.5px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:700}
+.order{direction:ltr;text-align:center;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;font-size:15.5px}
+</style>
+<style>.rx.dr{flex-wrap:nowrap;justify-content:center;gap:6px;padding:12px 6px}.rx.dr .ar{font-size:12px}</style>
+<style>
+.g2{direction:ltr;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
+.g2>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 6px;text-align:center;font-weight:600;font-size:15px}
+.g2>div b{display:block;color:var(--ac);margin-top:4px}
+.st text{unicode-bidi:isolate;direction:ltr}
+</style>
+<style>
+.rx svg.rg{width:62px;height:auto;vertical-align:middle;display:inline-block}
+.exl{direction:ltr}.exl .e{padding:9px 0;border-top:1px solid var(--line)}.exl .e:first-child{border-top:0}.exl .f{font-size:14.5px;color:var(--mut);overflow-wrap:anywhere}.exl .nm{font-weight:700;color:var(--ac);font-size:16px}.exl .rr svg{width:44px;height:auto}
+.tw.sm table{table-layout:fixed;font-size:12.5px}.tw.sm td,.tw.sm th{padding:6px;overflow-wrap:anywhere}
+.rr{display:inline-block;line-height:0}
+.rx small{display:block;font-size:11.5px;color:var(--ac);font-weight:600;margin-top:2px;text-align:center}
+.bp{direction:ltr;margin:6px 0 12px}
+.bp .r{display:grid;grid-template-columns:96px 1fr 48px;align-items:center;gap:8px;margin:8px 0}
+.bp .n{font-weight:700;font-size:14.5px;line-height:1.2}.bp .n small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}
+.bp .b{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bp .b i{display:block;height:100%;background:var(--ac);border-radius:6px}
+.bp .t{font-weight:700;font-size:14px;text-align:right}
+</style>
+<style>
+.lnote{direction:ltr;text-align:left}
+.ms{display:inline-block;vertical-align:middle;color:var(--ink)}
+.rx .ms{flex:none}
+.rx small{white-space:nowrap}
+.ar sub{font-size:.8em}
+</style>
+<div class="view on" id="v-home">
+<a class="back" href="/" aria-label="رجوع">←</a>
+<h1>Ethers &amp; Epoxides</h1>
+<a class="btn" href="#ethers">Ethers</a>
+<a class="btn" href="#epoxides">Epoxides</a>
+</div>
+
+<div class="view" id="v-ethers">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Ethers</h1>
+<a class="btn" href="#eth-prep">Preparation</a>
+<a class="btn" href="#eth-rx">Reactions</a>
+</div>
+
+<div class="view" id="v-epoxides">
+<a class="back" href="#home" aria-label="رجوع">←</a>
+<h1>Epoxides</h1>
+<a class="btn" href="#epo-prep">Preparation</a>
+<a class="btn" href="#epo-rx">Reactions</a>
+</div>
+
+<div class="view" id="v-eth-prep">
+<a class="back" href="#ethers" aria-label="رجوع">←</a>
+<h1>Preparation</h1>
+<div class="card">
+<h2>1. Williamson synthesis</h2>
+<div class="rx"><span>R–X</span><span>+</span><span>Na⁺ ⁻OR′</span><span class="ar"><span style="white-space:nowrap">S<sub>N</sub>2</span></span><span class="pr">R–O–R′</span><span>+ NaX</span></div><div class="tw sm"><table>
+<tr><th></th><th>Allowed</th></tr>
+<tr><td>R–X</td><td>CH₃ or 1° (or benzylic)</td></tr>
+<tr><td>X</td><td>Cl, Br, I</td></tr>
+<tr><td>R′ in NaOR′</td><td>CH₃, 1°, 2°, 3°, Ar</td></tr>
+</table></div><p>الـ <span dir="ltr">alkoxide</span> يهاجم الـ <span dir="ltr">alkyl halide</span> بـ <span dir="ltr">S<sub>N</sub>2</span>، عشان جذي الـ <span dir="ltr">halide</span> لازم يكون <span dir="ltr">CH₃</span> أو <span dir="ltr">1°</span>.</p><div class="rx"><span>CH₃CH₂CH₂Br</span><span>+</span><span>CH₃ONa</span><span class="ar"></span><span class="pr">CH₃CH₂CH₂–O–CH₃</span><span>+ NaBr</span></div><p>Asymmetrical ether.</p>
+</div>
+<div class="card">
+<h2>2. Dehydration of alcohols</h2>
+<div class="rx"><span>2 CH₃CH₂OH</span><span class="ar">H₂SO₄<small>140 °C</small></span><span class="pr">CH₃CH₂–O–CH₂CH₃</span><span>+ H₂O</span></div><p>جزيئين <span dir="ltr">alcohol</span> يطلع منهم <span dir="ltr">H₂O</span> ويتكوّن <span dir="ltr">symmetrical ether</span> (الاثنين نفس الـ <span dir="ltr">R</span>).</p>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw sm"><table>
+<tr><th>Method</th><th>Reagent</th><th>Product</th></tr>
+<tr><td>Williamson</td><td>R–X (CH₃ / 1°) + NaOR′</td><td>Ether (any type)</td></tr>
+<tr><td>Dehydration</td><td>2 R–OH, H₂SO₄, 140 °C</td><td>Symmetrical ether</td></tr>
+</table></div>
+</div>
+</div>
+
+<div class="view" id="v-eth-rx">
+<a class="back" href="#ethers" aria-label="رجوع">←</a>
+<h1>Reactions</h1>
+<div class="card">
+<h2>Reaction sites</h2>
+<div class="g2"><div>Two polar bonds<b>C–O</b></div><div>Two lone pairs<b>on O</b></div></div>
+</div>
+<div class="card">
+<h2>With HX</h2>
+<div class="lnote">1 mole</div><div class="rx"><span>R–O–R′</span><span class="ar">HX</span><span class="pr">R–X</span><span>+ R′–OH</span></div><div class="lnote">2 moles</div><div class="rx"><span>R–O–R′</span><span class="ar">2 HX</span><span class="pr">R–X</span><span class="pr">+ R′–X</span><span>+ H₂O</span></div><ol class="steps"><li>الـ <span dir="ltr">O</span> ياخذ <span dir="ltr">H⁺</span> (يتبرتن)</li><li>الـ <span dir="ltr">X⁻</span> يهاجم الكربون وينكسر الـ <span dir="ltr">C–O</span></li></ol><p>الـ <span dir="ltr">mechanism</span> يكون <span dir="ltr">S<sub>N</sub>1</span> أو <span dir="ltr">S<sub>N</sub>2</span>.</p>
+</div>
+<div class="card">
+<h2>S<sub>N</sub>1 or S<sub>N</sub>2</h2>
+<div class="tw sm"><table>
+<tr><th></th><th>S<sub>N</sub>2</th><th>S<sub>N</sub>1</th></tr>
+<tr><td>Carbon of the ether</td><td>CH₃ / 1°</td><td>2° / 3°</td></tr>
+<tr><td>Steps</td><td>1</td><td>2 (carbocation)</td></tr>
+</table></div><p>الـ <span dir="ltr">halide</span> يهاجم الـ <span dir="ltr">R</span> اللي يعطي أثبت <span dir="ltr">carbocation</span>:</p><div class="order">3° &gt; 2° &gt; 1° &gt; CH₃</div>
+</div>
+<div class="card">
+<h2>Examples</h2>
+<div class="rx"><span>CH₃–O–C(CH₃)₃</span><span class="ar">HBr</span><span class="pr">CH₃OH</span><span class="pr">+ (CH₃)₃C–Br</span></div><p><span dir="ltr">S<sub>N</sub>1</span> (الكربون <span dir="ltr">3°</span>)</p><div class="rx"><span>CH₃–O–CH₂CH₃</span><span class="ar">2 HI</span><span class="pr">CH₃I</span><span class="pr">+ CH₃CH₂I</span><span>+ H₂O</span></div><p><span dir="ltr">S<sub>N</sub>2</span> على الاثنين</p><div class="rx"><span><svg class="ms" style="width:84px;height:auto" aria-label="2,2-dimethyltetrahydrofuran" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 84 70'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 79.2,10.2 L 54.8,32.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 54.8,32.2 L 79.2,54.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 54.8,32.2 L 35.5,5.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 35.5,5.6 L 4.2,15.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 4.2,15.7 L 4.2,48.6' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 4.2,48.6 L 29.4,56.8' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-1' d='M 40.2,52.2 L 54.8,32.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 36.4,6.9 L 35.5,5.6 L 33.9,6.1' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 5.8,15.2 L 4.2,15.7 L 4.2,17.4' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 4.2,47.0 L 4.2,48.6 L 5.5,49.0' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-6' d='M 30.5 58.8
+Q 30.5 56.2, 31.8 54.7
+Q 33.0 53.3, 35.5 53.3
+Q 37.9 53.3, 39.2 54.7
+Q 40.4 56.2, 40.4 58.8
+Q 40.4 61.4, 39.1 62.9
+Q 37.8 64.4, 35.5 64.4
+Q 33.1 64.4, 31.8 62.9
+Q 30.5 61.4, 30.5 58.8
+M 35.5 63.2
+Q 37.1 63.2, 38.0 62.1
+Q 38.9 61.0, 38.9 58.8
+Q 38.9 56.7, 38.0 55.6
+Q 37.1 54.5, 35.5 54.5
+Q 33.8 54.5, 32.9 55.6
+Q 32.0 56.6, 32.0 58.8
+Q 32.0 61.0, 32.9 62.1
+Q 33.8 63.2, 35.5 63.2
+' fill='currentColor'/>
+</svg>
+</span><span class="ar">HCl</span><span class="pr">HO–CH₂CH₂CH₂–C(CH₃)₂–Cl</span></div><p><span dir="ltr">S<sub>N</sub>1</span> (ينفتح الحلقة عند الكربون <span dir="ltr">3°</span>)</p>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw sm"><table>
+<tr><th>Reagent</th><th>Product</th><th>Mechanism</th></tr>
+<tr><td>1 HX</td><td>R–X + R′–OH</td><td>S<sub>N</sub>1 / S<sub>N</sub>2</td></tr>
+<tr><td>2 HX</td><td>R–X + R′–X + H₂O</td><td>S<sub>N</sub>1 / S<sub>N</sub>2</td></tr>
+<tr><td>3° or 2° carbon</td><td>—</td><td>S<sub>N</sub>1</td></tr>
+<tr><td>CH₃ or 1° carbon</td><td>—</td><td>S<sub>N</sub>2</td></tr>
+</table></div>
+</div>
+</div>
+
+<div class="view" id="v-epo-prep">
+<a class="back" href="#epoxides" aria-label="رجوع">←</a>
+<h1>Preparation</h1>
+<div class="card">
+<h2>Epoxide</h2>
+<div class="rx" style="justify-content:center"><span><svg class="ms" style="width:64px;height:auto" aria-label="epoxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 56'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 51.5,24.4 L 17.8,4.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 17.8,4.9 L 17.8,36.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-0' d='M 25.0,39.8 L 51.5,24.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 49.9,23.5 L 51.5,24.4 L 50.2,25.2' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 19.5,5.9 L 17.8,4.9 L 17.8,6.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 11.9 44.0
+Q 11.9 40.9, 13.4 39.2
+Q 14.9 37.4, 17.8 37.4
+Q 20.6 37.4, 22.2 39.2
+Q 23.7 40.9, 23.7 44.0
+Q 23.7 47.1, 22.1 48.9
+Q 20.6 50.7, 17.8 50.7
+Q 14.9 50.7, 13.4 48.9
+Q 11.9 47.1, 11.9 44.0
+M 17.8 49.2
+Q 19.7 49.2, 20.8 47.9
+Q 21.9 46.6, 21.9 44.0
+Q 21.9 41.4, 20.8 40.2
+Q 19.7 38.9, 17.8 38.9
+Q 15.8 38.9, 14.7 40.2
+Q 13.7 41.4, 13.7 44.0
+Q 13.7 46.6, 14.7 47.9
+Q 15.8 49.2, 17.8 49.2
+' fill='currentColor'/>
+</svg>
+</span><span>Ethylene oxide</span></div><div class="tw sm"><table>
+<tr><th></th><th>Ring</th><th>Example</th></tr>
+<tr><td>Epoxide (oxirane)</td><td>3-membered, one O</td><td>Ethylene oxide</td></tr>
+<tr><td>Cyclic ether</td><td>larger than 3</td><td>—</td></tr>
+</table></div>
+</div>
+<div class="card">
+<h2>1. Air oxidation of alkenes</h2>
+<div class="rx"><span>H₂C=CH₂</span><span>+ O₂</span><span class="ar">Ag<small>heat</small><small>pressure</small></span><span class="pr"><svg class="ms" style="width:64px;height:auto" aria-label="epoxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 56'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 51.5,24.4 L 17.8,4.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 17.8,4.9 L 17.8,36.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-0' d='M 25.0,39.8 L 51.5,24.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 49.9,23.5 L 51.5,24.4 L 50.2,25.2' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 19.5,5.9 L 17.8,4.9 L 17.8,6.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 11.9 44.0
+Q 11.9 40.9, 13.4 39.2
+Q 14.9 37.4, 17.8 37.4
+Q 20.6 37.4, 22.2 39.2
+Q 23.7 40.9, 23.7 44.0
+Q 23.7 47.1, 22.1 48.9
+Q 20.6 50.7, 17.8 50.7
+Q 14.9 50.7, 13.4 48.9
+Q 11.9 47.1, 11.9 44.0
+M 17.8 49.2
+Q 19.7 49.2, 20.8 47.9
+Q 21.9 46.6, 21.9 44.0
+Q 21.9 41.4, 20.8 40.2
+Q 19.7 38.9, 17.8 38.9
+Q 15.8 38.9, 14.7 40.2
+Q 13.7 41.4, 13.7 44.0
+Q 13.7 46.6, 14.7 47.9
+Q 15.8 49.2, 17.8 49.2
+' fill='currentColor'/>
+</svg>
+</span></div>
+</div>
+<div class="card">
+<h2>2. Peroxy acids</h2>
+<div class="rx"><span><svg class="ms" style="width:64px;height:auto" aria-label="cyclohexene" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 64'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 60.2,31.7 L 46.0,7.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 55.3,31.7 L 43.5,11.3' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 46.0,7.0 L 17.5,7.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 17.5,7.0 L 3.2,31.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 3.2,31.7 L 17.4,56.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 17.4,56.4 L 45.9,56.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-0' d='M 45.9,56.4 L 60.2,31.7' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 59.5,30.5 L 60.2,31.7 L 59.5,32.9' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 46.7,8.3 L 46.0,7.0 L 44.5,7.0' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 18.9,7.0 L 17.5,7.0 L 16.7,8.3' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 3.9,30.5 L 3.2,31.7 L 3.9,32.9' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 16.7,55.1 L 17.4,56.4 L 18.9,56.4' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 44.5,56.4 L 45.9,56.4 L 46.7,55.1' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+</svg>
+</span><span>+ RCO₃H</span><span class="ar"></span><span class="pr"><svg class="ms" style="width:78px;height:auto" aria-label="cyclohexene oxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 78 64'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 73.9,44.4 L 73.9,19.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 73.9,19.0 L 51.9,6.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 51.9,6.2 L 29.8,19.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 29.8,19.0 L 12.5,29.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 12.5,34.4 L 29.8,44.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 29.8,44.4 L 51.9,57.2' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-0' d='M 51.9,57.2 L 73.9,44.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-5 atom-3' d='M 29.8,44.4 L 29.8,19.0' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 73.9,43.2 L 73.9,44.4 L 72.8,45.1' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 73.9,20.2 L 73.9,19.0 L 72.8,18.3' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 53.0,6.9 L 51.9,6.2 L 50.8,6.9' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 50.8,56.5 L 51.9,57.2 L 53.0,56.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-4' d='M 3.9 31.7
+Q 3.9 29.7, 4.9 28.6
+Q 5.9 27.4, 7.8 27.4
+Q 9.6 27.4, 10.6 28.6
+Q 11.6 29.7, 11.6 31.7
+Q 11.6 33.8, 10.6 34.9
+Q 9.6 36.1, 7.8 36.1
+Q 5.9 36.1, 4.9 34.9
+Q 3.9 33.8, 3.9 31.7
+M 7.8 35.1
+Q 9.0 35.1, 9.7 34.3
+Q 10.4 33.4, 10.4 31.7
+Q 10.4 30.1, 9.7 29.2
+Q 9.0 28.4, 7.8 28.4
+Q 6.5 28.4, 5.8 29.2
+Q 5.1 30.1, 5.1 31.7
+Q 5.1 33.4, 5.8 34.3
+Q 6.5 35.1, 7.8 35.1
+' fill='currentColor'/>
+</svg>
+</span><span>+ RCO₂H</span></div><p>الـ <span dir="ltr">peroxy acid</span> يعطي الأكسجين للـ <span dir="ltr">C=C</span> ويتكوّن الـ <span dir="ltr">epoxide</span>.</p>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw sm"><table>
+<tr><th>Method</th><th>Reagent</th><th>Product</th></tr>
+<tr><td>Alkene</td><td>O₂, Ag, heat, pressure</td><td>Epoxide</td></tr>
+<tr><td>Alkene</td><td>RCO₃H (peroxy acid)</td><td>Epoxide + RCO₂H</td></tr>
+</table></div>
+</div>
+</div>
+
+<div class="view" id="v-epo-rx">
+<a class="back" href="#epoxides" aria-label="رجوع">←</a>
+<h1>Reactions</h1>
+<div class="card">
+<h2>Why reactive</h2>
+<div class="g2"><div>Normal angle<b>109°</b></div><div>In epoxide<b>~60°</b></div></div><p>الحلقة فيها <span dir="ltr">angle strain</span>، عشان جذي الـ <span dir="ltr">epoxide</span> أنشط من الـ <span dir="ltr">ether</span>. الـ <span dir="ltr">strain</span> يروح لما ينكسر الـ <span dir="ltr">C–O</span>، بـ <span dir="ltr">acid</span> أو <span dir="ltr">base</span>.</p>
+</div>
+<div class="card">
+<h2>Acid-catalysed ring opening</h2>
+<div class="rx"><span><svg class="ms" style="width:64px;height:auto" aria-label="epoxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 56'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 51.5,24.4 L 17.8,4.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 17.8,4.9 L 17.8,36.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-0' d='M 25.0,39.8 L 51.5,24.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 49.9,23.5 L 51.5,24.4 L 50.2,25.2' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 19.5,5.9 L 17.8,4.9 L 17.8,6.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 11.9 44.0
+Q 11.9 40.9, 13.4 39.2
+Q 14.9 37.4, 17.8 37.4
+Q 20.6 37.4, 22.2 39.2
+Q 23.7 40.9, 23.7 44.0
+Q 23.7 47.1, 22.1 48.9
+Q 20.6 50.7, 17.8 50.7
+Q 14.9 50.7, 13.4 48.9
+Q 11.9 47.1, 11.9 44.0
+M 17.8 49.2
+Q 19.7 49.2, 20.8 47.9
+Q 21.9 46.6, 21.9 44.0
+Q 21.9 41.4, 20.8 40.2
+Q 19.7 38.9, 17.8 38.9
+Q 15.8 38.9, 14.7 40.2
+Q 13.7 41.4, 13.7 44.0
+Q 13.7 46.6, 14.7 47.9
+Q 15.8 49.2, 17.8 49.2
+' fill='currentColor'/>
+</svg>
+</span><span class="ar">H₂O<small>H⁺</small></span><span class="pr">HO–CH₂CH₂–OH</span></div><ol class="steps"><li>الـ <span dir="ltr">O</span> يتبرتن (<span dir="ltr">H⁺</span>)</li><li>الـ <span dir="ltr">Nu</span> (<span dir="ltr">H₂O</span>) يهاجم الكربون وينفتح الحلقة</li><li>يطلع <span dir="ltr">H⁺</span></li></ol>
+</div>
+<div class="card">
+<h2>With Grignard and RLi</h2>
+<div class="lnote">Step 1</div><div class="rx"><span>R–MgX</span><span>+</span><span><svg class="ms" style="width:64px;height:auto" aria-label="epoxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 56'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 51.5,24.4 L 17.8,4.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 17.8,4.9 L 17.8,36.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-0' d='M 25.0,39.8 L 51.5,24.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 49.9,23.5 L 51.5,24.4 L 50.2,25.2' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 19.5,5.9 L 17.8,4.9 L 17.8,6.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 11.9 44.0
+Q 11.9 40.9, 13.4 39.2
+Q 14.9 37.4, 17.8 37.4
+Q 20.6 37.4, 22.2 39.2
+Q 23.7 40.9, 23.7 44.0
+Q 23.7 47.1, 22.1 48.9
+Q 20.6 50.7, 17.8 50.7
+Q 14.9 50.7, 13.4 48.9
+Q 11.9 47.1, 11.9 44.0
+M 17.8 49.2
+Q 19.7 49.2, 20.8 47.9
+Q 21.9 46.6, 21.9 44.0
+Q 21.9 41.4, 20.8 40.2
+Q 19.7 38.9, 17.8 38.9
+Q 15.8 38.9, 14.7 40.2
+Q 13.7 41.4, 13.7 44.0
+Q 13.7 46.6, 14.7 47.9
+Q 15.8 49.2, 17.8 49.2
+' fill='currentColor'/>
+</svg>
+</span><span>R–CH₂CH₂–OMgX</span></div><div class="lnote">Step 2</div><div class="rx"><span>R–CH₂CH₂–OMgX</span><span class="ar">H₂O</span><span class="pr">R–CH₂CH₂–OH</span><span>+ Mg(OH)X</span></div><div class="lnote">R–Li</div><div class="rx"><span>R–Li</span><span>+</span><span><svg class="ms" style="width:64px;height:auto" aria-label="epoxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 56'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 51.5,24.4 L 17.8,4.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 17.8,4.9 L 17.8,36.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-0' d='M 25.0,39.8 L 51.5,24.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 49.9,23.5 L 51.5,24.4 L 50.2,25.2' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 19.5,5.9 L 17.8,4.9 L 17.8,6.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 11.9 44.0
+Q 11.9 40.9, 13.4 39.2
+Q 14.9 37.4, 17.8 37.4
+Q 20.6 37.4, 22.2 39.2
+Q 23.7 40.9, 23.7 44.0
+Q 23.7 47.1, 22.1 48.9
+Q 20.6 50.7, 17.8 50.7
+Q 14.9 50.7, 13.4 48.9
+Q 11.9 47.1, 11.9 44.0
+M 17.8 49.2
+Q 19.7 49.2, 20.8 47.9
+Q 21.9 46.6, 21.9 44.0
+Q 21.9 41.4, 20.8 40.2
+Q 19.7 38.9, 17.8 38.9
+Q 15.8 38.9, 14.7 40.2
+Q 13.7 41.4, 13.7 44.0
+Q 13.7 46.6, 14.7 47.9
+Q 15.8 49.2, 17.8 49.2
+' fill='currentColor'/>
+</svg>
+</span><span>R–CH₂CH₂–OLi</span></div><div class="rx"><span>R–CH₂CH₂–OLi</span><span class="ar">H₂O</span><span class="pr">R–CH₂CH₂–OH</span><span>+ LiOH</span></div><p>الـ <span dir="ltr">R</span> يهاجم الكربون، والناتج <span dir="ltr">primary alcohol</span> زايد عليه كربونين.</p>
+</div>
+<div class="card">
+<h2>Examples</h2>
+<div class="rx"><span>CH₃OH</span><span>+</span><span><svg class="ms" style="width:64px;height:auto" aria-label="epoxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 56'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 51.5,24.4 L 17.8,4.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 17.8,4.9 L 17.8,36.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-0' d='M 25.0,39.8 L 51.5,24.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 49.9,23.5 L 51.5,24.4 L 50.2,25.2' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 19.5,5.9 L 17.8,4.9 L 17.8,6.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 11.9 44.0
+Q 11.9 40.9, 13.4 39.2
+Q 14.9 37.4, 17.8 37.4
+Q 20.6 37.4, 22.2 39.2
+Q 23.7 40.9, 23.7 44.0
+Q 23.7 47.1, 22.1 48.9
+Q 20.6 50.7, 17.8 50.7
+Q 14.9 50.7, 13.4 48.9
+Q 11.9 47.1, 11.9 44.0
+M 17.8 49.2
+Q 19.7 49.2, 20.8 47.9
+Q 21.9 46.6, 21.9 44.0
+Q 21.9 41.4, 20.8 40.2
+Q 19.7 38.9, 17.8 38.9
+Q 15.8 38.9, 14.7 40.2
+Q 13.7 41.4, 13.7 44.0
+Q 13.7 46.6, 14.7 47.9
+Q 15.8 49.2, 17.8 49.2
+' fill='currentColor'/>
+</svg>
+</span><span class="ar">H⁺</span><span class="pr">HO–CH₂CH₂–OCH₃</span></div><div class="rx"><span>NH₃</span><span>+</span><span><svg class="ms" style="width:64px;height:auto" aria-label="epoxide" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+ viewBox='0 0 64 56'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 51.5,24.4 L 17.8,4.9' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 17.8,4.9 L 17.8,36.1' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-0' d='M 25.0,39.8 L 51.5,24.4' style='fill:none;fill-rule:evenodd;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 49.9,23.5 L 51.5,24.4 L 50.2,25.2' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 19.5,5.9 L 17.8,4.9 L 17.8,6.5' style='fill:none;stroke:currentColor;stroke-width:2.0px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-2' d='M 11.9 44.0
+Q 11.9 40.9, 13.4 39.2
+Q 14.9 37.4, 17.8 37.4
+Q 20.6 37.4, 22.2 39.2
+Q 23.7 40.9, 23.7 44.0
+Q 23.7 47.1, 22.1 48.9
+Q 20.6 50.7, 17.8 50.7
+Q 14.9 50.7, 13.4 48.9
+Q 11.9 47.1, 11.9 44.0
+M 17.8 49.2
+Q 19.7 49.2, 20.8 47.9
+Q 21.9 46.6, 21.9 44.0
+Q 21.9 41.4, 20.8 40.2
+Q 19.7 38.9, 17.8 38.9
+Q 15.8 38.9, 14.7 40.2
+Q 13.7 41.4, 13.7 44.0
+Q 13.7 46.6, 14.7 47.9
+Q 15.8 49.2, 17.8 49.2
+' fill='currentColor'/>
+</svg>
+</span><span class="ar">H⁺</span><span class="pr">H₂N–CH₂CH₂–OH</span></div>
+</div>
+<div class="card">
+<h2>Summary</h2>
+<div class="tw sm"><table>
+<tr><th>Nucleophile</th><th>Product</th></tr>
+<tr><td>H₂O, H⁺</td><td>HO–CH₂CH₂–OH (diol)</td></tr>
+<tr><td>CH₃OH, H⁺</td><td>HO–CH₂CH₂–OCH₃</td></tr>
+<tr><td>NH₃, H⁺</td><td>H₂N–CH₂CH₂–OH</td></tr>
+<tr><td>R–MgX, then H₂O</td><td>R–CH₂CH₂–OH</td></tr>
+<tr><td>R–Li, then H₂O</td><td>R–CH₂CH₂–OH</td></tr>
+</table></div>
+</div>
+</div>
+
+
+</main>
+
+<script>
+const show=()=>{const h=location.hash.slice(1)||'home';const v=document.getElementById('v-'+h)||document.getElementById('v-home');
+document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x===v));window.scrollTo(0,0)};
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
