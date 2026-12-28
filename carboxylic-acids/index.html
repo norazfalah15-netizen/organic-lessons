@@ -399,6 +399,11 @@ th{font-weight:700}
 </main>
 
 <script>
+(()=>{const home=document.getElementById('v-home');const v=document.createElement('div');v.className='view';v.id='v-summary';
+v.innerHTML='<a class="back" href="#home" aria-label="رجوع">←</a><h1>Summary</h1>';
+document.querySelectorAll('.view').forEach(x=>{if(x===home)return;const t=x.querySelector('h1');
+x.querySelectorAll('.card').forEach(c=>{const h=c.querySelector('h2');if(h&&h.textContent.trim()==='Summary'){const k=c.cloneNode(true);k.querySelector('h2').textContent=t.textContent;v.appendChild(k)}})});
+home.parentNode.appendChild(v);home.insertAdjacentHTML('beforeend','<a class="btn" href="#summary">Summary</a>')})();
 const show=()=>{const h=location.hash.slice(1)||'home';const v=document.getElementById('v-'+h)||document.getElementById('v-home');
 document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x===v));window.scrollTo(0,0)};
 addEventListener('hashchange',show);show();
