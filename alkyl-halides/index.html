@@ -791,7 +791,7 @@ SEC5.push({t:'Mechanism and stereochemistry',h:()=>`
 <div class="ltr" style="margin:6px 0;line-height:2">Cl• + Cl• → Cl₂<br>CH₃• + Cl• → CH₃Cl<br>CH₃• + CH₃• → CH₃CH₃</div></div></div>
 ${T(['Step','Number of radicals'],[['Initiation','increases'],['Propagation','stays the same'],['Termination','decreases']])}
 <h3>Stereochemistry</h3>
-<div class="box">الـ ${en('radical')} ${en('sp²')} ومسطح، فالـ ${en('Cl')} يدخل من فوق أو تحت بنفس الاحتمال = ${en('racemic')}.</div>
+<div class="box">الـ ${en('radical')} ${en('sp²')} ومسطح (${en('planar')})، فالـ ${en('Cl')} يدخل من فوق أو تحت بنفس الاحتمال = ${en('racemic')}.</div>
 `});
 
 SEC5.push({t:'Products',h:()=>`
@@ -879,7 +879,7 @@ const SUMS={
 'Zaitsev vs Hofmann':()=>T(['Rule','Major','Base'],[['Zaitsev','more substituted alkene','small'],['Hofmann','less substituted alkene','bulky']]),
 'Anti-elimination':()=>T(['','E2','E1'],[['Needs anti','Yes','No'],['Stereospecific','Yes','No']]),
 'Substitution vs elimination':()=>T(['Halide','Strong base','Weak Nu, protic'],[['1°','SN2','—'],['2°','E2','SN1 / E1'],['3°','E2','SN1 / E1']])+`<p>الحرارة العالية تفضّل ${en('elimination')}.</p>`,
-'Basics and mechanism':()=>T(['Step','Radicals'],[['Initiation','increases'],['Propagation','same'],['Termination','decreases']])+`<p>${en('hν')} أو ${en('Δ')} يبدأ التفاعل، والـ ${en('radical')} مسطح فالناتج ${en('racemic')}.</p>`,
+'Basics and mechanism':()=>T(['Step','Radicals'],[['Initiation','increases'],['Propagation','same'],['Termination','decreases']])+`<p>${en('hν')} أو ${en('Δ')} يبدأ التفاعل، والـ ${en('radical')} مسطح (${en('planar')}) فالناتج ${en('racemic')}.</p>`,
 'Products and selectivity':()=>T(['Case','Result'],[['Excess Cl₂','mixture'],['Excess CH₄','CH₃Cl'],['Each type of H','different product']]),
 'Benzylic halogenation and initiators':()=>T(['Topic','Key point'],[['Benzylic','NBS or Br₂'],['Initiator','light, heat, peroxide'],['Inhibitor','antioxidants']])
 };
