@@ -843,12 +843,15 @@ ${rx2([[i5('bp','benzoyl peroxide')],[i5('bz','2 free radicals')]],['heat'])}
 
 SEC5.push({t:'Summary',h:()=>`
 ${T(['Topic','Key point'],[['Steps','Initiation → Propagation → Termination'],['Conditions','hν or Δ'],['Radical stability','methyl < 1° < 2° < 3° < allylic < benzylic'],['Selectivity','Br₂ > Cl₂'],['Benzylic','NBS or Br₂'],['Inhibitors','antioxidants']])}
+<h3>Halogen orders</h3>
+${HALO()}
 `});
 
+const HALO=()=>T(['Property','Order'],[['Radical reactivity','F₂ &gt; Cl₂ &gt; Br₂ &gt; I₂'],['Selectivity','Br₂ &gt; Cl₂'],['Acidity (electron withdrawing)','F &gt; Cl &gt; Br &gt; I'],['Leaving group','I⁻ &gt; Br⁻ &gt; Cl⁻'],['Boiling point (alkyl halides)','I &gt; Br &gt; Cl &gt; F']]);
 const SEC5M=[
 {t:'Basics and mechanism',h:()=>SEC5[0].h()+'<h3>Mechanism</h3>'+SEC5[1].h()},
 {t:'Products and selectivity',h:()=>SEC5[2].h()+'<h3>Halogens and selectivity</h3>'+SEC5[3].h()},
-{t:'Benzylic halogenation and initiators',h:()=>SEC5[4].h()+'<h3>Initiators and inhibitors</h3>'+SEC5[5].h()},
+{t:'Benzylic halogenation and initiators',h:()=>SEC5[4].h()+'<h3>Initiators and inhibitors</h3>'+SEC5[5].h()+'<h3>Halogen orders</h3>'+HALO()},
 SEC5[6]];
 /* ---------- router ---------- */
 const SUMH=()=>`<div class="gt" style="direction:ltr">SN1 &amp; SN2</div>
