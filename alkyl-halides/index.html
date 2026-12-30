@@ -855,12 +855,11 @@ const RULE=()=>`<div class="tw"><table class="ltr"><tr><th>Species</th><th>Stabi
 const SEC5M=[
 {t:'Basics and mechanism',h:()=>SEC5[0].h()+'<h3>Mechanism</h3>'+SEC5[1].h()},
 {t:'Products and selectivity',h:()=>SEC5[2].h()+'<h3>Halogens and selectivity</h3>'+SEC5[3].h()},
-{t:'Benzylic halogenation and initiators',h:()=>SEC5[4].h()+'<h3>Initiators and inhibitors</h3>'+SEC5[5].h()+'<h3>Halogen orders</h3>'+HALO()+'<h3>Stability and reactivity orders</h3>'+ORDS()+'<h3>Stability rule</h3>'+RULE()},
+{t:'Benzylic halogenation and initiators',h:()=>SEC5[4].h()+'<h3>Initiators and inhibitors</h3>'+SEC5[5].h()},
 SEC5[6]];
 /* ---------- router ---------- */
 const SUMH=()=>`<div class="gt" style="direction:ltr">SN1 &amp; SN2</div>
 ${T(['','SN2','SN1'],[['Methyl, 1°','Favored','Doesn’t occur'],['2°','Aprotic solvent, good Nu','Protic solvent, poor Nu'],['3°','Doesn’t occur','Favored'],['Solvent','Aprotic','Protic'],['Nucleophile','Good','Poor'],['Rate','k [R–X] [Nu]','k [R–X]'],['Stereochemistry','Inversion<br><span class="en">R → S</span><br><span class="en">S → R</span>','Racemization<br><span class="en">R, S</span>']])}
-<div class="gt" style="direction:ltr">Stability and reactivity orders</div>${ORDS()}
 <div class="gt" style="direction:ltr">Allylic &amp; Benzylic</div>${SEC3[SEC3.length-1].h()}
 <div class="gt" style="direction:ltr">E1 &amp; E2</div>${SEC4[SEC4.length-1].h()}
 <div class="gt" style="direction:ltr">Free Radical Reactions</div>${SEC5[6].h()}`;
@@ -889,7 +888,7 @@ const SUMS={
 'Substitution vs elimination':()=>T(['Halide','Strong base','Weak Nu, protic'],[['1°','SN2','—'],['2°','E2','SN1 / E1'],['3°','E2','SN1 / E1']])+`<p>الحرارة العالية تفضّل ${en('elimination')}.</p>`,
 'Basics and mechanism':()=>T(['Step','Radicals'],[['Initiation','increases'],['Propagation','same'],['Termination','decreases']])+`<p>${en('hν')} أو ${en('Δ')} يبدأ التفاعل، والـ ${en('radical')} مسطح (${en('planar')}) فالناتج ${en('racemic')}.</p>`,
 'Products and selectivity':()=>T(['Case','Result'],[['Excess Cl₂','mixture'],['Excess CH₄','CH₃Cl'],['Each type of H','different product']]),
-'Benzylic halogenation and initiators':()=>T(['Topic','Key point'],[['Benzylic','NBS or Br₂'],['Initiator','light, heat, peroxide'],['Inhibitor','antioxidants']])
+'Benzylic halogenation and initiators':()=>T(['Topic','Key point'],[['Benzylic','NBS or Br₂'],['Initiator','light, heat, peroxide'],['Inhibitor','antioxidants']])+`<h3>Halogen orders</h3>${HALO()}<h3>Stability and reactivity orders</h3>${ORDS()}<h3>Stability rule</h3>${RULE()}`
 };
 const withSum=s=>({...s,h:()=>s.h()+(SUMS[s.t]?`<div class="gt" style="direction:ltr">Summary</div>${SUMS[s.t]()}`:'')});
 LECT.forEach(L=>{L.s=L.s.map(withSum)});
