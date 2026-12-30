@@ -845,8 +845,6 @@ SEC5.push({t:'Summary',h:()=>`
 ${T(['Topic','Key point'],[['Steps','Initiation → Propagation → Termination'],['Conditions','hν or Δ'],['Radical stability','methyl < 1° < 2° < 3° < allylic < benzylic'],['Selectivity','Br₂ > Cl₂'],['Benzylic','NBS or Br₂'],['Inhibitors','antioxidants']])}
 <h3>Halogen orders</h3>
 ${HALO()}
-<h3>Stability and reactivity orders</h3>
-${ORDS()}
 <h3>Stability rule</h3>
 ${RULE()}
 `});
@@ -862,6 +860,7 @@ SEC5[6]];
 /* ---------- router ---------- */
 const SUMH=()=>`<div class="gt" style="direction:ltr">SN1 &amp; SN2</div>
 ${T(['','SN2','SN1'],[['Methyl, 1°','Favored','Doesn’t occur'],['2°','Aprotic solvent, good Nu','Protic solvent, poor Nu'],['3°','Doesn’t occur','Favored'],['Solvent','Aprotic','Protic'],['Nucleophile','Good','Poor'],['Rate','k [R–X] [Nu]','k [R–X]'],['Stereochemistry','Inversion<br><span class="en">R → S</span><br><span class="en">S → R</span>','Racemization<br><span class="en">R, S</span>']])}
+<div class="gt" style="direction:ltr">Stability and reactivity orders</div>${ORDS()}
 <div class="gt" style="direction:ltr">Allylic &amp; Benzylic</div>${SEC3[SEC3.length-1].h()}
 <div class="gt" style="direction:ltr">E1 &amp; E2</div>${SEC4[SEC4.length-1].h()}
 <div class="gt" style="direction:ltr">Free Radical Reactions</div>${SEC5[6].h()}`;
